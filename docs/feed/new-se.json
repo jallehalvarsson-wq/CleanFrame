@@ -1,6 +1,7 @@
 {
-  "generated": "2026-11-04T05:54:58+00:00",
+  "generated": "2026-12-19T10:36:25+00:00",
   "country": "SE",
+  "kind": "new",
   "source": "JustWatch",
   "providers": [
     {
@@ -33,976 +34,705 @@
     {
       "provider": "Netflix",
       "providerSlug": "netflix",
-      "title": "Evil Dead Burn",
-      "url": "https://www.justwatch.com/se/film/evil-dead-burn",
-      "poster": "https://images.justwatch.com/poster/346878968/s592/evil-dead-burn.jpg",
-      "year": 2026,
-      "runtime": 110,
-      "genres": [
-        "Skräck"
-      ],
-      "rating": "79",
-      "ratingScale": "100",
-      "description": "Efter att ha förlorat sin man söker en kvinna tröst hos sina svärföräldrar i deras ensligt belägna hus. Men när de en efter en förvandlas till Deadites – och sammankomsten förvandlas till en familjeåterförening från helvetet, inser hon att de löften hon gav i livet lever vidare även efter döden.",
-      "director": [
-        "Sébastien Vaniček"
-      ],
-      "cast": [
-        "Souheila Yacoub",
-        "Tandi Wright",
-        "Hunter Doohan",
-        "Luciane Buchanan",
-        "Erroll Shand"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://www.netflix.com/title/82715255"
-    },
-    {
-      "provider": "SVT Play",
-      "providerSlug": "svt",
-      "title": "Amadeus",
-      "url": "https://www.justwatch.com/se/film/amadeus",
-      "poster": "https://images.justwatch.com/poster/327418497/s592/amadeus.jpg",
-      "year": 1984,
-      "runtime": 160,
-      "genres": [
-        "Drama",
-        "Historia",
-        "Musik och musikal"
-      ],
-      "rating": "94",
-      "ratingScale": "100",
-      "description": "Han dyrkades av gudarna. Jagades av demoner. Krossades av mannen som beundrade och hatade honom. Ett briljant människodrama, en ärofylld lovprisning av Wolfgang Amadeus Mozarts musik.",
-      "director": [
-        "Miloš Forman"
-      ],
-      "cast": [
-        "F. Murray Abraham",
-        "Tom Hulce",
-        "Elizabeth Berridge",
-        "Simon Callow",
-        "Roy Dotrice"
-      ],
-      "contentRating": "7",
-      "watchUrl": "https://www.svtplay.se/video/jQ7EL1D/amadeus?id=86dbkNG"
-    },
-    {
-      "provider": "TV4 Play",
-      "providerSlug": "tv4-play",
-      "title": "Christmas at the Chalet",
-      "url": "https://www.justwatch.com/se/film/christmas-at-the-chalet",
-      "poster": "https://images.justwatch.com/poster/308783484/s592/christmas-at-the-chalet.jpg",
-      "year": 2023,
-      "runtime": 84,
-      "genres": [
-        "Romantik"
-      ],
-      "rating": "32",
-      "ratingScale": "100",
-      "description": "When ex TV host and socialite Lex finds herself faced with the possibility of spending Christmas sharing a luxury chalet with her son, ex husband and his new girlfriend, she volunteers to work in the chalet to avoid things getting too close to home, while documenting her every move for a new wave of followers loving this new chapter of her life.",
-      "director": [
-        "Lucie Guest"
-      ],
-      "cast": [
-        "Teri Hatcher",
-        "Brendan McRae",
-        "Dan Payne",
-        "Gigi Neil",
-        "William deVry"
-      ],
-      "watchUrl": "https://www.tv4play.se/program/791e3b21d061b7843d1e/christmas-at-the-chalet"
-    },
-    {
-      "provider": "HBO Max",
-      "providerSlug": "hbo-max",
-      "title": "A Story of Derry",
-      "url": "https://www.justwatch.com/se/film/a-story-of-derry",
-      "poster": "https://images.justwatch.com/poster/356409958/s592/a-story-of-derry.jpg",
-      "year": 2026,
-      "runtime": 30,
-      "genres": [
-        "Drama",
-        "Skräck",
-        "Mysterium och thriller"
-      ],
-      "rating": "84",
-      "ratingScale": "100",
-      "description": "Hundratals år före Pennywise ger sig tre barn ut på äventyr i skogen och träffar på en hemsk, uråldrig ande.",
-      "director": [
-        "Tazbah Chavez"
-      ],
-      "cast": [
-        "Kiawentiio",
-        "Isabel DeRoy-Olson",
-        "Michael Podemski",
-        "Zahn McClarnon",
-        "MorningStar Angeline"
-      ],
-      "watchUrl": "https://play.hbomax.com/video/watch/04048318-39ec-418c-8f19-aba8f416c55f?utm_source=universal_search"
-    },
-    {
-      "provider": "Prime Video",
-      "providerSlug": "amazon-prime-video",
-      "title": "Interstellar",
-      "url": "https://www.justwatch.com/se/film/interstellar",
-      "poster": "https://images.justwatch.com/poster/354698007/s592/interstellar.jpg",
-      "year": 2014,
-      "runtime": 169,
-      "genres": [
-        "Drama",
-        "Science-Fiction"
-      ],
-      "rating": "96",
-      "ratingScale": "100",
-      "description": "Vår tid på jorden närmar sig sitt slut, och ett team av upptäcksresenärer tar sig an historiens viktigaste uppdrag.",
-      "director": [
-        "Christopher Nolan"
-      ],
-      "cast": [
-        "Matthew McConaughey",
-        "Anne Hathaway",
-        "Michael Caine",
-        "Jessica Chastain",
-        "Casey Affleck"
-      ],
-      "contentRating": "11",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.002e9637-838c-46be-ab16-e3afdcb578fe"
-    },
-    {
-      "provider": "Viaplay",
-      "providerSlug": "viaplay",
-      "title": "Nirvanna the Band the Show the Movie",
-      "url": "https://www.justwatch.com/se/film/nirvanna-the-band-the-show-the-movie",
-      "poster": "https://images.justwatch.com/poster/345463560/s592/nirvanna-the-band-the-show-the-movie.jpg",
-      "year": 2026,
-      "runtime": 100,
+      "title": "Mission: Impossible - The Final Reckoning",
+      "url": "https://www.justwatch.com/se/film/mission-impossible-dead-reckoning-part-two",
+      "poster": "https://images.justwatch.com/poster/329121868/s592/mission-impossible-dead-reckoning-part-two.jpg",
+      "year": 2025,
+      "runtime": 170,
       "genres": [
         "Action och äventyr",
-        "Komedi",
-        "Science-Fiction"
+        "Mysterium och thriller"
       ],
-      "rating": "82",
+      "rating": "89",
       "ratingScale": "100",
-      "description": "I sjutton år har två misslyckade musiker försökt att boka en spelning på en och samma klubb. När deras senaste plan går katastrofalt snett, råkar de resa tillbaka till år 2008.",
+      "description": "Hunt och IMF jagar en farlig AI som kallas Entiteten som har infiltrerat världens olika underrättelsetjänst. Med regeringar och en figur från sitt förflutna i sin jakt, kämpar Hunt för att stoppa den från att förändra världen som vi känner den för evigt.",
       "director": [
-        "Matt Johnson"
+        "Christopher McQuarrie"
       ],
       "cast": [
-        "Matt Johnson",
-        "Jay McCarrol",
-        "Ben Petrie",
-        "Ethan Eng",
-        "Michael Scott"
+        "Tom Cruise",
+        "Hayley Atwell",
+        "Ving Rhames",
+        "Simon Pegg",
+        "Esai Morales"
       ],
-      "watchUrl": "https://viaplay.se/store/nirvanna-the-band-the-show-the-movie-2025?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/1E9F-5238-4925-C10B-912C-M"
-    },
-    {
-      "provider": "Netflix",
-      "providerSlug": "netflix",
-      "title": "Svart oskuld",
-      "url": "https://www.justwatch.com/se/film/svart-oskuld",
-      "poster": "https://images.justwatch.com/poster/193804995/s592/svart-oskuld.jpg",
-      "year": 1993,
-      "runtime": 89,
-      "genres": [
-        "Deckare",
-        "Drama",
-        "Mysterium och thriller",
-        "Romantik"
-      ],
-      "rating": "74",
-      "ratingScale": "100",
-      "description": "En instabil 14-årig flicka blir förälskad i en äldre journalist. Kärlek som snabbt förvandlas till besatthet.",
-      "director": [
-        "Alan Shapiro"
-      ],
-      "cast": [
-        "Cary Elwes",
-        "Alicia Silverstone",
-        "Jennifer Rubin",
-        "Kurtwood Smith",
-        "Amber Benson"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://www.netflix.com/title/409583"
+      "contentRating": "11",
+      "watchUrl": "https://www.netflix.com/title/81610575"
     },
     {
       "provider": "SVT Play",
       "providerSlug": "svt",
-      "title": "Gökboet",
-      "url": "https://www.justwatch.com/se/film/one-flew-over-the-cuckoos-nest",
-      "poster": "https://images.justwatch.com/poster/292161814/s592/one-flew-over-the-cuckoos-nest.jpg",
-      "year": 1975,
-      "runtime": 135,
-      "genres": [
-        "Drama"
-      ],
-      "rating": "96",
-      "ratingScale": "100",
-      "description": "Lugn och ro på ett statligt mentalsjukhus är väl bättre än en vistelse i fängelsecell, inte sant? P. McMurphy simulerar en sinnessjukdom och flyttar in till de han kallar nötterna. Han skapar snabbt oordning i den annars så disciplinerade vardagen.",
-      "director": [
-        "Miloš Forman"
-      ],
-      "cast": [
-        "Jack Nicholson",
-        "Brad Dourif",
-        "Louise Fletcher",
-        "Danny DeVito",
-        "William Redfield"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://www.svtplay.se/video/KXywNwg/gokboet?id=ew77ybR"
-    },
-    {
-      "provider": "TV4 Play",
-      "providerSlug": "tv4-play",
-      "title": "A Christmas Angel Match",
-      "url": "https://www.justwatch.com/se/film/a-christmas-angel-match",
-      "poster": "https://images.justwatch.com/poster/336646829/s592/a-christmas-angel-match.jpg",
-      "year": 2025,
-      "runtime": 84,
-      "genres": [
-        "Komedi",
-        "Romantik"
-      ],
-      "description": "Romantisk julkomedi om två änglar som har i uppgift att sammanföra kärlekspar och måste samarbeta när de får ett knepigt par på sitt bord.",
-      "director": [
-        "Christie Will"
-      ],
-      "cast": [
-        "Meghan Ory",
-        "Benjamin Ayres",
-        "Lindura",
-        "Francesco Filice",
-        "Amanda Jordan"
-      ],
-      "watchUrl": "https://www.tv4play.se/program/9f33aaf9441efa22fd29/a-christmas-angel-match"
-    },
-    {
-      "provider": "HBO Max",
-      "providerSlug": "hbo-max",
-      "title": "Sagan om ringen: Striden vid Rohan",
-      "url": "https://www.justwatch.com/se/film/the-lord-of-the-rings-the-war-of-the-rohirrim",
-      "poster": "https://images.justwatch.com/poster/322978535/s592/the-lord-of-the-rings-the-war-of-the-rohirrim.jpg",
+      "title": "The Last Stop in Yuma County",
+      "url": "https://www.justwatch.com/se/film/the-last-stop-in-yuma-county",
+      "poster": "https://images.justwatch.com/poster/315735828/s592/the-last-stop-in-yuma-county.jpg",
       "year": 2024,
-      "runtime": 134,
-      "genres": [
-        "Action och äventyr",
-        "Animerat",
-        "Drama",
-        "Fantasy",
-        "Historia"
-      ],
-      "rating": "77",
-      "ratingScale": "100",
-      "description": "Ett plötsligt anfall från Wulf, en listig och hänsynslös Dunlendning-ledare som söker hämnd för sin fars död, tvingar Helm Hammarnäve, den legendariske kungen av Rohan, och hans folk att göra ett djärvt sista försök att försvara sig i den uråldriga fästningen Hornborgen, en mäktig fästning som senare kommer att bli känd som Helms klyfta. När situationen blir alltmer desperat, måste Helms dotter Héra samla modet att leda motståndet mot en dödlig fiende som är fast besluten att förgöra dem.",
-      "director": [
-        "Kenji Kamiyama"
-      ],
-      "cast": [
-        "Brian Cox",
-        "Gaia Wise",
-        "Luke Pasqualino",
-        "Laurence Ubong Williams",
-        "Lorraine Ashbourne"
-      ],
-      "contentRating": "11",
-      "watchUrl": "https://play.hbomax.com/show/67e0695c-0b3b-47ca-ab8b-91d7682c47e9?utm_source=universal_search"
-    },
-    {
-      "provider": "Prime Video",
-      "providerSlug": "amazon-prime-video",
-      "title": "The Hateful Eight",
-      "url": "https://www.justwatch.com/se/film/the-hateful-eight",
-      "poster": "https://images.justwatch.com/poster/332365261/s592/the-hateful-eight.jpg",
-      "year": 2015,
-      "runtime": 167,
-      "genres": [
-        "Deckare",
-        "Drama",
-        "Mysterium och thriller",
-        "Västern"
-      ],
-      "rating": "93",
-      "ratingScale": "100",
-      "description": "Prisjägaren John \"The Hangman\" Ruth transporterar Daisy Domergue genom ett vintrigt Wyoming, mot Red Rock där hon ska ställas inför rätta. Längst med vägen plockar de upp två främlingar: en före detta soldat som nu blivit ökänd prisjägare, och en man som utger sig för att vara Red Rocks nya sheriff. När en snöstorm sveper in över slätterna, bestämmer sig de fyra för att ta skydd i en raststuga uppe i bergen. Väl där möts de inte av ägarna, utan av fyra okända ansikten.",
-      "director": [
-        "Quentin Tarantino"
-      ],
-      "cast": [
-        "Samuel L. Jackson",
-        "Kurt Russell",
-        "Jennifer Jason Leigh",
-        "Walton Goggins",
-        "Demián Bichir"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ad8629b4-cab8-438a-bc29-f61f59ac6fbe"
-    },
-    {
-      "provider": "Viaplay",
-      "providerSlug": "viaplay",
-      "title": "The Plague",
-      "url": "https://www.justwatch.com/se/film/the-plague-2025",
-      "poster": "https://images.justwatch.com/poster/341454609/s592/the-plague-2025.jpg",
-      "year": 2025,
-      "runtime": 98,
-      "genres": [
-        "Drama",
-        "Mysterium och thriller"
-      ],
-      "rating": "69",
-      "ratingScale": "100",
-      "description": "På ett sommarläger för pojkar kämpar den socialt osäkre tolvårige Ben för att hitta sin plats i en skoningslös social hierarki. När han blir vän med Eli - en ensam outsider som de andra håller sig undan eftersom han påstås bära på en smittsam »pest« - dras Ben in i en grym och alltmer extrem ritual präglad av syndabockar och rädsla.",
-      "director": [
-        "Charlie Polinger"
-      ],
-      "cast": [
-        "Everett Blunck",
-        "Kayo Martin",
-        "Joel Edgerton",
-        "Kenny Rasmussen",
-        "Elliott Heffernan"
-      ],
-      "watchUrl": "https://viaplay.se/store/the-plague-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/ADF0-E450-DE60-5F64-EA99-2"
-    },
-    {
-      "provider": "Netflix",
-      "providerSlug": "netflix",
-      "title": "Born to Be a Star",
-      "url": "https://www.justwatch.com/se/film/bucky-larson-born-to-be-a-star",
-      "poster": "https://images.justwatch.com/poster/239857291/s592/bucky-larson-born-to-be-a-star.jpg",
-      "year": 2011,
-      "runtime": 97,
-      "genres": [
-        "Komedi"
-      ],
-      "rating": "38",
-      "ratingScale": "100",
-      "description": "Historien kretsar kring en nördig kille som upptäcker att hans pryda, tillknäppta föräldrar var världsberömda porrstjärnor på 70-talet. Detta får honom att lämna småstaden i Iowa för Hollywood, där han hoppas följa i sina föräldrars fotspår och bli den största porrstjärnan någonsin.",
-      "director": [
-        "Tom Brady"
-      ],
-      "cast": [
-        "Nick Swardson",
-        "Christina Ricci",
-        "Don Johnson",
-        "Stephen Dorff",
-        "Ido Mosseri"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://www.netflix.com/title/70124560"
-    },
-    {
-      "provider": "SVT Play",
-      "providerSlug": "svt",
-      "title": "Speechless - Kampen om USA:s campus",
-      "url": "https://www.justwatch.com/se/film/speechless-kampen-om-usa-s-campus",
-      "poster": "https://images.justwatch.com/poster/347366137/s592/speechless-kampen-om-usa-s-campus.jpg",
-      "year": 2026,
-      "runtime": 173,
-      "genres": [
-        "Dokumentär"
-      ],
-      "description": "Filmaren Ric Bienstock undersöker USA:s universitet och kampen om uttrycksfrihet och makt som eskalerar till ett kulturkrig.Amerikansk dokumentär från 2026. En film i satsningen Why Freedom.",
-      "watchUrl": "https://www.svtplay.se/video/8Wv62N1/speechless-kampen-om-usa-s-campus?id=KkAw92w"
-    },
-    {
-      "provider": "TV4 Play",
-      "providerSlug": "tv4-play",
-      "title": "A Taste of Christmas",
-      "url": "https://www.justwatch.com/se/film/a-taste-of-christmas",
-      "poster": "https://images.justwatch.com/poster/238875690/s592/a-taste-of-christmas.jpg",
-      "year": 2020,
-      "runtime": 80,
-      "genres": [
-        "Komedi",
-        "Romantik"
-      ],
-      "description": "Natalie och kocken Stefano måste hjälpa hennes kusin Francesca med hennes restaurang, så att den är klar för öppning lagom till jul.",
-      "director": [
-        "Damián Romay"
-      ],
-      "cast": [
-        "Anni Krueger",
-        "Gilles Marini",
-        "Nia Vardalos",
-        "Andrew Brodeur",
-        "Emma Myers"
-      ],
-      "watchUrl": "https://www.tv4play.se/program/4846180a4cee8b830995/a-taste-of-christmas"
-    },
-    {
-      "provider": "HBO Max",
-      "providerSlug": "hbo-max",
-      "title": "Stargate - en julberättelse",
-      "url": "https://www.justwatch.com/se/film/stargate-en-julberattelse",
-      "poster": "https://images.justwatch.com/poster/339002326/s592/stargate-en-julberattelse.jpg",
-      "year": 2025,
       "runtime": 90,
       "genres": [
-        "Drama",
-        "Barn och familj"
-      ],
-      "description": "Tioåriga Ronja bor i ett hyreshus men drömmer om en timmerstuga i skogen, där vargarna ylar under den stjärnklara himlen. Det är december och pappa är arbetslös igen, ända tills han en dag får jobb som julgransförsäljare. Äntligen doftar lägenheten av granris, och kylskåpet är fullt - om än bara för en kort stund. Men ibland blir frestelserna för stora för pappa, och Ronja och storasyster Melissa måste klara sig själva. Tillsammans tar de över jobbet som julgransförsäljare och får erfara att även om livet kan vara riktigt tufft så kommer man långt med ett snabbtänkt huvud, lekfull optimism och en handfull goda hjälpare.",
-      "director": [
-        "Ida Sagmo Tvedte"
-      ],
-      "cast": [
-        "Bartek Kaminski",
-        "Tevje Espeland",
-        "Staffan Göthe",
-        "Jan Gunnar Røise"
-      ],
-      "contentRating": "7",
-      "watchUrl": "https://play.hbomax.com/show/2358db1d-e5be-4277-905e-2b0f6b707d27?utm_source=universal_search"
-    },
-    {
-      "provider": "Prime Video",
-      "providerSlug": "amazon-prime-video",
-      "title": "Hjärntvättad",
-      "url": "https://www.justwatch.com/se/film/hjarntvattad",
-      "poster": "https://images.justwatch.com/poster/8738467/s592/hjarntvattad.jpg",
-      "year": 1962,
-      "runtime": 126,
-      "genres": [
-        "Drama",
-        "Mysterium och thriller"
-      ],
-      "rating": "81",
-      "ratingScale": "100",
-      "description": "En amerikansk patrull tas till fånga av kommunistiska trupper och hjärntvättas för att sedan vända tillbaka till Amerika som ryska spioner.",
-      "director": [
-        "John Frankenheimer"
-      ],
-      "cast": [
-        "Frank Sinatra",
-        "Laurence Harvey",
-        "Angela Lansbury",
-        "Janet Leigh",
-        "James Gregory"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ad6f5bb6-a4c2-4d4b-a588-35d9f33e91d2"
-    },
-    {
-      "provider": "Viaplay",
-      "providerSlug": "viaplay",
-      "title": "Vårt löfte",
-      "url": "https://www.justwatch.com/se/film/vart-lofte",
-      "poster": "https://images.justwatch.com/poster/354614614/s592/vart-lofte.jpg",
-      "year": 2026,
-      "runtime": 108,
-      "genres": [
-        "Drama"
-      ],
-      "description": "När TV-programledaren och tidigare professionella simmare Maria upptäcker att hennes man och tidigare tränare har hamnat i centrum för en rad offentliga anklagelser om sexuella övergrepp, tvingas hon att se med nya ögon på förhållandet som har varit grunden för hennes liv. Kan kärleken överleva när tvivlet infinner sig och sanningen utmanas?",
-      "director": [
-        "Pernille Fischer Christensen"
-      ],
-      "cast": [
-        "Danica Ćurčić",
-        "Lars Ranthe",
-        "Claus Maack Bahnsen",
-        "Sofie Torp",
-        "Rasmus Botoft"
-      ],
-      "watchUrl": "https://viaplay.se/store/vores-lofte-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/5B19-B5D6-C145-4899-30B8-F"
-    },
-    {
-      "provider": "Netflix",
-      "providerSlug": "netflix",
-      "title": "En underbar jävla jul",
-      "url": "https://www.justwatch.com/se/film/a-holy-mess",
-      "poster": "https://images.justwatch.com/poster/292998337/s592/a-holy-mess.jpg",
-      "year": 2015,
-      "runtime": 108,
-      "genres": [
-        "Komedi",
-        "Drama",
-        "Producerat i Europa"
-      ],
-      "description": "27-åriga Simon och Oscar har varit ett par i tre år. Tillsammans med sin nära vän Cissi har de köpt ett \"karaktärsfullt\" hus i Bromma. Det är i stort behov av renovering men ett rum på övervåningen har de prioriterat. Barnkammaren. Den är klar! Cissi är i nionde månaden. Vem är pappan? Det kan vara Oscar ELLER Simon… Tillsammans ska trion bilda familj. Detta är dock en hemlighet som de skjutit på att berätta för sina egna familjer i snart ett år. Nu finns det ingen återvändo, det kan inte vänta längre. Hemligheten måste fram! Och vilken tidpunkt vore mer perfekt än julafton – toleransens högtid. Dagen då alla måste älska varandra, och vara snälla mot varandra. Jesus födelsedag!",
-      "director": [
-        "Helena Bergström"
-      ],
-      "cast": [
-        "Maria Lundqvist",
-        "Robert Gustafsson",
-        "Anastasios Soulis",
-        "Anton Lundqvist",
-        "Rakel Wärmländer"
-      ],
-      "contentRating": "7",
-      "watchUrl": "https://www.netflix.com/title/81233381"
-    },
-    {
-      "provider": "SVT Play",
-      "providerSlug": "svt",
-      "title": "Once Upon a Time in Hollywood",
-      "url": "https://www.justwatch.com/se/film/once-upon-a-time-in-hollywood",
-      "poster": "https://images.justwatch.com/poster/293860143/s592/once-upon-a-time-in-hollywood.jpg",
-      "year": 2019,
-      "runtime": 162,
-      "genres": [
-        "Komedi",
-        "Drama",
-        "Mysterium och thriller"
-      ],
-      "rating": "89",
-      "ratingScale": "100",
-      "description": "Filmen utspelar sig 1969 i Los Angeles, där allt håller på att förändras. TV-stjärnan Rick Dalton och hans stuntman Cliff Booth navigerar genom en industri som de knappt känner igen längre i denna hyllning till de sista ögonblicken i Hollywoods gyllene era.",
-      "director": [
-        "Quentin Tarantino"
-      ],
-      "cast": [
-        "Leonardo DiCaprio",
-        "Brad Pitt",
-        "Margot Robbie",
-        "Emile Hirsch",
-        "Margaret Qualley"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://www.svtplay.se/video/KBMYGNM/once-upon-a-time-in-hollywood?id=e6db2x9"
-    },
-    {
-      "provider": "TV4 Play",
-      "providerSlug": "tv4-play",
-      "title": "A Christmas Cookbook",
-      "url": "https://www.justwatch.com/se/film/the-christmas-cookbook",
-      "poster": "https://images.justwatch.com/poster/356265789/s592/the-christmas-cookbook.jpg",
-      "year": 2025,
-      "runtime": 81,
-      "genres": [
-        "Drama",
-        "Romantik"
-      ],
-      "description": "Nyblivna singeln Veronica träffar X-Mas Club, en informell grupp matälskande singlar som lagar mat och umgås, grundad av fotografen Cullen.",
-      "director": [
-        "Mars Horodyski"
-      ],
-      "cast": [
-        "Ashley Newbrough",
-        "Franco Lo Presti",
-        "Erica Deutschman",
-        "Zoe Doyle",
-        "Patrice Goodman"
-      ],
-      "watchUrl": "https://www.tv4play.se/program/b931ad5fb22781654d65/a-christmas-cookbook"
-    },
-    {
-      "provider": "HBO Max",
-      "providerSlug": "hbo-max",
-      "title": "Holiday Touchdown: A Bills Love Story",
-      "url": "https://www.justwatch.com/se/film/holiday-touchdown-a-bills-love-story",
-      "poster": "https://images.justwatch.com/poster/338129290/s592/holiday-touchdown-a-bills-love-story.jpg",
-      "year": 2025,
-      "runtime": 84,
-      "genres": [
-        "Komedi",
-        "Drama",
-        "Barn och familj",
-        "Romantik"
-      ],
-      "rating": "42",
-      "ratingScale": "100",
-      "description": "Gnistan tänds mellan två Buffalo Bills-fans när de försöker ta reda på vem som är den mystiska julklappsgivaren.",
-      "director": [
-        "Dustin Rikert"
-      ],
-      "cast": [
-        "Holland Roden",
-        "Matthew Daddario",
-        "Joe Pantoliano",
-        "Tracy Pollan",
-        "Caroline Aaron"
-      ],
-      "watchUrl": "https://play.hbomax.com/show/8f96a8c0-ac41-4809-9017-f8a24d3a4c01?utm_source=universal_search"
-    },
-    {
-      "provider": "Prime Video",
-      "providerSlug": "amazon-prime-video",
-      "title": "The Apprentice",
-      "url": "https://www.justwatch.com/se/film/the-apprentice-2024",
-      "poster": "https://images.justwatch.com/poster/321930797/s592/the-apprentice-2024.jpg",
-      "year": 2024,
-      "runtime": 122,
-      "genres": [
-        "Drama",
-        "Historia"
-      ],
-      "rating": "82",
-      "ratingScale": "100",
-      "description": "I en tid då New Yorks skyline förändras lika snabbt som makten skiftar bakom kulisserna stiger en ung och ambitiös Donald J. Trump fram. 1970-talets Manhattan är en grogrund för stora drömmar och större risker, och Trump är fast besluten att lämna sin fars skugga och skriva sitt eget namn i stadens betong. På vägen till toppen möter han Roy Cohn, en politisk fixare och advokat med förmågan att manipulera både lagen och pressen. Under Cohns vägledning förvandlas Trump till en maktspelare utan samvete, där gränsen mellan framgång och fördärv suddas ut. Deras strategi av lögner, hot och mediespektakel banar väg för en framtid som ingen hade kunnat förutse.",
-      "director": [
-        "Ali Abbasi"
-      ],
-      "cast": [
-        "Sebastian Stan",
-        "Jeremy Strong",
-        "Martin Donovan",
-        "Maria Bakalova",
-        "Catherine McNally"
-      ],
-      "contentRating": "11",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4b464461-4a74-4a24-9499-a369caa7dd34"
-    },
-    {
-      "provider": "Viaplay",
-      "providerSlug": "viaplay",
-      "title": "The Gift",
-      "url": "https://www.justwatch.com/se/film/the-gift-2000",
-      "poster": "https://images.justwatch.com/poster/180992132/s592/the-gift-2000.jpg",
-      "year": 2000,
-      "runtime": 112,
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Skräck",
-        "Mysterium och thriller"
-      ],
-      "rating": "87",
-      "ratingScale": "100",
-      "description": "I den idylliska staden Brixton, försörjer sig den unga änkan Annie Wilson som traktens spåkvinna. Hennes synska gåva gör att hon med hjälp av tarotkort får föraningar om framtiden. När fästmön till skolans rektor plötsligt försvinner, befarar den lokala polisen att ett brott har begåtts. Efter fruktlösa försök att finna flickan, kontaktar polisen motvilligt till slut Annie. Hon får snart fasansfulla syner där hon ser den försvunna flickans döda kropp. Men ju mer Annie dras in i mordutredningen, desto hotfullare och mer skräckinjagande blir hennes syner.",
-      "director": [
-        "Sam Raimi"
-      ],
-      "cast": [
-        "Cate Blanchett",
-        "Giovanni Ribisi",
-        "Keanu Reeves",
-        "Katie Holmes",
-        "Greg Kinnear"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://viaplay.se/store/the-gift-2000?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/348B-B5D6-0184-88DC-66B2-7"
-    },
-    {
-      "provider": "Netflix",
-      "providerSlug": "netflix",
-      "title": "Gail Daughtry and the Celebrity Sex Pass",
-      "url": "https://www.justwatch.com/se/film/gail-daughtry-and-the-celebrity-sex-pass",
-      "poster": "https://images.justwatch.com/poster/345858302/s592/gail-daughtry-and-the-celebrity-sex-pass.jpg",
-      "year": 2026,
-      "runtime": 94,
-      "genres": [
-        "Komedi"
-      ],
-      "rating": "61",
-      "ratingScale": "100",
-      "description": "Småstadsfrisören Gail Daughtrys värld vänds upp och ner när hennes fästman ligger med sitt ”frikort”. Sviken reser Gail impulsivt till Los Angeles med sin bästa vän Otto för att rädda bröllopet och jämna ut oddsen med sitt eget frikort: Jon Hamm. Med hjälp av en Hollywoodassistent, en paparazzo och skådespelaren John Slattery hamnar de mitt bland kändisar och lönnmördare på jakt efter Hamm.",
-      "director": [
-        "David Wain"
-      ],
-      "cast": [
-        "Zoey Deutch",
-        "John Slattery",
-        "Ken Marino",
-        "Miles Gutierrez-Riley",
-        "Ben Wang"
-      ],
-      "contentRating": "16+",
-      "watchUrl": "https://www.netflix.com/title/83128963"
-    },
-    {
-      "provider": "SVT Play",
-      "providerSlug": "svt",
-      "title": "Drömmarnas liga",
-      "url": "https://www.justwatch.com/se/film/drommarnas-liga",
-      "poster": "https://images.justwatch.com/poster/355689942/s592/drommarnas-liga.jpg",
-      "year": 2026,
-      "runtime": 30,
-      "genres": [
-        "Dokumentär"
-      ],
-      "description": "Kan Andreas ”Granen” Granqvist frälsa Ängelholms FF eller lurar ett svidande svek vid sidlinjen? Det här är historien om när en man skulle förverkliga den lilla klubbens drömmar om att ta klivet upp i fotbollens finrum. En berättelse om vikten av att våga drömma stort och aldrig ge sig - även när det inte blev som man tänkt. Svensk dokumentär av Henrik Ringnér.",
-      "cast": [
-        "Andreas Granqvist"
-      ],
-      "watchUrl": "https://www.svtplay.se/video/8WvrP1B/drommarnas-liga?id=86d1gLB"
-    },
-    {
-      "provider": "TV4 Play",
-      "providerSlug": "tv4-play",
-      "title": "Hälsoresan - En smal film av stor vikt",
-      "url": "https://www.justwatch.com/se/film/the-health-journey",
-      "poster": "https://images.justwatch.com/poster/292093788/s592/the-health-journey.jpg",
-      "year": 1999,
-      "runtime": 105,
-      "genres": [
-        "Komedi",
-        "Producerat i Europa"
-      ],
-      "rating": "6",
-      "ratingScale": "100",
-      "description": "Den ständigt aningslöse Stig Helmer och hans levnadsglade kompis Ole är tillbaka. Tillsammans provar de på det allra senaste i hälsobranschen och inom \"New Age\". Efter en skilsmässa återvänder Stig Helmer till Sverige och förvandlas till en riktig soffpotatis – tycker hans mamma. Men för Stig Helmer är det viktigare att veta vad den nyinflyttade grannen Rebecca tycker. Det är kanske dags att göra något åt saken.",
-      "director": [
-        "Lasse Åberg"
-      ],
-      "cast": [
-        "Lasse Åberg",
-        "Jon Skolmen",
-        "Anna Norberg",
-        "Mats Bergman",
-        "Ia Langhammer"
-      ],
-      "watchUrl": "https://www.tv4play.se/program/e37dab5bd4f1764dcce6/halsoresan"
-    },
-    {
-      "provider": "HBO Max",
-      "providerSlug": "hbo-max",
-      "title": "Single on the 25th",
-      "url": "https://www.justwatch.com/se/film/single-on-the-25th",
-      "poster": "https://images.justwatch.com/poster/338897039/s592/single-on-the-25th.jpg",
-      "year": 2025,
-      "runtime": 84,
-      "genres": [
-        "Komedi",
-        "Drama",
-        "Romantik"
-      ],
-      "description": "En kvinna som firar jul ensam i storstaden finner en oväntad vän när hon lär känna sin granne.",
-      "director": [
-        "Jonathan Wright"
-      ],
-      "cast": [
-        "Lyndsy Fonseca",
-        "Daniel Lissing",
-        "Teneisha Collins",
-        "Lauren Spencer-Smith",
-        "Victor Andres Trelles Turgeon"
-      ],
-      "watchUrl": "https://play.hbomax.com/show/cb05ed3e-273b-4a9f-be39-687004d8cdee?utm_source=universal_search"
-    },
-    {
-      "provider": "Prime Video",
-      "providerSlug": "amazon-prime-video",
-      "title": "I nattens hetta",
-      "url": "https://www.justwatch.com/se/film/in-the-heat-of-the-night",
-      "poster": "https://images.justwatch.com/poster/295618602/s592/in-the-heat-of-the-night.jpg",
-      "year": 1967,
-      "runtime": 109,
-      "genres": [
         "Deckare",
         "Drama",
-        "Mysterium och thriller"
-      ],
-      "rating": "89",
-      "ratingScale": "100",
-      "description": "Virgil Tibbs är på genomresa i södra USA och grips för ett mord endast på grund av sin svarta hud. När det visar sig att han i själva verket är oskyldig och därtill polis-specialiserad på mord låter hans chef i Philadelphia honom stanna kvar för att bistå den lokala polismyndigheten. Det blir en svår uppgift för Virgil, såväl att lösa mordgåtan som att handskas med fördomarna från lokalbefolkningen, inte minst från sin kollega Bill. Flerfaldigt Oscarsbelönad.",
-      "director": [
-        "Norman Jewison"
-      ],
-      "cast": [
-        "Sidney Poitier",
-        "Rod Steiger",
-        "Warren Oates",
-        "Lee Grant",
-        "Larry Gates"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fd4d9c2a-a29c-4081-95c9-b4c74a99079b"
-    },
-    {
-      "provider": "Viaplay",
-      "providerSlug": "viaplay",
-      "title": "Köpenhamn finns inte",
-      "url": "https://www.justwatch.com/se/film/copenhagen-does-not-exist",
-      "poster": "https://images.justwatch.com/poster/346563079/s592/copenhagen-does-not-exist.jpg",
-      "year": 2023,
-      "runtime": 99,
-      "genres": [
-        "Drama"
-      ],
-      "description": "Köpenhamn, Danmark. Medan den unga Ida fortfarande är försvunnen förhörs Sander av två män i en tom lägenhet.",
-      "director": [
-        "Martin Skovbjerg"
-      ],
-      "cast": [
-        "Angela Bundalovic",
-        "Jonas Holst Schmidt",
-        "Zlatko Burić",
-        "Christopher Læssø",
-        "Vilmer Trier Brøgger"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://viaplay.se/film/copenhagen-does-not-exist-2022?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/EB9F-4816-A21D-4DB3-9BDA-O"
-    },
-    {
-      "provider": "Netflix",
-      "providerSlug": "netflix",
-      "title": "Blonde Ambition",
-      "url": "https://www.justwatch.com/se/film/blonde-ambition",
-      "poster": "https://images.justwatch.com/poster/181341852/s592/blonde-ambition.jpg",
-      "year": 2007,
-      "runtime": 93,
-      "genres": [
-        "Komedi",
-        "Romantik"
-      ],
-      "rating": "34",
-      "ratingScale": "100",
-      "description": "Staden som aldrig sover ska få träffa tjejen som aldrig ger upp. Jessica Simpson spelar Katie Gregerstitch, en småstadsskönhet från Oklahoma som har åkt till New York för att besöka sin pojkvän. Men efter att hon finner honom i armarna på en annan kvinna bestämmer Katie sig för att dumpa honom och finna sig själv istället.",
-      "director": [
-        "Scott Marshall"
-      ],
-      "cast": [
-        "Jessica Simpson",
-        "Luke Wilson",
-        "Rachael Leigh Cook",
-        "Penelope Ann Miller",
-        "Andy Dick"
-      ],
-      "contentRating": "Från 11 år",
-      "watchUrl": "https://www.netflix.com/title/70075021"
-    },
-    {
-      "provider": "SVT Play",
-      "providerSlug": "svt",
-      "title": "X",
-      "url": "https://www.justwatch.com/se/film/x",
-      "poster": "https://images.justwatch.com/poster/292582081/s592/x.jpg",
-      "year": 2022,
-      "runtime": 105,
-      "genres": [
-        "Skräck",
         "Mysterium och thriller"
       ],
       "rating": "86",
       "ratingScale": "100",
-      "description": "Ett filmteam hyr in sig på en avlägsen gård i Texas för att ostört kunna spela in en vuxenfilm som de hoppas ska göra dem både rika och berömda. Stripporna Maxine och Bobby-Lynne ska agera framför kameran tillsammans med Bobby-Lynnes pojkvän Jackson. Maxines pojkvän, producenten Wayne, peppar teamet med visioner av deras förmodat fantastiska framtid i porrfilmsbranschen. Regissören RJ är en känslig själ som dyrkar avant garde-film och hävdar att porr absolut kan vara konst. Hans tillbakadragna tjej Lorraine är städslad för att sköta mickbommen. Men det äldre par som filmteamet hyr huset av visar sig ha en egen agenda och börjar snart att terrorisera sina hyresgäster, som i stället för att slutföra filmen måste slåss för sina liv.",
+      "description": "En ung kringresande knivförsäljare väntar på en försenad tankbil vid en bensinstation mitt ute i ingenstans i Arizona när han kastas in i ett fruktansvärt gisslandrama när det dyker upp två likaledes strandsatta bankrånare som inte har några som helst skrupler och inte tvekar att ta till våld – eller kallt, hårt stål – för att försvara sitt blodbesudlade rånbyte.",
       "director": [
-        "Ti West"
+        "Francis Galluppi"
       ],
       "cast": [
-        "Mia Goth",
-        "Jenna Ortega",
-        "Brittany Snow",
-        "Kid Cudi",
-        "Martin Henderson"
+        "Jim Cummings",
+        "Jocelin Donahue",
+        "Richard Brake",
+        "Nicholas Logan",
+        "Michael Abbott Jr."
       ],
       "contentRating": "15",
-      "watchUrl": "https://www.svtplay.se/video/KnDgRwd/x?id=jJdaEAA"
+      "watchUrl": "https://www.svtplay.se/video/jQ7Egzv/the-last-stop-in-yuma-county?id=82ddQm4"
     },
     {
       "provider": "TV4 Play",
       "providerSlug": "tv4-play",
-      "title": "Prey for the Devil",
-      "url": "https://www.justwatch.com/se/film/the-devils-light",
-      "poster": "https://images.justwatch.com/poster/301245365/s592/the-devils-light.jpg",
-      "year": 2022,
-      "runtime": 93,
+      "title": "Jägarna",
+      "url": "https://www.justwatch.com/se/film/the-hunters",
+      "poster": "https://images.justwatch.com/poster/292524013/s592/the-hunters.jpg",
+      "year": 1996,
+      "runtime": 113,
       "genres": [
-        "Skräck",
-        "Mysterium och thriller"
+        "Deckare",
+        "Mysterium och thriller",
+        "Producerat i Europa"
       ],
-      "rating": "70",
+      "rating": "45",
       "ratingScale": "100",
-      "description": "Syster Ann tror att hon svarar på ett kall att bli den första kvinnliga exorcisten, men vem - eller vad - har kallat henne? Som svar på de ökande fallen av demonisk besatthet söker Ann sig till en skola för exorcism som har öppnats av den katolska kyrkan. Hittills har skolorna endast tränat präster i exorcism, men en professor känner igen syster Anns gåvor och är villig att utbilda henne. Tillsammans med sin studentkollega fader Dante kämpar hon för en ung flickas själ, som syster Ann tror är besatt av samma demon som plågade hennes mor för många år sedan. Ann är fast besluten att utrota det onda men inser snart att djävulen har fått henne dit han vill.",
+      "description": "Erik har arbetat som polis i Stockholm i många år. Efter ett skottdrama söker han ny tjänst i Norrland där han är uppväxt. Mycket har hänt medan han varit borta, och Eriks polisattityd passar inte längre in i ett samhälle som styrs av oskrivna lagar. I samband med en jakthärva sätts alla de okontrollerade och brutala krafterna i rörelse…",
       "director": [
-        "Daniel Stamm"
+        "Kjell Sundvall"
       ],
       "cast": [
-        "Jacqueline Byers",
-        "Colin Salmon",
-        "Christian Navarro",
-        "Lisa Palfrey",
-        "Nicholas Ralph"
+        "Rolf Lassgård",
+        "Lennart Jähkel",
+        "Jarmo Mäkinen",
+        "Tomas Norström",
+        "Thomas Hedengran"
       ],
       "contentRating": "15",
-      "watchUrl": "https://www.tv4play.se/program/dc9271fa3dc83bc8a1b9/prey-for-the-devil"
+      "watchUrl": "https://www.tv4play.se/program/74ed2124c27405288280/jagarna-1"
     },
     {
       "provider": "HBO Max",
       "providerSlug": "hbo-max",
-      "title": "Beetlejuice Beetlejuice",
-      "url": "https://www.justwatch.com/se/film/beetlejuice-2",
-      "poster": "https://images.justwatch.com/poster/320071474/s592/beetlejuice-2.jpg",
+      "title": "The Pelicot Rape Case",
+      "url": "https://www.justwatch.com/se/film/the-pelicot-rape-case-a-town-on-trial",
+      "poster": "https://images.justwatch.com/poster/332067289/s592/the-pelicot-rape-case-a-town-on-trial.jpg",
       "year": 2024,
-      "runtime": 105,
+      "runtime": 66,
       "genres": [
-        "Komedi",
-        "Fantasy",
-        "Skräck"
+        "Dokumentär"
       ],
-      "rating": "84",
+      "rating": "30",
       "ratingScale": "100",
-      "description": "Efter en oväntad familjetragedi återvänder tre generationer av Deetz-familjen hem till Winter River. Fortfarande hemsökt av Beetlejuice vänds Lydias liv upp och ner när hennes rebelliska tonårsdotter Astrid upptäcker den mystiska modellen av staden på vinden och porten till livet efter detta öppnas av misstag. När problem uppstår i båda världarna, är det bara en tidsfråga innan någon säger Beetlejuices namn tre gånger och den skojfriske demonen återvänder för att släppa loss sin alldeles egna form av förödelse.",
-      "director": [
-        "Tim Burton"
-      ],
-      "cast": [
-        "Michael Keaton",
-        "Winona Ryder",
-        "Catherine O'Hara",
-        "Jenna Ortega",
-        "Justin Theroux"
-      ],
-      "contentRating": "11",
-      "watchUrl": "https://play.hbomax.com/show/69f69c59-fc16-402d-a1ad-cf8ea698b0e5?utm_source=universal_search"
+      "description": "Vi tittar närmare på rättegången mot Dominique Pelicot, den man som drogade sin hustru Gisèle och lät över 70 män våldta henne. Hur kom han undan så länge och hur blev han ett sådant monster?",
+      "watchUrl": "https://play.hbomax.com/video/watch/f543f962-10c0-4333-9d67-76c1158811ca?utm_source=universal_search"
     },
     {
       "provider": "Prime Video",
       "providerSlug": "amazon-prime-video",
-      "title": "I hetaste laget",
-      "url": "https://www.justwatch.com/se/film/some-like-it-hot",
-      "poster": "https://images.justwatch.com/poster/292161013/s592/some-like-it-hot.jpg",
-      "year": 1959,
-      "runtime": 123,
+      "title": "Et Tu",
+      "url": "https://www.justwatch.com/se/film/et-tu",
+      "poster": "https://images.justwatch.com/poster/328370811/s592/et-tu.jpg",
+      "year": 2025,
+      "runtime": 101,
       "genres": [
         "Komedi",
-        "Deckare",
-        "Musik och musikal",
-        "Romantik"
+        "Skräck",
+        "Mysterium och thriller"
       ],
-      "rating": "93",
-      "ratingScale": "100",
-      "description": "När Chicagomusikerna Joe och Jerry av en händelse blir vittnen till en skottlossning mellan rivaliserande gäng, hoppar de snabbt på ett tåg till Florida, förklädda till Josephine och Daphne, två nya medlemmar i ett tjejjazzband. Förklädnaden fungerar perfekt... ända tills en kärlekskrank sångerska faller för \"Josephine\", en gammal playboy förälskar sig i \"Daphne\" och en maffiaboss vägrar att gå på deras bluff!",
-      "director": [
-        "Billy Wilder"
-      ],
+      "description": "En pressad regissör drivs mot vansinne under en regional uppsättning av Julius Caesar. När svartsjuka, paranoia och ett blodigt förflutet väcks till liv i den gamla teatern, lockas han in i ett mörker där mord kan bli enda vägen ut.",
       "cast": [
-        "Tony Curtis",
-        "Jack Lemmon",
-        "Marilyn Monroe",
-        "George Raft",
-        "Pat O'Brien"
+        "Lou Diamond Phillips",
+        "Malcolm McDowell",
+        "Isabella Blake-Thomas",
+        "Rachel Alig",
+        "Brennan Keel Cook"
       ],
-      "contentRating": "11",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e02be4f0-2fb0-440e-963d-9435063e86c1"
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ac78338b-0cdb-46b3-bf88-25f2bb4dae59"
     },
     {
       "provider": "Viaplay",
       "providerSlug": "viaplay",
-      "title": "The Walk",
-      "url": "https://www.justwatch.com/se/film/the-walk",
-      "poster": "https://images.justwatch.com/poster/102615660/s592/the-walk.jpg",
-      "year": 2015,
-      "runtime": 123,
+      "title": "The Woman",
+      "url": "https://www.justwatch.com/se/film/the-woman",
+      "poster": "https://images.justwatch.com/poster/250338158/s592/the-woman.jpg",
+      "year": 2011,
+      "runtime": 102,
       "genres": [
-        "Action och äventyr",
         "Drama",
-        "Historia"
+        "Skräck",
+        "Mysterium och thriller"
       ],
-      "rating": "87",
+      "rating": "71",
       "ratingScale": "100",
-      "description": "Endast en man har lyckats gå på lina mellan de två World Trade Center-tornen. Hans namn var Philippe Petit, en fransk lindansare, och det hela ägde rum den 7 augusti 1974.",
+      "description": "Hon är den sista överlevande medlemmen av en våldsam klan som har strukit omkring på USA:s nordöstra kust i årtionden. När hennes sista släkting dödas i en strid med polisen lämnas hon ensam, allvarligt skadad och sårbar. Hon blir ett alltför lätt byte för en av ortens jägare, den framgångsrike småstadsadvokaten och allvarligt störde familjefadern Chris Cleek. Med sin skruvade världsbild bestämmer sig Cleek för att ta sig an ett vansinnesprojekt - att fånga och \"civilisera\" kvinnan. Det är ett beslut som snart kommer att utsätta såväl Cleek, hans familj som kvinnan för livsfara.",
       "director": [
-        "Robert Zemeckis"
+        "Lucky McKee"
       ],
       "cast": [
-        "Joseph Gordon-Levitt",
-        "Ben Kingsley",
-        "Charlotte Le Bon",
-        "James Badge Dale",
-        "Clément Sibony"
+        "Pollyanna McIntosh",
+        "Sean Bridgers",
+        "Angela Bettis",
+        "Lauren Ashley Carter",
+        "Zach Rand"
       ],
-      "contentRating": "7",
-      "watchUrl": "https://viaplay.se/film/the-walk-2015?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/4041-53CA-91FF-5294-1567-O"
+      "contentRating": "15",
+      "watchUrl": "https://viaplay.se/store/woman-the-2011?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/73D3-82D1-A123-3EEB-4B4B-2"
     },
     {
       "provider": "Netflix",
       "providerSlug": "netflix",
+      "title": "I flesta laget",
+      "url": "https://www.justwatch.com/se/film/multiplicity",
+      "poster": "https://images.justwatch.com/poster/338731241/s592/multiplicity.jpg",
+      "year": 1996,
+      "runtime": 113,
+      "genres": [
+        "Komedi",
+        "Romantik",
+        "Science-Fiction"
+      ],
+      "rating": "81",
+      "ratingScale": "100",
+      "description": "Doug har ett problem - han får inte tiden att räcka till. När han renoverar ett institut för genetisk forskning erbjuds han att bli klonad och få kopior av sig själv.",
+      "director": [
+        "Harold Ramis"
+      ],
+      "cast": [
+        "Michael Keaton",
+        "Andie MacDowell",
+        "Harris Yulin",
+        "Eugene Levy",
+        "Zack Duhame"
+      ],
+      "contentRating": "Från 7 år",
+      "watchUrl": "https://www.netflix.com/title/780654"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "The Post",
+      "url": "https://www.justwatch.com/se/film/the-post",
+      "poster": "https://images.justwatch.com/poster/36098148/s592/the-post.jpg",
+      "year": 2017,
+      "runtime": 116,
+      "genres": [
+        "Drama",
+        "Historia",
+        "Mysterium och thriller",
+        "Krig"
+      ],
+      "rating": "93",
+      "ratingScale": "100",
+      "description": "1971 hjälpte Washington Post till att sprida de hemligstämplade Pentagonpapperna, som läcktes av en tidigare anställd vid USA:s försvarsdepartement. I dessa avslöjades oroväckande och tidigare okända fakta om landets inblandning i Vietnamkriget.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "cast": [
+        "Meryl Streep",
+        "Tom Hanks",
+        "Sarah Paulson",
+        "Bob Odenkirk",
+        "Tracy Letts"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.svtplay.se/video/KRo2ABY/the-post?id=8rQLWWP"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Captain Fantastic - En annorlunda pappa",
+      "url": "https://www.justwatch.com/se/film/captain-fantastic",
+      "poster": "https://images.justwatch.com/poster/292888756/s592/captain-fantastic.jpg",
+      "year": 2016,
+      "runtime": 119,
+      "genres": [
+        "Komedi",
+        "Drama"
+      ],
+      "rating": "94",
+      "ratingScale": "100",
+      "description": "Ben har skapat ett paradis för sig och sina sex barn i nordvästra USAs djupa skogar, lagom långt bort från övrig familj och vänner. Där uppfostrar han dem till att bli starka, bildade och självständiga individer. Men en plötslig händelse tvingar den udda familjen att lämna sitt trygga hem och återvända till civilisationen.  Där tvingas Ben försvara och utvärdera det sätt han valt att leva med sina barn inför både sig själv, barnen och sin omgivning. Det råder ingen tvekan om att han är världens bästa pappa, men frågan är om sättet han valt att leva verkligen passar dem alla.",
+      "director": [
+        "Matt Ross"
+      ],
+      "cast": [
+        "Viggo Mortensen",
+        "George MacKay",
+        "Samantha Isler",
+        "Annalise Basso",
+        "Nicholas Hamilton"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.tv4play.se/program/365bda2e83b869cc29a1/captain-fantastic"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Lively vs Baldoni: The Hollywood Feud",
+      "url": "https://www.justwatch.com/se/film/lively-vs-baldoni-the-hollywood-feud",
+      "poster": "https://images.justwatch.com/poster/333250076/s592/lively-vs-baldoni-the-hollywood-feud.jpg",
+      "year": 2025,
+      "runtime": 52,
+      "genres": [
+        "Dokumentär"
+      ],
+      "rating": "26",
+      "ratingScale": "100",
+      "description": "Vi tittar närmare på den bittra rättstvisten mellan Blake Lively och Justin Baldoni berättad ur bådas perspektiv.",
+      "cast": [
+        "Blake Lively",
+        "Justin Baldoni"
+      ],
+      "watchUrl": "https://play.hbomax.com/video/watch/0828f663-b4ea-41fe-a1ef-9dc85eca632b?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "CHI-RAQ",
+      "url": "https://www.justwatch.com/se/film/chi-raq",
+      "poster": "https://images.justwatch.com/poster/333798538/s592/chi-raq.jpg",
+      "year": 2015,
+      "runtime": 127,
+      "genres": [
+        "Komedi",
+        "Deckare",
+        "Drama"
+      ],
+      "rating": "41",
+      "ratingScale": "100",
+      "description": "Med regi av den kritiskt rosade filmskaparen Spike Lee är Chi-Raq en modern tolkning av den gamla grekiska pjäsen \"Lysistrata\" av Aristophanes. Efter ett barn dödats av en förlupen kula leder Lysistrata en kvinnoorganisation emot våldet i Chicagos Southside-distrikt, och skapar en rörelse som utmanar den befintliga synen på ras, kän och våld i USA och världen runt.",
+      "director": [
+        "Spike Lee"
+      ],
+      "cast": [
+        "Teyonah Parris",
+        "Nick Cannon",
+        "Wesley Snipes",
+        "Angela Bassett",
+        "Samuel L. Jackson"
+      ],
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f0b952f0-4b9c-1a79-02c5-1cf2e360196b"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Valentine's Day",
+      "url": "https://www.justwatch.com/se/film/valentines-day",
+      "poster": "https://images.justwatch.com/poster/31820932/s592/valentines-day.jpg",
+      "year": 2010,
+      "runtime": 125,
+      "genres": [
+        "Komedi",
+        "Romantik"
+      ],
+      "rating": "78",
+      "ratingScale": "100",
+      "description": "En stjänspäckad ensemble briljerar i denna vansinnigt roliga och värmande romantiska komedi. Historier korsas, krockar och återkommer i denna titt på en dag i kärlekens liv. Någon som friar. Blommor som inte blir skickade. En stor hemlighet som till sist blir berättad. Tanken att \"jag dyker upp och överraskar honom\" som slutar i en överraskning för henne. Gräl, kyssar, fel val, rätt drag och mycket mycket mer. Vare sig du är nyförälskad eller har slutat älska, så kommer du att älska den här hyllningen till romantik som ser det hela från den roliga sidan.",
+      "director": [
+        "Garry Marshall"
+      ],
+      "cast": [
+        "Jessica Alba",
+        "Kathy Bates",
+        "Jessica Biel",
+        "Bradley Cooper",
+        "Eric Dane"
+      ],
+      "contentRating": "A",
+      "watchUrl": "https://viaplay.se/film/valentines-day-2010?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/E201-4B75-E22D-1788-D301-S"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Dagboken - Jag sökte dig och fann mitt hjärta",
+      "url": "https://www.justwatch.com/se/film/the-notebook",
+      "poster": "https://images.justwatch.com/poster/295034622/s592/the-notebook.jpg",
+      "year": 2004,
+      "runtime": 123,
+      "genres": [
+        "Drama",
+        "Romantik"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "\"Dagboken - Jag sökte dig och fann mitt hjärta\" är berättelsen om de unga älskande Noah Calhoun och Allie Hamilton. Tillsammans får de uppleva en passionerad sommar innan de skiljs åt på grund av klasskillnad och Andra världskriget. Efter år på skilda håll återförenas de oväntat. Historien om parets starka kärlek och om de hinder som står i vägen för den berättas decennier senare för en kvinna på ett sjukhem, en kvinna som tas om hand av en man som regelbundet kommer på besök och under dessa visiter läser högt för kvinnan ur en mystisk dagbok. Filmen är en berättelse om förlorade möjligheter, om att bli vuxen och om kärlekens magiska kraft.",
+      "director": [
+        "Nick Cassavetes"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Rachel McAdams",
+        "Gena Rowlands",
+        "James Garner",
+        "Joan Allen"
+      ],
+      "watchUrl": "https://www.netflix.com/title/60036227"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Hammarskjöld",
+      "url": "https://www.justwatch.com/se/film/hammarskjold",
+      "poster": "https://images.justwatch.com/poster/314214704/s592/hammarskjold.jpg",
+      "year": 2023,
+      "runtime": 114,
+      "genres": [
+        "Drama",
+        "Historia",
+        "Mysterium och thriller",
+        "Krig"
+      ],
+      "rating": "61",
+      "ratingScale": "100",
+      "description": "År 1961 har Dag Hammarskjöld ett år kvar på sin post som FN:s generalsekreterare. Därefter ska han flytta till sitt hus på Österlen och den efterlängtade friheten. Men samtidigt rasar det kalla kriget för fullt, och brännpunkten ligger i Kongo. Dag Hammarskjöld tar på sig uppdraget att mäkla fred och enighet i landet. Ett omöjligt uppdrag, enligt många. Ett självmordsuppdrag, enligt andra.",
+      "director": [
+        "Per Fly"
+      ],
+      "cast": [
+        "Mikael Persbrandt",
+        "Francis Chouler",
+        "Cian Barry",
+        "Colin Salmon",
+        "Sara Soulié"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.svtplay.se/video/ep3axVJ/hammarskjold?id=Kq2bJrM"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Bränd",
+      "url": "https://www.justwatch.com/se/film/burnt",
+      "poster": "https://images.justwatch.com/poster/309476056/s592/burnt.jpg",
+      "year": 2015,
+      "runtime": 100,
+      "genres": [
+        "Komedi",
+        "Drama"
+      ],
+      "rating": "86",
+      "ratingScale": "100",
+      "description": "Adam Jones  är Michelinkocken som gjort sig känd för sina oortodoxa metoder i köket. Han är en diva med tvivelaktiga kontakter och laster; kokkonstens badboy; en djävul bland kockar. Men en dag går allt överstyr, och då är det smartast att bara försvinna. När alla tror att han är död ser han sin chans – nu är det guldläge att starta upp igen, på en annan ort. Men för att lyckas kamma hem den där efterlängtade tredje Michelinstjärnan måste han locka till sig de bästa av de bästa kockarna i branschen.  En inte helt lätt uppgift då man bränt alla broar.",
+      "director": [
+        "John Wells"
+      ],
+      "cast": [
+        "Bradley Cooper",
+        "Sienna Miller",
+        "Omar Sy",
+        "Daniel Brühl",
+        "Riccardo Scamarcio"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.tv4play.se/program/afa0b4aa47712aa37a50/brand"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Mortal Kombat 2",
+      "url": "https://www.justwatch.com/se/film/mortal-kombat-2",
+      "poster": "https://images.justwatch.com/poster/344656231/s592/mortal-kombat-2.jpg",
+      "year": 2026,
+      "runtime": 116,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Fantasy",
+        "Mysterium och thriller",
+        "Science-Fiction"
+      ],
+      "rating": "81",
+      "ratingScale": "100",
+      "description": "Fansens favorithjältar - nu tillsammans med självaste Johnny Cage - ställs mot varandra i den ultimata och fullständigt skoningslösa, blodiga kampen för att besegra Shao Kahns mörka härskande, som hotar själva existensen av Earthrealm och dess försvarare.",
+      "director": [
+        "Simon McQuoid"
+      ],
+      "cast": [
+        "Karl Urban",
+        "Adeline Rudolph",
+        "Ludi Lin",
+        "Jessica McNamee",
+        "Martyn Ford"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://play.hbomax.com/show/c6b2cd04-09b3-4e4c-b3aa-36569ea18289?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Rage of Stars",
+      "url": "https://www.justwatch.com/se/film/rage-of-stars",
+      "poster": "https://images.justwatch.com/poster/347616134/s592/rage-of-stars.jpg",
+      "year": 2026,
+      "runtime": 106,
+      "genres": [
+        "Action och äventyr",
+        "Mysterium och thriller",
+        "Science-Fiction"
+      ],
+      "rating": "13",
+      "ratingScale": "100",
+      "description": "En elitpolis plågas av skrämmande syner som krossar hennes karriär. Men i mardrömmen döljer sig nyckeln – till att rädda barnen och avslöja orsaken bakom världens kaos.",
+      "cast": [
+        "Andrea Tivadar",
+        "Jord Knotter",
+        "Jack McEvoy",
+        "Elijah Rowen",
+        "Małgorzata Klara"
+      ],
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02e78e99-280d-4338-a4b1-6189850130d3"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Resan till Piemonte",
+      "url": "https://www.justwatch.com/se/film/resan-till-piemonte",
+      "poster": "https://images.justwatch.com/poster/356432016/s592/resan-till-piemonte.jpg",
+      "year": 2026,
+      "runtime": 111,
+      "genres": [
+        "Komedi",
+        "Drama",
+        "Romantik"
+      ],
+      "description": "Fyra vänner åker tillsammans till Italien, där Eva har ärvt en olivgård. Tanken är att sälja gården, men väl där väcks frågan: Vad har de egentligen i Sverige att återvända till? Italien, däremot, har sol, god mat och charmiga bybor. Och är det inte nu man ska fånga dagen och se till att förverkliga alla sina drömmar?",
+      "director": [
+        "Alexandra-Therese Keining"
+      ],
+      "cast": [
+        "Helena Bergström",
+        "Björn Kjellman",
+        "Kajsa Ernst",
+        "Kjell Bergqvist",
+        "Peter Haber"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://viaplay.se/store/resan-till-piemonte-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/DD03-8C26-CB1E-5A8B-F8E6-W"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Batman v Superman: Dawn of Justice Ultimate Edition",
+      "url": "https://www.justwatch.com/se/film/batman-v-superman-dawn-of-justice",
+      "poster": "https://images.justwatch.com/poster/6576167/s592/batman-v-superman-dawn-of-justice.jpg",
+      "year": 2016,
+      "runtime": 151,
+      "genres": [
+        "Action och äventyr",
+        "Fantasy",
+        "Science-Fiction"
+      ],
+      "rating": "76",
+      "ratingScale": "100",
+      "description": "Av rädsla för vad en gudalik superhjältes ohämmade krafter kan leda till tar sig Gothams egen brottsbekämpare an Metroplis högaktade hjälte. Samtidigt frågar sig världen vilken hjälte de faktiskt behöver, för medan Superman och Batman strider mot varandra uppstår ett nytt hot, ett hot större än något mänskligheten tidigare skådat.",
+      "director": [
+        "Zack Snyder"
+      ],
+      "cast": [
+        "Ben Affleck",
+        "Henry Cavill",
+        "Jesse Eisenberg",
+        "Gal Gadot",
+        "Amy Adams"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.netflix.com/title/80081793"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "No bears",
+      "url": "https://www.justwatch.com/se/film/no-bears",
+      "poster": "https://images.justwatch.com/poster/341382303/s592/no-bears.jpg",
+      "year": 2022,
+      "runtime": 107,
+      "genres": [
+        "Drama",
+        "Romantik"
+      ],
+      "rating": "63",
+      "ratingScale": "100",
+      "description": "Ett drama där regissören Jafar Panahi, belagd med yrkesförbud, navigerar mellan verklighet och fiktion från en liten iransk by nära den turkiska gränsen. Medan han på distans regisserar en film om ett par i exil så dras han samtidigt in i en lokal konflikt över ett påstått fotografi som hotar byns sociala normer.",
+      "director": [
+        "Jafar Panahi"
+      ],
+      "cast": [
+        "Jafar Panahi",
+        "Naser Hashemi",
+        "Bakhtiyar Panjeei",
+        "Narges Delaram",
+        "Abdolreza Heydari"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://www.svtplay.se/video/ja4gMXA/no-bears?id=8EqE1L6"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Crocodile Dundee: En storviltjägare i New York",
+      "url": "https://www.justwatch.com/se/film/crocodile-dundee",
+      "poster": "https://images.justwatch.com/poster/13615528/s592/crocodile-dundee.jpg",
+      "year": 1986,
+      "runtime": 97,
+      "genres": [
+        "Action och äventyr",
+        "Komedi"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "Paul Hogans hysteriskt roliga och charmerande insats gjorde \"Crocodile Dundee\" till 1986 års största komedisuccé! Michael J. \"Crocodile\" Dundee (Hogan) är en bekymmerslös australiensare som jagar krokodiler med bara händerna, stirrar omkull enorma vattenbufflar och dricker vanliga dödliga under bordet. Men nu står han inför det ultimata tortytestet - en resa till New York. Den vackra och envisa journalisten Sue Charlton (Linda Koslowski) får mer än bara en artikel till tidningen när \"undret från Down Under\" skakar New York i grunden.",
+      "director": [
+        "Peter Faiman"
+      ],
+      "cast": [
+        "Paul Hogan",
+        "Linda Kozlowski",
+        "Mark Blum",
+        "David Gulpilil",
+        "Michael Lombard"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.tv4play.se/program/e1e9ca140dfe993c8592/crocodile-dundee"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Evil Dead Rise",
+      "url": "https://www.justwatch.com/se/film/evil-dead-rise",
+      "poster": "https://images.justwatch.com/poster/305015874/s592/evil-dead-rise.jpg",
+      "year": 2023,
+      "runtime": 96,
+      "genres": [
+        "Skräck",
+        "Mysterium och thriller"
+      ],
+      "rating": "82",
+      "ratingScale": "100",
+      "description": "Två systrar återförenas, men glädjen blir kortvarig eftersom de måste kämpa för sina liv mot de mest mardrömslika demoner som besitter familjen.",
+      "director": [
+        "Lee Cronin"
+      ],
+      "cast": [
+        "Lily Sullivan",
+        "Alyssa Sutherland",
+        "Morgan Davies",
+        "Gabrielle Echols",
+        "Nell Fisher"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://play.hbomax.com/show/8db82f99-0c69-4a9f-b125-7e0eb1bb4dd2?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Let Me Chase This Dream",
+      "url": "https://www.justwatch.com/se/film/let-me-chase-this-dream",
+      "poster": "https://images.justwatch.com/poster/358440568/s592/let-me-chase-this-dream.jpg",
+      "year": 2025,
+      "runtime": 39,
+      "genres": [
+        "Dokumentär"
+      ],
+      "description": "Efter en traumatisk hjärnskada ger sig den kanadensiska surfotografen Bryanna Bradley ut på en 3 000 miles lång ensamvandring längs Continental Divide Trail, från gränsen mellan USA och Mexiko till Kanada. När hon utmanar sina fysiska gränser hittar hon en väg till läkning och återupptäcker sin mening med livet.",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a2513a42-8582-4813-ba01-abe744c54275"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "MIIB - Back in Black",
+      "url": "https://www.justwatch.com/se/film/men-in-black-ii",
+      "poster": "https://images.justwatch.com/poster/8840436/s592/men-in-black-ii.jpg",
+      "year": 2002,
+      "runtime": 88,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Science-Fiction"
+      ],
+      "rating": "94",
+      "ratingScale": "100",
+      "description": "När Jay undersöker ett rutinärende upptäcker han en stor intergalaktisk komplott som planerats av Serleena, ett ont rymdmonster förklätt till tjusig modell. När Serleena tar hela MIB-byggnaden som gisslan finns det bara en som kan hjälpa Jay, nämligen Kay. Kay jobbar numera på posten, lever ett stilla familjeliv och har ingen aning om att han varit en agent inom MIB. Jay måste locka tillbaka Kay från sitt trygga jobb på posten för att han tillsammans med Jay än en gång ska rädda jorden från undergång.",
+      "director": [
+        "Barry Sonnenfeld"
+      ],
+      "cast": [
+        "Tommy Lee Jones",
+        "Will Smith",
+        "Rip Torn",
+        "Lara Flynn Boyle",
+        "Johnny Knoxville"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://viaplay.se/store/men-in-black-ii-2002?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/0748-20F9-70F4-5596-25AE-4"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "url": "https://www.justwatch.com/se/film/chor-nikal-ke-bhaga-2",
+      "poster": "https://images.justwatch.com/poster/357758301/s592/chor-nikal-ke-bhaga-2.jpg",
+      "year": 2026,
+      "runtime": 112,
+      "genres": [
+        "Action och äventyr",
+        "Deckare",
+        "Drama",
+        "Mysterium och thriller"
+      ],
+      "rating": "7",
+      "ratingScale": "100",
+      "description": "Trängd och på flykt utpressas mästertjuven Neha av hämndlystna fiender att genomföra en omöjlig kupp på ett kryssningsfartyg: att stjäla en kunglig krona.",
+      "director": [
+        "Ajay Singh"
+      ],
+      "cast": [
+        "Yami Gautam Dhar",
+        "Sunny Kaushal",
+        "Shreyaa Chaudhry",
+        "Sharad Kelkar",
+        "Indraneil Sengupta"
+      ],
+      "watchUrl": "https://www.netflix.com/title/81786740"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Crooked House",
+      "url": "https://www.justwatch.com/se/film/crooked-house",
+      "poster": "https://images.justwatch.com/poster/40284058/s592/crooked-house.jpg",
+      "year": 2017,
+      "runtime": 115,
+      "genres": [
+        "Deckare",
+        "Drama",
+        "Mysterium och thriller"
+      ],
+      "rating": "75",
+      "ratingScale": "100",
+      "description": "Privatdetektiv Charles Hayward bjuds in av Sophia till hennes familjehem för att lösa mordet på hennes farfar. I huset bor hela familjen Leonidas och alla är misstänkta på ett eller annat vis då de alla har motiv. Och som om det inte vore nog har Charles en komplicerad historia med Sophia då de var ett par när de båda bodde i Kairo.",
+      "director": [
+        "Gilles Paquet-Brenner"
+      ],
+      "cast": [
+        "Glenn Close",
+        "Max Irons",
+        "Stefanie Martini",
+        "Christina Hendricks",
+        "Terence Stamp"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.svtplay.se/video/jmL9mkD/crooked-house?id=KQrw2ER"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
       "title": "Jag kommer hem igen till jul",
       "url": "https://www.justwatch.com/se/film/jag-kommer-hem-igen-till-jul",
       "poster": "https://images.justwatch.com/poster/320267183/s592/jag-kommer-hem-igen-till-jul.jpg",
@@ -1025,836 +755,1069 @@
         "Loa Falkman"
       ],
       "contentRating": "7",
-      "watchUrl": "https://www.netflix.com/title/81522199"
-    },
-    {
-      "provider": "SVT Play",
-      "providerSlug": "svt",
-      "title": "Joyland",
-      "url": "https://www.justwatch.com/se/film/joyland",
-      "poster": "https://images.justwatch.com/poster/307624291/s592/joyland.jpg",
-      "year": 2022,
-      "runtime": 127,
-      "genres": [
-        "Komedi",
-        "Deckare",
-        "Drama",
-        "Romantik"
-      ],
-      "rating": "64",
-      "ratingScale": "100",
-      "description": "Pakistanska Haider lever instängd mellan familjens förväntningar och sina egna drömmar. När han börjar arbeta i en Bollywood-dansgrupp och lär känna den karismatiska transkvinnan Biba ställs hela familjens hederskod mot en ny sorts frihetslängtan. Prisbelönat drama om kärlek, skam och modet att välja sitt eget liv.",
-      "director": [
-        "Saim Sadiq"
-      ],
-      "cast": [
-        "Ali Junejo",
-        "Rasti Farooq",
-        "Alina Khan",
-        "Sarwat Gilani",
-        "Salmaan Peerzada"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://www.svtplay.se/video/KNw7AxQ/joyland?id=eQrBaQo"
-    },
-    {
-      "provider": "TV4 Play",
-      "providerSlug": "tv4-play",
-      "title": "GW:s mord - Familjetragedin i Svartöstaden",
-      "url": "https://www.justwatch.com/se/film/gw-s-mord-familjetragedin-i-svartostaden",
-      "poster": "https://images.justwatch.com/poster/356419981/s592/gw-s-mord-familjetragedin-i-svartostaden.jpg",
-      "year": 2026,
-      "runtime": 23,
-      "genres": [
-        "Deckare"
-      ],
-      "description": "I området Svartöstaden är det lugnt och stilla. I en av villorna bor en familj, vars yngsta son försvinner allt längre in i sig själv. En iskall vårvintermorgon bryts morgonlugnet av avgrundsvrål, när ynglingen går till besinningslös attack mot sin mamma och storebror. ”Jag har förlorat hela min familj”, säger pappan som larmar 112. Minuter senare grips hans 19-årige son barfota i snön på gården.",
-      "cast": [
-        "Leif G.W. Persson"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://www.tv4play.se/program/c75ab1c9e07585751e9c/gw-s-mord-familjetragedin-i-svartostaden"
+      "watchUrl": "https://www.tv4play.se/program/e5268b2223fa91233894/jag-kommer-hem-igen-till-jul"
     },
     {
       "provider": "HBO Max",
       "providerSlug": "hbo-max",
-      "title": "Joker: Folie à Deux",
-      "url": "https://www.justwatch.com/se/film/joker-2",
-      "poster": "https://images.justwatch.com/poster/320856086/s592/joker-2.jpg",
+      "title": "IF - Låtsaskompisar",
+      "url": "https://www.justwatch.com/se/film/imaginary-friends",
+      "poster": "https://images.justwatch.com/poster/316986859/s592/imaginary-friends.jpg",
       "year": 2024,
-      "runtime": 138,
+      "runtime": 104,
       "genres": [
-        "Drama",
-        "Mysterium och thriller"
-      ],
-      "rating": "46",
-      "ratingScale": "100",
-      "description": "Arthur Fleck är intagen på Arkham i väntan på rättegång för sina brott som Joker. Samtidigt som han kämpar med sin dubbla identitet snubblar Arthur inte bara över sann kärlek utan hittar också musiken som alltid har funnits inom honom.",
-      "director": [
-        "Todd Phillips"
-      ],
-      "cast": [
-        "Joaquin Phoenix",
-        "Lady Gaga",
-        "Brendan Gleeson",
-        "Catherine Keener",
-        "Zazie Beetz"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://play.hbomax.com/show/1d69f205-398a-40b9-8162-586dc80ce2a5?utm_source=universal_search"
-    },
-    {
-      "provider": "Prime Video",
-      "providerSlug": "amazon-prime-video",
-      "title": "Apocalipsis Z: Nuevo Mundo",
-      "url": "https://www.justwatch.com/se/film/apocalipsis-z-nuevo-mundo",
-      "poster": "https://images.justwatch.com/poster/356429426/s592/apocalipsis-z-nuevo-mundo.jpg",
-      "year": 2026,
-      "runtime": 96,
-      "genres": [
-        "Action och äventyr",
-        "Skräck",
-        "Mysterium och thriller"
-      ],
-      "rating": "54",
-      "ratingScale": "100",
-      "description": "Efter TSJ-virusets utbrott, har Kanarieöarna blivit Europas sista fristad. När en militärpatrull reser till Madrid för att hämta förnödenheter, följer Roberto med patrullen med tvivelaktiga intentioner. Omgivna av smittade, tvingas de slåss för att överleva, samtidigt som de står inför ett moraliskt dilemma: rädda sig själva eller riskera allt för det som finns kvar av mänskligheten.",
-      "director": [
-        "Carles Torrens"
-      ],
-      "cast": [
-        "Carlos Alcaide",
-        "José María Yázpik",
-        "Mónica López",
-        "Tamara Casellas",
-        "Berta Vázquez"
-      ],
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8a132dd0-3df2-4bab-93ab-4e64bd720a97"
-    },
-    {
-      "provider": "Viaplay",
-      "providerSlug": "viaplay",
-      "title": "Wardriver",
-      "url": "https://www.justwatch.com/se/film/wardriver",
-      "poster": "https://images.justwatch.com/poster/343813038/s592/wardriver.jpg",
-      "year": 2026,
-      "runtime": 93,
-      "genres": [
-        "Deckare",
-        "Mysterium och thriller"
-      ],
-      "rating": "65",
-      "ratingScale": "100",
-      "description": "Cole är en hackare som lever på högteknologiska rån. Från sin bil bryter han sig in i trådlösa nätverk medan han kör - alltid i rörelse, alltid oåtkomlig. Han intalar sig att ingen tar skada. Men allt förändras när den hänsynslöse brottslingen Oscar upptäcker hans talang och tvingar in honom i en cyberkupp värd en miljon dollar. Offret är Sarah - och snart kämpar Cole för att rädda dem båda.",
-      "director": [
-        "Rebecca Thomas"
-      ],
-      "cast": [
-        "Dane DeHaan",
-        "Sasha Calle",
-        "Mamoudou Athie",
-        "Jeffrey Donovan",
-        "William Belleau"
-      ],
-      "watchUrl": "https://viaplay.se/store/wardriver-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/1B00-CDBC-1590-DBF2-9FF0-A"
-    },
-    {
-      "provider": "Netflix",
-      "providerSlug": "netflix",
-      "title": "A Very Harold & Kumar Christmas",
-      "url": "https://www.justwatch.com/se/film/a-very-harold-and-kumar-christmas",
-      "poster": "https://images.justwatch.com/poster/175827463/s592/a-very-harold-and-kumar-christmas.jpg",
-      "year": 2011,
-      "runtime": 90,
-      "genres": [
-        "Komedi"
-      ],
-      "rating": "77",
-      "ratingScale": "100",
-      "description": "Harold och Kumar återförenas när en prisbelönt julgran genom en olyckshändelse går upp i rök. Istället för att bekänna sin skuld för sina svärföräldrar väljer Harold en annan väg och han och Kumar ger sig av på en galen resa för att leta efter den perfekta nya julgranen. På vägen hittar de sång, dans, den sanna julandan och den legendariske Neil Patrick Harris.",
-      "director": [
-        "Todd Strauss-Schulson"
-      ],
-      "cast": [
-        "John Cho",
-        "Kal Penn",
-        "Paula Garcés",
-        "Neil Patrick Harris",
-        "Elias Koteas"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://www.netflix.com/title/70178622"
-    },
-    {
-      "provider": "SVT Play",
-      "providerSlug": "svt",
-      "title": "Hit Man",
-      "url": "https://www.justwatch.com/se/film/hit-man",
-      "poster": "https://images.justwatch.com/poster/316075230/s592/hit-man.jpg",
-      "year": 2024,
-      "runtime": 116,
-      "genres": [
+        "Animerat",
         "Komedi",
-        "Deckare",
-        "Romantik"
-      ],
-      "rating": "85",
-      "ratingScale": "100",
-      "description": "Gary Johnson är en helt vanlig universitetslärare som extraknäcker som falsk yrkesmördare för New Orleans-polisen. Han har en naturlig talang för att anta olika personligheter, men hans tillvaro blir mycket komplicerad den dagen han förälskar sig i den potentiella klienten Maddy. Hon i sin tur attraheras av Gary, som utger sig för att vara den mystiske, sexige Ron. Men vad skulle Maddy tycka om den verklige Gary, och hur länge kommer hans plan att fungera?",
-      "director": [
-        "Richard Linklater"
-      ],
-      "cast": [
-        "Glen Powell",
-        "Adria Arjona",
-        "Austin Amelio",
-        "Retta",
-        "Sanjay Rao"
-      ],
-      "contentRating": "11",
-      "watchUrl": "https://www.svtplay.se/video/KBMYnkg/hit-man?id=89dyqMx"
-    },
-    {
-      "provider": "TV4 Play",
-      "providerSlug": "tv4-play",
-      "title": "BlackJack",
-      "url": "https://www.justwatch.com/se/film/blackjack",
-      "poster": "https://images.justwatch.com/poster/294592911/s592/blackjack.jpg",
-      "year": 1990,
-      "runtime": 111,
-      "genres": [
         "Drama",
-        "Musik och musikal",
-        "Producerat i Europa"
+        "Fantasy",
+        "Barn och familj"
       ],
-      "rating": "9",
+      "rating": "83",
       "ratingScale": "100",
-      "description": "En historia om fasta förhållanden och lösa förbindelser. Inger, en ensamstående mamma, återvänder till sin hemstad efter ett par år i Stockholm. När helgen kommer gör hon som alla andra – hon går ut och dansar. Det gör också polarna Kaj, Lennart och Robert. Den blyge Kaj faller pladask för Ingers charm. Inger däremot dras mot äventyr och dansbandstrummisen Tommy, van att nedlägga brudar som troféer under sina turnéer…",
+      "description": "En flicka upptäcker att hon kan se allas låtsaskompisar (if:ar) och ger sig ut på ett magiskt äventyr för att återförena bortglömda if:ar med deras barn.",
       "director": [
-        "Colin Nutley"
+        "John Krasinski"
       ],
       "cast": [
-        "Helena Bergström",
-        "Reine Brynolfsson",
-        "Johannes Brost",
-        "Ing-Marie Carlsson",
-        "Jan Mybrand"
+        "Cailey Fleming",
+        "Ryan Reynolds",
+        "John Krasinski",
+        "Fiona Shaw",
+        "Steve Carell"
       ],
-      "contentRating": "7",
-      "watchUrl": "https://www.tv4play.se/program/299b47f95e487b117c73/black-jack"
+      "watchUrl": "https://play.hbomax.com/show/244ba303-ad33-4962-945a-5852d4f3d9e1?utm_source=universal_search"
     },
     {
       "provider": "Prime Video",
       "providerSlug": "amazon-prime-video",
-      "title": "Golda",
-      "url": "https://www.justwatch.com/se/film/golda",
-      "poster": "https://images.justwatch.com/poster/308557215/s592/golda.jpg",
-      "year": 2023,
-      "runtime": 100,
+      "title": "Tribe Within",
+      "url": "https://www.justwatch.com/se/film/tribe-within",
+      "poster": "https://images.justwatch.com/poster/358440570/s592/tribe-within.jpg",
+      "year": 2025,
+      "runtime": 53,
       "genres": [
-        "Drama",
-        "Historia",
-        "Krig"
+        "Dokumentär"
       ],
-      "rating": "73",
-      "ratingScale": "100",
-      "description": "Israels premiärminister Golda Meir måste efter jom kippur-krigets utbrott på hösten 1973 plötsligt leda en kapplöpning mot tiden för att rädda sitt land. Miljontals liv står på spel medan Golda tyngs av svåra politiska beslut och av en sjukdom som hon försöker förtränga. \"Israels järnlady\" frustreras av interna stridigheter i sitt helt manliga kabinett, men kanske kan hennes vänskap med Henry Kissinger bli till hjälp om hon sköter sina kort rätt.",
-      "director": [
-        "Guy Nattiv"
-      ],
-      "cast": [
-        "Helen Mirren",
-        "Camille Cottin",
-        "Liev Schreiber",
-        "Lior Ashkenazi",
-        "Rami Heuberger"
-      ],
-      "contentRating": "11",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2c7990de-6b89-4fcb-83f4-af914cfa89b6"
+      "description": "I avlägsna delar av Sydsudan upptäcker två filmskapare stamgemenskaper som bevarar sina förfäders traditioner. Genom nära möten och kulturella upptäckter utforskar de känslan av tillhörighet, mänsklig solidaritet och gemenskapens styrka i en värld där människor blir alltmer frånkopplade från varandra.",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.51661ed3-5677-43a8-8f5b-2b7d9efc6114"
     },
     {
       "provider": "Viaplay",
       "providerSlug": "viaplay",
-      "title": "No Man of God",
-      "url": "https://www.justwatch.com/se/film/no-man-of-god",
-      "poster": "https://images.justwatch.com/poster/250112399/s592/no-man-of-god.jpg",
-      "year": 2021,
-      "runtime": 100,
-      "genres": [
-        "Deckare",
-        "Drama",
-        "Mysterium och thriller"
-      ],
-      "rating": "73",
-      "ratingScale": "100",
-      "description": "Ted Bundy var serimördaren som satte skräck i 70-talet med sina brutalt hänsynslösa brott. Bill Hagmaier var FBI-agenten som bestämde sig för att han skulle förstå sig på vad som drev den dömde till sina hemska gärningar. Det här är skildringen av deras fascinerande band som knöts under deras möten. Baserad på arkivmaterialet från Hagmaier och Bundys samtal skildrar No Man of God de sista åren av mördarens dödsdom. Med Elijah Wood och Luke Kirby i huvudrollerna.",
-      "director": [
-        "Amber Sealey"
-      ],
-      "cast": [
-        "Elijah Wood",
-        "Luke Kirby",
-        "Aleksa Palladino",
-        "Robert Patrick",
-        "W. Earl Brown"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://viaplay.se/film/no-man-of-god-2021?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/33A6-787B-9444-BB99-3B41-I"
-    },
-    {
-      "provider": "Netflix",
-      "providerSlug": "netflix",
-      "title": "My Hero Academia: Two Heroes",
-      "url": "https://www.justwatch.com/se/film/my-hero-academia-two-heroes",
-      "poster": "https://images.justwatch.com/poster/121773690/s592/my-hero-academia-two-heroes.jpg",
-      "year": 2018,
-      "runtime": 96,
+      "title": "Trolls",
+      "url": "https://www.justwatch.com/se/film/trolls",
+      "poster": "https://images.justwatch.com/poster/292088616/s592/trolls.jpg",
+      "year": 2016,
+      "runtime": 92,
       "genres": [
         "Action och äventyr",
         "Animerat",
+        "Komedi",
         "Fantasy",
-        "Science-Fiction"
+        "Barn och familj",
+        "Musik och musikal"
       ],
-      "rating": "82",
+      "rating": "81",
       "ratingScale": "100",
-      "description": "All Might and Deku accept an invitation to go abroad to a floating and mobile manmade city, called 'I-Island', where they research quirks as well as hero supplemental items at the special 'I-Expo' convention that is currently being held on the island. During that time, suddenly, despite an iron wall of security surrounding the island, the system is breached by a villain, and the only ones able to stop him are the students of Class 1-A.",
+      "description": "En ras av små troll från en annan värld lever nu gömda bland människorna.  Vi får hänga med Poppy, den optimistiska ledaren av Trolls, och hennes totala motsats, Kvist. Tillsammans måste detta udda par ge sig ut på ett äventyr långt bort från den enda värld de känner till.",
       "director": [
-        "Kenji Nagasaki"
+        "Mike Mitchell"
       ],
       "cast": [
-        "Daiki Yamashita",
-        "Kenta Miyake",
-        "Mirai Shida",
-        "Katsuhisa Namase",
-        "Nobuhiko Okamoto"
+        "Anna Kendrick",
+        "Justin Timberlake",
+        "Zooey Deschanel",
+        "Christopher Mintz-Plasse",
+        "Christine Baranski"
       ],
-      "contentRating": "13+",
-      "watchUrl": "https://www.netflix.com/title/81051689"
+      "contentRating": "7",
+      "watchUrl": "https://viaplay.se/film/trolls-2016?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/2D45-75B9-F67F-9F2C-4441-K"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "The Forest",
+      "url": "https://www.justwatch.com/se/film/the-forest",
+      "poster": "https://images.justwatch.com/poster/257677191/s592/the-forest.jpg",
+      "year": 2016,
+      "runtime": 89,
+      "genres": [
+        "Skräck",
+        "Mysterium och thriller"
+      ],
+      "rating": "66",
+      "ratingScale": "100",
+      "description": "Sara får ett samtal från japansk polis, som berättar att de tror att hennes tvillingsyster Jess är död, eftersom hon senast sågs gå in i Aokigaharaskogen. Saras fästman Rob blir orolig, men Sara beger sig ändå till den hemsökta självmordsskogen i Japan för att försöka hitta sin syster, och hon träffar en reporter som erbjuder sig att följa med och hjälpa till i sökandet.",
+      "director": [
+        "Jason Zada"
+      ],
+      "cast": [
+        "Natalie Dormer",
+        "Eoin Macken",
+        "Stephanie Vogt",
+        "Osamu Tanpopo",
+        "Yasuo Tobishima"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.netflix.com/title/80049282"
     },
     {
       "provider": "SVT Play",
       "providerSlug": "svt",
-      "title": "Skråbock",
-      "url": "https://www.justwatch.com/se/film/skrabock",
-      "poster": "https://images.justwatch.com/poster/355045634/s592/skrabock.jpg",
-      "year": 2025,
-      "runtime": 13,
+      "title": "Tsatsiki, morsan och polisen",
+      "url": "https://www.justwatch.com/se/film/tsatsiki",
+      "poster": "https://images.justwatch.com/poster/293369993/s592/tsatsiki.jpg",
+      "year": 1999,
+      "runtime": 91,
       "genres": [
         "Drama",
-        "Mysterium och thriller"
+        "Barn och familj",
+        "Producerat i Europa"
       ],
-      "description": "Tre tonåringar klär ut sig för ritualen ”Skråbock”, en lokal tradition där man tigger om julrester. De besöker sina grannars hus och släpps in med mer eller mindre entusiasm. Men tonåringarna hungrar efter mer än mat och utforskar ritualens gränser. En film från 2025 av Emily Norling.",
+      "description": "En varm och humoristisk berättelse om den unge Tsatsiki som bor med sin mamma i Stockholm och drömmer om att träffa sin pappa i Grekland. Samtidigt navigerar han vardagens utmaningar, inklusive vänskap och kärlek, och hoppas att hans mamma ska hitta kärleken med den snälla polisen Göran.",
       "director": [
-        "Emily Norling"
+        "Ella Lemhagen"
       ],
-      "contentRating": "11",
-      "watchUrl": "https://www.svtplay.se/video/KVk4ALv/skrabock?id=jp5oERW"
+      "cast": [
+        "Samuel Haus",
+        "Alexandra Rapaport",
+        "Jacob Ericksson",
+        "Jonas Karlsson",
+        "George Nakas"
+      ],
+      "watchUrl": "https://www.svtplay.se/video/ep3XE19/tsatsiki-morsan-och-polisen?id=8vvXnQ1"
     },
     {
       "provider": "TV4 Play",
       "providerSlug": "tv4-play",
-      "title": "Underworld",
-      "url": "https://www.justwatch.com/se/film/underworld",
-      "poster": "https://images.justwatch.com/poster/100337045/s592/underworld.jpg",
-      "year": 2003,
-      "runtime": 122,
+      "title": "Devotion",
+      "url": "https://www.justwatch.com/se/film/devotion",
+      "poster": "https://images.justwatch.com/poster/301815641/s592/devotion.jpg",
+      "year": 2022,
+      "runtime": 139,
       "genres": [
         "Action och äventyr",
-        "Fantasy",
-        "Mysterium och thriller",
-        "Producerat i Europa"
+        "Drama",
+        "Krig"
       ],
-      "rating": "93",
+      "rating": "84",
       "ratingScale": "100",
-      "description": "Vampyrer och varulvar har utkämpat ett nattligt krig mot varandra i århundraden. Men allt förändras när en kvinnlig vampyrkrigare vid namn Selene, känd för sin styrka och tapperhet i varulvsjakt, blir förälskad i en fredsälskande manlig varulv, Michael, som vill göra slut på kriget.",
+      "description": "Två amerikanska stridspiloter riskerar sina liv under Koreakriget och blir flottans mest ärade piloter.",
       "director": [
-        "Len Wiseman"
+        "J.D. Dillard"
       ],
       "cast": [
-        "Kate Beckinsale",
-        "Scott Speedman",
-        "Michael Sheen",
-        "Shane Brolly",
-        "Bill Nighy"
+        "Jonathan Majors",
+        "Glen Powell",
+        "Christina Jackson",
+        "Thomas Sadoski",
+        "Daren Kagasoff"
       ],
-      "contentRating": "15",
-      "watchUrl": "https://www.tv4play.se/program/dad1901fd16e593ece7a/underworld"
+      "contentRating": "11"
     },
     {
-      "provider": "Prime Video",
-      "providerSlug": "amazon-prime-video",
-      "title": "Slaxx",
-      "url": "https://www.justwatch.com/se/film/slaxx",
-      "poster": "https://images.justwatch.com/poster/254002524/s592/slaxx.jpg",
-      "year": 2020,
-      "runtime": 77,
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Practical Magic: Family Legacy",
+      "url": "https://www.justwatch.com/se/film/practical-magic-family-legacy",
+      "poster": "https://images.justwatch.com/poster/354219039/s592/practical-magic-family-legacy.jpg",
+      "year": 2026,
+      "runtime": 130,
       "genres": [
         "Komedi",
-        "Skräck"
+        "Fantasy",
+        "Romantik"
       ],
-      "rating": "55",
+      "rating": "76",
       "ratingScale": "100",
-      "description": "När ett par besatta jeans börjar döda personalen i en trendig modebutik, är det upp till Libby, en idealistisk ung säljare, att stoppa deras blodiga framfart.",
+      "description": "I en värld fylld av månbelyst magi, familjehemligheter och förtrollande äventyr tvingas systrarna Owens återigen förena sina krafter när en uråldrig förbannelse hotar att en gång för alla förgöra Owens-släkten.",
       "director": [
-        "Elza Kephart"
+        "Susanne Bier"
       ],
       "cast": [
-        "Romane Denis",
-        "Brett Donahue",
-        "Sehar Bhojani",
-        "Kenny Wong",
-        "Tianna Nori"
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Dianne Wiest",
+        "Stockard Channing",
+        "Joey King"
       ],
-      "contentRating": "15",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7fdfe3e4-e3c7-4cef-8a0e-ea920325816f"
-    },
-    {
-      "provider": "Viaplay",
-      "providerSlug": "viaplay",
-      "title": "My Friend Dahmer",
-      "url": "https://www.justwatch.com/se/film/my-friend-dahmer",
-      "poster": "https://images.justwatch.com/poster/43874266/s592/my-friend-dahmer.jpg",
-      "year": 2017,
-      "runtime": 107,
-      "genres": [
-        "Deckare",
-        "Drama",
-        "Historia",
-        "Skräck",
-        "Mysterium och thriller"
-      ],
-      "rating": "66",
-      "ratingScale": "100",
-      "description": "Seriemördare, nekrofil och kannibal. 1992 dömdes Jeffrey Dahmer till sexton livstidsstraff, och man kan inte annat än fråga sig: hur blev det så? \"My Friend Dahmer\" är den sanna historien om Dahmers tidigare liv, en berättelse om en blyg tonåring som gör sitt allt för att försöka passa in. Den mörka bakgrunden till ett förskräckligt livsöde, förvandlingen från ung man till monstruös mördare.",
-      "director": [
-        "Marc Meyers"
-      ],
-      "cast": [
-        "Ross Lynch",
-        "Alex Wolff",
-        "Anne Heche",
-        "Dallas Roberts",
-        "Liam Koeth"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://viaplay.se/film/my-friend-dahmer-2017?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/67F0-07CC-5918-DBA3-97D8-A"
-    },
-    {
-      "provider": "Netflix",
-      "providerSlug": "netflix",
-      "title": "Kollisionskurs",
-      "url": "https://www.justwatch.com/se/film/kollisionskurs",
-      "poster": "https://images.justwatch.com/poster/355797100/s592/kollisionskurs.jpg",
-      "year": 2026,
-      "runtime": 122,
-      "genres": [
-        "Deckare",
-        "Drama",
-        "Mysterium och thriller"
-      ],
-      "rating": "54",
-      "ratingScale": "100",
-      "description": "Spain, 2013. After robbing a bank, a getaway crash reveals the hidden side of each thief, exposing betrayals and lies that began long before the heist.",
-      "director": [
-        "Daniel Sánchez Arévalo"
-      ],
-      "cast": [
-        "Laia Costa",
-        "Karra Elejalde",
-        "Luis Zahera",
-        "Tamar Novas",
-        "Álvaro Cervantes"
-      ],
-      "watchUrl": "https://www.netflix.com/title/82078375"
-    },
-    {
-      "provider": "SVT Play",
-      "providerSlug": "svt",
-      "title": "Leva sitt liv",
-      "url": "https://www.justwatch.com/se/film/vivre-sa-vie",
-      "poster": "https://images.justwatch.com/poster/319626813/s592/vivre-sa-vie.jpg",
-      "year": 1962,
-      "runtime": 84,
-      "genres": [
-        "Drama",
-        "Producerat i Europa"
-      ],
-      "rating": "66",
-      "ratingScale": "100",
-      "description": "Nana jobbar i en skivbutik men har kommit efter med hyran och blivit vräkt. Portvakterskan har hennes nyckel och vägrar att lämna tillbaka den. Nana blir tagen av polisen då hon försöker behålla en sedel som hon hittar på gatan. Hon börjar prostituera sig och hamnar i klorna på en hallick, Raoul.",
-      "director": [
-        "Jean-Luc Godard"
-      ],
-      "cast": [
-        "Anna Karina",
-        "Sady Rebbot",
-        "André S. Labarthe",
-        "Guylaine Schlumberger",
-        "Gérard Hoffman"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://www.svtplay.se/video/edPg7bM/leva-sitt-liv?id=eXvkD3N"
-    },
-    {
-      "provider": "TV4 Play",
-      "providerSlug": "tv4-play",
-      "title": "Point Break - Dödens utmanare",
-      "url": "https://www.justwatch.com/se/film/point-break-1991",
-      "poster": "https://images.justwatch.com/poster/45089359/s592/point-break-1991.jpg",
-      "year": 1991,
-      "runtime": 122,
-      "genres": [
-        "Action och äventyr",
-        "Deckare",
-        "Mysterium och thriller"
-      ],
-      "rating": "94",
-      "ratingScale": "100",
-      "description": "FBI-agenten Johnny infiltrerar en grupp surfare misstänkta för att ligga bakom en rad bankrån. Surfarna leds av den karismatiske Bodhi och snart dras Johnny in i en värld av adrenalin och brottslighet, där gränsen mellan rätt och fel blir allt suddigare.",
-      "director": [
-        "Kathryn Bigelow"
-      ],
-      "cast": [
-        "Keanu Reeves",
-        "Patrick Swayze",
-        "Lori Petty",
-        "Gary Busey",
-        "John C. McGinley"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://www.tv4play.se/program/55a36c660c3b6482d7cd/point-break"
+      "contentRating": "11",
+      "watchUrl": "https://play.hbomax.com/show/bdc68247-5a15-4fc6-bb51-8a9304dc4161?utm_source=universal_search"
     },
     {
       "provider": "Prime Video",
       "providerSlug": "amazon-prime-video",
-      "title": "The Green Inferno",
-      "url": "https://www.justwatch.com/se/film/the-green-inferno",
-      "poster": "https://images.justwatch.com/poster/154089568/s592/the-green-inferno.jpg",
-      "year": 2014,
-      "runtime": 103,
-      "genres": [
-        "Skräck"
-      ],
-      "rating": "74",
-      "ratingScale": "100",
-      "description": "En grupp studenter och miljöaktivister från New York reser till en avlägsen del av Perus djungel för att iscensätta en protestaktion. Men när de stöter på en stam med kannibaler tvingas de snart kämpa för sina liv.",
-      "director": [
-        "Eli Roth"
-      ],
-      "cast": [
-        "Lorenza Izzo",
-        "Ariel Levy",
-        "Sky Ferreira",
-        "Ramón Llao",
-        "Daryl Sabara"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d044706-8437-431b-acbc-b89d7736448e"
-    },
-    {
-      "provider": "Viaplay",
-      "providerSlug": "viaplay",
-      "title": "Undertone",
-      "url": "https://www.justwatch.com/se/film/undertone",
-      "poster": "https://images.justwatch.com/poster/340813644/s592/undertone.jpg",
+      "title": "Intimo di Federico Doc",
+      "url": "https://www.justwatch.com/se/film/intimo-di-federico-doc",
+      "poster": "https://images.justwatch.com/poster/356425047/s592/intimo-di-federico-doc.jpg",
       "year": 2026,
-      "runtime": 94,
-      "genres": [
-        "Skräck",
-        "Mysterium och thriller",
-        "Science-Fiction"
-      ],
-      "rating": "72",
-      "ratingScale": "100",
-      "description": "Programledaren för en populär paranormal podcast hemsöks av skrämmande inspelningar som mystiskt skickas till henne.",
-      "cast": [
-        "Nina Kiri",
-        "Adam DiMarco",
-        "Michèle Duquet",
-        "Keana Bastidas",
-        "Jeff Yung"
-      ],
-      "watchUrl": "https://viaplay.se/film/undertone-2025?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/6982-647F-BE72-68B7-5D2B-7"
-    },
-    {
-      "provider": "Netflix",
-      "providerSlug": "netflix",
-      "title": "Presenten",
-      "url": "https://www.justwatch.com/se/film/presenten",
-      "poster": "https://images.justwatch.com/poster/355625294/s592/presenten.jpg",
-      "year": 2026,
-      "runtime": 86,
+      "runtime": 54,
       "genres": [
         "Komedi"
       ],
-      "rating": "45",
-      "ratingScale": "100",
-      "description": "Single mother Marlene Frischmann organizes a birthday party for her son Theo at her brother's chic country villa, which quickly spirals into family drama, world-view quarrels, and chaos.",
-      "director": [
-        "Vanessa Jopp"
-      ],
-      "cast": [
-        "Jeanne Goursaud",
-        "Edin Hasanović",
-        "Heiner Lauterbach",
-        "Sogol Faghani",
-        "Amal Keller"
-      ],
-      "watchUrl": "https://www.netflix.com/title/81746037"
-    },
-    {
-      "provider": "SVT Play",
-      "providerSlug": "svt",
-      "title": "Bränn alla mina brev",
-      "url": "https://www.justwatch.com/se/film/burn-all-my-letters",
-      "poster": "https://images.justwatch.com/poster/300969786/s592/burn-all-my-letters.jpg",
-      "year": 2022,
-      "runtime": 120,
-      "genres": [
-        "Drama",
-        "Historia",
-        "Romantik"
-      ],
-      "rating": "26",
-      "ratingScale": "100",
-      "description": "Efter ett gräl med sin fru inser Alex Schulman att han måste ta itu med sin vrede. En ilska som har gått i arv i generationer. Släktens alla konflikter och vendettor tycks ha börjat hos en och samma person: morfar Sven Stolpe. I början av 1930-talet hade Svens fru, Karin, en kort affär med Olof Lagercrantz, vilket skapade svallvågor över årtionden.",
-      "director": [
-        "Björn Runge"
-      ],
-      "cast": [
-        "Asta Kamma August",
-        "Bill Skarsgård",
-        "Gustav Lindh",
-        "Marika Lindström",
-        "Sten Ljunggren"
-      ],
-      "contentRating": "11",
-      "watchUrl": "https://www.svtplay.se/video/8opaGA1/brann-alla-mina-brev?id=82DdLXv"
-    },
-    {
-      "provider": "TV4 Play",
-      "providerSlug": "tv4-play",
-      "title": "Den ofrivillige golfaren",
-      "url": "https://www.justwatch.com/se/film/the-accidental-golfer",
-      "poster": "https://images.justwatch.com/poster/292094375/s592/the-accidental-golfer.jpg",
-      "year": 1991,
-      "runtime": 107,
-      "genres": [
-        "Komedi",
-        "Sport",
-        "Producerat i Europa"
-      ],
-      "rating": "22",
-      "ratingScale": "100",
-      "description": "En mindre genomtänkt vadslagning tvingar vår vän Stig Helmer Olsson att bege sig till Skottland och förkovra sig i den nya massrörelsen golf. Hans instruktör blir golfläraren Roderic McDougall, en galen man med en mycket vacker dotter. Vid Stig Helmers sida återser vi självklart norrmannen Ole, som alltid är redo att ge goda råd. Men frågan är om tiden räcker för att ge Stig Helmer en swing som kan slå börshajen Bruno Anderhage med häpnad…",
-      "director": [
-        "Lasse Åberg"
-      ],
-      "cast": [
-        "Lasse Åberg",
-        "Jon Skolmen",
-        "Mats Bergman",
-        "Hege Schøyen",
-        "Ulf Eklund"
-      ],
-      "watchUrl": "https://www.tv4play.se/program/f50754c5f8dac9b90917/den-ofrivillige-golfaren"
-    },
-    {
-      "provider": "Prime Video",
-      "providerSlug": "amazon-prime-video",
-      "title": "The Seed",
-      "url": "https://www.justwatch.com/se/film/the-seed-2021-0",
-      "poster": "https://images.justwatch.com/poster/267502101/s592/the-seed-2021-0.jpg",
-      "year": 2021,
-      "runtime": 91,
-      "genres": [
-        "Komedi",
-        "Skräck",
-        "Science-Fiction"
-      ],
-      "rating": "49",
-      "ratingScale": "100",
-      "description": "Tre väninnor hyr ett hus i Mojaveöknen för en tjejhelg, där de ska uppleva meteorregn och skapa innehåll för sina sociala kanaler. Deras vistelse är allt som de önskat, tills meteorregnet är över och de hittar något utomjordiskt i poolen… plötsligt hotas semestern av skräck, terror och ond bråd död.",
-      "director": [
-        "Sam Walker"
-      ],
-      "cast": [
-        "Sophie Vavasseur",
-        "Lucy Martin",
-        "Chelsea Edge",
-        "Anthony Edridge",
-        "Shirley Barchou Pisani"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a7d162f6-fa8a-4bfe-8aa1-c3432bff24d4"
+      "description": "I sin andra standupföreställning kombinerar Federico Doc skarp humor, anekdoter och interaktion med publiken för att utforska moderna osäkerheter och tvångstankar - mellan det vi visar världen och det vi håller för oss själva.",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.82a502b4-cc5e-432c-9114-b1061215bb1c"
     },
     {
       "provider": "Viaplay",
       "providerSlug": "viaplay",
-      "title": "Hobbit: En oväntad resa",
-      "url": "https://www.justwatch.com/se/film/the-hobbit-an-unexpected-journey",
-      "poster": "https://images.justwatch.com/poster/294064709/s592/the-hobbit-an-unexpected-journey.jpg",
-      "year": 2012,
-      "runtime": 166,
+      "title": "Batman Knightfall : Part 2 Knightquest",
+      "url": "https://www.justwatch.com/se/film/batman-knightfall-part-2-knightquest",
+      "poster": "https://images.justwatch.com/poster/359274372/s592/batman-knightfall-part-2-knightquest.jpg",
+      "year": 2026,
+      "runtime": 76,
       "genres": [
         "Action och äventyr",
-        "Fantasy"
-      ],
-      "rating": "93",
-      "ratingScale": "100",
-      "description": "Berättelsen om Bilbo Baggers resa för att återkräva dvärgarnas kungadöme Erebor som för länge sedan erövrades av draken Smaug.",
-      "director": [
-        "Peter Jackson"
-      ],
-      "cast": [
-        "Martin Freeman",
-        "Ian McKellen",
-        "Richard Armitage",
-        "James Nesbitt",
-        "Ken Stott"
-      ],
-      "contentRating": "11",
-      "watchUrl": "https://viaplay.se/film/hobbit-en-ovantad-resa-2012?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/074E-596C-285C-7A04-1A01-F"
-    },
-    {
-      "provider": "Netflix",
-      "providerSlug": "netflix",
-      "title": "SCTV: The Greatest Show You've Never Heard Of",
-      "url": "https://www.justwatch.com/se/film/sctv-the-greatest-show-youve-never-heard-of",
-      "poster": "https://images.justwatch.com/poster/356407049/s592/sctv-the-greatest-show-youve-never-heard-of.jpg",
-      "year": 2026,
-      "runtime": 88,
-      "genres": [
-        "Komedi",
-        "Dokumentär"
-      ],
-      "rating": "29",
-      "ratingScale": "100",
-      "description": "Legendary \"SCTV\" cast members reunite in this documentary for a funny and heartfelt celebration of how a scrappy Canadian sketch show made comedy history.",
-      "director": [
-        "Jason Hehir"
-      ],
-      "cast": [
-        "Martin Short",
-        "Eugene Levy",
-        "John Candy",
-        "Andrea Martin",
-        "Rick Moranis"
-      ],
-      "watchUrl": "https://www.netflix.com/title/82059675"
-    },
-    {
-      "provider": "SVT Play",
-      "providerSlug": "svt",
-      "title": "Pissa i motvind",
-      "url": "https://www.justwatch.com/se/film/the-worst-ones",
-      "poster": "https://images.justwatch.com/poster/347763269/s592/the-worst-ones.jpg",
-      "year": 2022,
-      "runtime": 100,
-      "genres": [
-        "Komedi",
-        "Drama"
-      ],
-      "rating": "60",
-      "ratingScale": "100",
-      "description": "En filminspelning är på gång i förorten Picasso, ett miljonprogramsområde i norra Frankrike. De söker ungdomar till rollerna och kön till provfilmningen ringlar lång. När valet faller på områdets riktiga ”värstingar” grusas förhoppningarna om att höja statusen på det nedgångna området. Under inspelningen utsätter regissören sina unga skådespelare för orimliga prövningar. Men den som varit utsatt under hela sitt liv vet hur en smäll ska tas, och det visar sig till slut att de ”värsta” är de bästa.",
-      "director": [
-        "Lise Akoka",
-        "Romane Gueret"
-      ],
-      "cast": [
-        "Mallory Wanecque",
-        "Timéo Mahaut",
-        "Johan Heldenbergh",
-        "Loïc Pech",
-        "Mélina Vanderplancke"
-      ],
-      "contentRating": "11",
-      "watchUrl": "https://www.svtplay.se/video/ep3YnD6/pissa-i-motvind?id=jLJQMXo"
-    },
-    {
-      "provider": "TV4 Play",
-      "providerSlug": "tv4-play",
-      "title": "Marlowe",
-      "url": "https://www.justwatch.com/se/film/marlowe",
-      "poster": "https://images.justwatch.com/poster/304141923/s592/marlowe.jpg",
-      "year": 2023,
-      "runtime": 109,
-      "genres": [
+        "Animerat",
         "Deckare",
         "Drama",
         "Mysterium och thriller"
       ],
-      "rating": "60",
-      "ratingScale": "100",
-      "description": "I 1939 års Los Angeles anlitas privatdetektiven Philip Marlowe av den förmögna arvingen Clare Cavendish. Hans uppdrag är att hitta hennes försvunne älskare Nico Peterson, rekvisitör vid Pacific Film Studios. Marlowe upptäcker att Peterson antas vara död efter att ha ramlat på fyllan och blivit påkörd av en bil utanför en exklusiv klubb. Marlowe är dock skeptisk mot omständigheterna kring Petersons förmodade död och börjar utreda saken vidare, trots hans väns – mordutredare Joe Green – bristande intresse. Marlowe gräver djupare i fallet och uppdagar en härva av lögner och korruption bland stadens elit.",
+      "description": "Batman ligger nedbruten efter att ha besegrats av det ondsinta geniet Bane. Med Bruce Wayne förlamad från midjan och ner och oförmögen att fortsätta som Batman måste en ny efterträdare utses för att försvara Gotham City. Jean-Paul Valley, mannen som också kallas Azrael, måste ta över Batmans mantel. Men är hans mer våldsamma metoder tillräckliga för att stoppa Bane?",
       "director": [
-        "Neil Jordan"
+        "Jeff Wamester"
       ],
       "cast": [
-        "Liam Neeson",
-        "Diane Kruger",
-        "Jessica Lange",
-        "Danny Huston",
-        "Alan Cumming"
+        "Anson Mount",
+        "Michael Mando",
+        "Pablo Schreiber",
+        "Bruce Boxleitner",
+        "Jessica Camacho"
+      ],
+      "watchUrl": "https://viaplay.se/store/batman-knightfall-part-2-knightquest-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/BCA4-6582-837B-989A-09BF-L"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Give Me Some Sugah",
+      "url": "https://www.justwatch.com/se/film/give-me-some-sugah",
+      "poster": "https://images.justwatch.com/poster/357739483/s592/give-me-some-sugah.jpg",
+      "year": 2026,
+      "runtime": 98,
+      "genres": [
+        "Drama"
+      ],
+      "rating": "52",
+      "ratingScale": "100",
+      "description": "Oscarsnominerade Taraji P. Henson medverkar i denna upplyftande, sanna historia om en kvinna i Chicago som öppnar sitt drömbageri och finner ny mening med livet.",
+      "director": [
+        "Tasha Smith"
+      ],
+      "cast": [
+        "Taraji P. Henson",
+        "Joey Bada$$",
+        "Aunjanue Ellis-Taylor",
+        "Russell Hornsby",
+        "Tasha Smith"
+      ],
+      "watchUrl": "https://www.netflix.com/title/82087625"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Ali & Ava",
+      "url": "https://www.justwatch.com/se/film/ali-and-ava",
+      "poster": "https://images.justwatch.com/poster/284108154/s592/ali-and-ava.jpg",
+      "year": 2022,
+      "runtime": 95,
+      "genres": [
+        "Drama",
+        "Romantik"
+      ],
+      "rating": "53",
+      "ratingScale": "100",
+      "description": "Av helt olika skäl är de båda ensamma, Ali och Ava, när de möts tack vare den gemensamma omsorgen om ett litet barn i grannskapet. Gnistor slår om den nyfunna relationen, tills det förflutna hinner ikapp dem. Clio Barnard har hämtat inspiration från verkliga möten i skapandet av det här varma kärleksdramat, om två förlorade själar som finner varandra.",
+      "director": [
+        "Clio Barnard"
+      ],
+      "cast": [
+        "Adeel Akhtar",
+        "Claire Rushbrook",
+        "Natalie Gavin",
+        "Macy Shackleton",
+        "Ellora Torchia"
       ],
       "contentRating": "15",
-      "watchUrl": "https://www.tv4play.se/program/6f9038feae37e825a0cc/marlowe"
+      "watchUrl": "https://www.svtplay.se/video/KrJYYxr/ali-och-ava?id=jNnBxP4"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Säg aldrig aldrig",
+      "url": "https://www.justwatch.com/se/film/and-so-it-goes",
+      "poster": "https://images.justwatch.com/poster/296520985/s592/and-so-it-goes.jpg",
+      "year": 2014,
+      "runtime": 94,
+      "genres": [
+        "Komedi",
+        "Drama",
+        "Romantik"
+      ],
+      "rating": "70",
+      "ratingScale": "100",
+      "description": "En egocentrisk fastighetsmäklares liv vänds upp och ner när han blir introducerad för hans barnbarn som han inte ens visste att han hade.",
+      "director": [
+        "Rob Reiner"
+      ],
+      "cast": [
+        "Michael Douglas",
+        "Diane Keaton",
+        "Sterling Jerins",
+        "Paloma Guzmán",
+        "Frances Sternhagen"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://www.tv4play.se/program/891839011633d6f36dcb/sag-aldrig-aldrig"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Resan till jordens medelpunkt",
+      "url": "https://www.justwatch.com/se/film/resan-till-jordens-medelpunkt",
+      "poster": "https://images.justwatch.com/poster/304565472/s592/resan-till-jordens-medelpunkt.jpg",
+      "year": 2008,
+      "runtime": 93,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Fantasy",
+        "Barn och familj",
+        "Science-Fiction"
+      ],
+      "rating": "88",
+      "ratingScale": "100",
+      "description": "Professor Trevor Anderson får reda på att hans tonåriga brorson Sean Anderson kommer på besök. Han ska tillbringa tio dagar med sin farbror medan hans mor Elizabeth förbereder sig för att flytta till Kanada. Hon ger en låda till Trevor som tillhör hans försvunna bror Max, och Trevor hittar en bok med hänvisningar till hans brors sista resa. Han beslutar sig för att följa efter Max tillsammans med Sean och de reser till Island, där de träffar guiden Hannah Asgeirsson. De klättrar uppför ett berg. När de är på toppen så blir det åskväder och de skyddar sig i en grotta. Åskan slår ned i ingången och Trevor, Sean och Hannah blir instängda. De söker desperat efter en utgång och råkar falla ner i ett hål, och de faller ända ner till jordens mittpunkt.",
+      "director": [
+        "Eric Brevig"
+      ],
+      "cast": [
+        "Brendan Fraser",
+        "Josh Hutcherson",
+        "Anita Briem",
+        "Seth Meyers",
+        "Jean Michel Paré"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://play.hbomax.com/show/af54f5c0-66ac-4d54-b0fe-e4ad11a3bb8b?utm_source=universal_search"
     },
     {
       "provider": "Prime Video",
       "providerSlug": "amazon-prime-video",
-      "title": "Perfect",
-      "url": "https://www.justwatch.com/se/film/perfect-2019",
-      "poster": "https://images.justwatch.com/poster/246429607/s592/perfect-2019.jpg",
-      "year": 2019,
-      "runtime": 85,
+      "title": "Alefa!",
+      "url": "https://www.justwatch.com/se/film/alefa",
+      "poster": "https://images.justwatch.com/poster/357359535/s592/alefa.jpg",
+      "year": 2025,
+      "runtime": 53,
       "genres": [
-        "Skräck",
-        "Mysterium och thriller",
-        "Science-Fiction"
+        "Dokumentär"
       ],
-      "description": "En ung man med ett våldsamt förflutet skriver in sig på en mystisk klinik där patienterna transformerar sina kroppar och sinnen med genteknik.",
-      "director": [
-        "Eddie Alcazar"
-      ],
-      "cast": [
-        "Garrett Wareing",
-        "Courtney Eaton",
-        "Tao Okamoto",
-        "Maurice Compte",
-        "Abbie Cornish"
-      ],
-      "contentRating": "15",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.638ef80b-9df5-48db-aad8-db445ffbd02a"
+      "description": "Sexton highliners reser till Madagaskar för att rigga en 110 meter lång lina över klippväggen Tsaranoro, 800 meter ovanför marken. Med hjälp av lokala guider bär de sin utrustning upp till toppen och förlitar sig på varandra när de kliver ut över dalen.",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bf2566bf-efce-40f1-8580-536b19395ea2"
     },
     {
       "provider": "Viaplay",
       "providerSlug": "viaplay",
-      "title": "The Apprentice",
-      "url": "https://www.justwatch.com/se/film/the-apprentice-2024",
-      "poster": "https://images.justwatch.com/poster/321930797/s592/the-apprentice-2024.jpg",
-      "year": 2024,
-      "runtime": 122,
+      "title": "Sömnlös i Seattle",
+      "url": "https://www.justwatch.com/se/film/sleepless-in-seattle",
+      "poster": "https://images.justwatch.com/poster/354727111/s592/sleepless-in-seattle.jpg",
+      "year": 1993,
+      "runtime": 105,
+      "genres": [
+        "Komedi",
+        "Drama",
+        "Romantik"
+      ],
+      "rating": "91",
+      "ratingScale": "100",
+      "description": "Tom Hanks och Meg Ryan spelar huvudrollen i Nora Ephrons underbara romantiska komedi om två personer som dras tillsammans utav ödet. Hank spelar Sam Baldwin, en änkling som tack vare sin son blir en återkommande gäst i ett radio program. Han är en given succé men flera tusen kvinnliga lyssnare, som fyller hans hus i Seattle med romantiska brev.  Samtidigt blir författarinnan Annie Read inspirerad utav Sams historia och hon blir övertygad om att ödet vill att dom ska träffas. Där är bara ett par problem, Annie är förlovad med någon annan och Sam vet inte - än - att dom är som gjorda för varandra.",
+      "director": [
+        "Nora Ephron"
+      ],
+      "cast": [
+        "Meg Ryan",
+        "Tom Hanks",
+        "Ross Malinger",
+        "Bill Pullman",
+        "Rosie O'Donnell"
+      ],
+      "watchUrl": "https://viaplay.se/film/somnlos-i-seattle-1993?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/0B54-5422-DDC0-C994-FC06-P"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "url": "https://www.justwatch.com/se/film/a-deadly-affair-the-pamela-smart-story",
+      "poster": "https://images.justwatch.com/poster/359480663/s592/a-deadly-affair-the-pamela-smart-story.jpg",
+      "year": 2026,
+      "runtime": 86,
+      "genres": [
+        "Deckare",
+        "Dokumentär"
+      ],
+      "rating": "36",
+      "ratingScale": "100",
+      "description": "Revisits the 1990 murder of Gregg Smart in New Hampshire and the high-profile trial of his wife, Pamela Smart, who was convicted in 1991 of accomplice to first-degree murder in connection with her teenage lover, Billy Flynn.",
+      "cast": [
+        "Pamela Smart"
+      ],
+      "watchUrl": "https://www.netflix.com/title/81770985"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Att angöra en brygga",
+      "url": "https://www.justwatch.com/se/film/docking-the-boat",
+      "poster": "https://images.justwatch.com/poster/294809476/s592/docking-the-boat.jpg",
+      "year": 1965,
+      "runtime": 101,
+      "genres": [
+        "Komedi",
+        "Drama",
+        "Romantik",
+        "Producerat i Europa"
+      ],
+      "rating": "5",
+      "ratingScale": "100",
+      "description": "På ön väntar de på sina gäster. Kräftorna är nykokta, röda och läckra. På båten finns gästerna och just nu seglar de in mot ön. De har dryckerna med sig. Det ska bli kräftskiva och alla är inställda på en riktigt trevlig kväll. Men först måste båten angöra bryggan…",
+      "director": [
+        "Tage Danielsson"
+      ],
+      "cast": [
+        "Monica Zetterlund",
+        "Lars Ekborg",
+        "Birgitta Andersson",
+        "Gösta Ekman",
+        "Katie Rolfsen"
+      ],
+      "watchUrl": "https://www.svtplay.se/video/86grdyw/att-angora-en-brygga?id=jdPm61J"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Jönssonligans största kupp",
+      "url": "https://www.justwatch.com/se/film/jonssonligans-storsta-kupp",
+      "poster": "https://images.justwatch.com/poster/338568732/s592/jonssonligans-storsta-kupp.jpg",
+      "year": 1995,
+      "runtime": 99,
+      "genres": [
+        "Komedi",
+        "Deckare",
+        "Producerat i Europa"
+      ],
+      "description": "Vanheden och Dynamit-Harry försöker rädda ligans nya ledare, doktor Busé ur fängelset. Men istället fritas Busés cellkamrat Herman Melvin. Melvin har varit säkerhetschef på sedeltryckeriet och vet all om sekretessrutiner. Ja, faktum är att Melvin just studerat alldeles speciella sekretessrutiner på närmare håll – bakom lås och bom! Melvins ankomst till ligan är upptakten till vad som skall bli Jönssonligans största kupp… !",
+      "director": [
+        "Hans Åke Gabrielsson"
+      ],
+      "cast": [
+        "Ulf Brunnberg",
+        "Björn Gustafson",
+        "Stellan Skarsgård",
+        "Birgitta Andersson",
+        "Peter Haber"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://www.tv4play.se/program/4b72d3cf090d7789af65/jonssonligans-storsta-kupp"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Journey to the Mysterious Island",
+      "url": "https://www.justwatch.com/se/film/journey-2-the-mysterious-island",
+      "poster": "https://images.justwatch.com/poster/260436358/s592/journey-2-the-mysterious-island.jpg",
+      "year": 2012,
+      "runtime": 94,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Fantasy",
+        "Barn och familj",
+        "Science-Fiction"
+      ],
+      "rating": "87",
+      "ratingScale": "100",
+      "description": "Den unge Sean Anderson tar emot en signal från en mystisk ö som inte finns utmärkt på kartan. Det är en plats med märkliga livsformer, dödliga vulkaner och mer än en enastående hemlighet. Oförmögen att hindra honom från att åka så följer Seans låtsaspappa Hank med på resan. Tillsammans med en helikopterpilot och hans dotter ger de sig iväg för att finna ön.",
+      "director": [
+        "Brad Peyton"
+      ],
+      "cast": [
+        "Dwayne Johnson",
+        "Josh Hutcherson",
+        "Vanessa Hudgens",
+        "Luis Guzmán",
+        "Michael Caine"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://play.hbomax.com/show/d468e9ad-b65c-4549-8eb2-e2d3be14db0c?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Mother",
+      "url": "https://www.justwatch.com/se/film/mother-2025",
+      "poster": "https://images.justwatch.com/poster/341542085/s592/mother-2025.jpg",
+      "year": 2025,
+      "runtime": 103,
       "genres": [
         "Drama",
         "Historia"
       ],
-      "rating": "82",
-      "ratingScale": "100",
-      "description": "I en tid då New Yorks skyline förändras lika snabbt som makten skiftar bakom kulisserna stiger en ung och ambitiös Donald J. Trump fram. 1970-talets Manhattan är en grogrund för stora drömmar och större risker, och Trump är fast besluten att lämna sin fars skugga och skriva sitt eget namn i stadens betong. På vägen till toppen möter han Roy Cohn, en politisk fixare och advokat med förmågan att manipulera både lagen och pressen. Under Cohns vägledning förvandlas Trump till en maktspelare utan samvete, där gränsen mellan framgång och fördärv suddas ut. Deras strategi av lögner, hot och mediespektakel banar väg för en framtid som ingen hade kunnat förutse.",
+      "description": "Abbedissan moder Teresa väntar på Vatikanens tillstånd att få lämna sitt kloster i Indien för att missionera på egen hand. Samtidigt får hon ett omskakande besked från sin förmodade efterträdare i klostret, syster Agnieszka.",
       "director": [
-        "Ali Abbasi"
+        "Teona Strugar Mitevska"
       ],
       "cast": [
-        "Sebastian Stan",
-        "Jeremy Strong",
-        "Martin Donovan",
-        "Maria Bakalova",
-        "Catherine McNally"
+        "Noomi Rapace",
+        "Nikola Ristanovski",
+        "Sylvia Hoeks",
+        "Marijke Pinoy",
+        "Labina Mitevska"
       ],
       "contentRating": "11",
-      "watchUrl": "https://viaplay.se/store/the-apprentice-2024?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/32B0-1EE5-F391-33F0-8396-O"
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.09a65422-0c2b-4bc1-9b00-b08337fc5272"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Men in Black",
+      "url": "https://www.justwatch.com/se/film/men-in-black",
+      "poster": "https://images.justwatch.com/poster/133698345/s592/men-in-black.jpg",
+      "year": 1997,
+      "runtime": 98,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Science-Fiction"
+      ],
+      "rating": "97",
+      "ratingScale": "100",
+      "description": "Vi får följa agenterna Kay och Jay - medlemmar av en topphemlig organisation som övervakar utomjordliga aktiviteter på jorden. De hamnar mitt i en livsfarlig uppgörelse med en intergalaktisk terrorist som har anlänt till jorden för att lönnmörda två ambassadörer från motstridiga galaxer. Kay och Jays uppdrag blir att stoppa inkräktaren och rädda jorden från förintelse. Helt enkelt en vanlig dag på jobbet för Men in Black.",
+      "director": [
+        "Barry Sonnenfeld"
+      ],
+      "cast": [
+        "Tommy Lee Jones",
+        "Will Smith",
+        "Linda Fiorentino",
+        "Vincent D'Onofrio",
+        "Rip Torn"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://viaplay.se/store/men-in-black-1997?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/363F-76F4-D9AB-85DE-F68B-Y"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "De troende",
+      "url": "https://www.justwatch.com/se/film/de-troende",
+      "poster": "https://images.justwatch.com/poster/359142444/s592/de-troende.jpg",
+      "year": 2026,
+      "runtime": 65,
+      "genres": [
+        "Komedi"
+      ],
+      "description": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
+      "director": [
+        "Ricardo Elias"
+      ],
+      "cast": [
+        "Gabriela Saadi",
+        "Gil Coelho",
+        "Dan Mendes",
+        "Felipe Simas",
+        "Pretha Sousa"
+      ],
+      "watchUrl": "https://www.netflix.com/title/82030667"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "91:an Karlssons permis",
+      "url": "https://www.justwatch.com/se/film/91-an-karlssons-permis",
+      "poster": "https://images.justwatch.com/poster/338884352/s592/91-an-karlssons-permis.jpg",
+      "year": 1947,
+      "runtime": 98,
+      "genres": [
+        "Komedi"
+      ],
+      "description": "En militärkomedi om den lite klent begåvade 91:an Karlsson som gör lumpen på Knäveka militärförläggning, där han konkurrerar med 87:an Axelsson och korpral Revär om den vackra Elviras gunst. När 91:an och 87:an lämnar sina gevär obevakade för en stund så blir de stulna och de två rekryterna hamnar i arresten.",
+      "director": [
+        "Hugo Bolander"
+      ],
+      "cast": [
+        "Gus Dahlström",
+        "Holger Höglund",
+        "Fritiof Billquist",
+        "Iréne Söderblom",
+        "John Norrman"
+      ],
+      "watchUrl": "https://www.svtplay.se/video/jAB7rMM/91-an-karlssons-permis?id=8YqXrd7"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Strålande jul från Karlskrona",
+      "url": "https://www.justwatch.com/se/film/stralande-jul-fran-karlskrona",
+      "poster": "https://images.justwatch.com/poster/359200448/s592/stralande-jul-fran-karlskrona.jpg",
+      "year": 2026,
+      "runtime": 44,
+      "genres": [
+        "Musik och musikal"
+      ],
+      "description": "Julen närmar sig, dags att fixa och dona, Innan dess, stanna upp och njut av Strålande jul från Karlskrona. Med bland annat Cimberly, Elisa, Linnea Henriksson, By Grace, Janne Schaffer och Lasse Åberg, blir det en kväll så speciell, att det musikaliska innehållet kan liknas vid en riktig smällkaramell.",
+      "cast": [
+        "Cimberly Wanyonyi",
+        "Elisa Lindström",
+        "Linnea Henriksson",
+        "Janne Schaffer",
+        "Lasse Åberg"
+      ],
+      "watchUrl": "https://www.tv4play.se/program/e512496e0874456db36b/stralande-jul-fran-karlskrona"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "A Night in the Seven Kingdoms",
+      "url": "https://www.justwatch.com/se/film/a-night-in-the-seven-kingdoms",
+      "poster": "https://images.justwatch.com/poster/340407692/s592/a-night-in-the-seven-kingdoms.jpg",
+      "year": 2025,
+      "runtime": 61,
+      "description": "Värm dig vid elden i Westeros - värdig en riddare av de sju konungarikena och hans väpnare.",
+      "watchUrl": "https://play.hbomax.com/video/watch/4a2c521e-33cc-4df2-b2a7-21996baaf8ff?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Kikuyu-landet",
+      "url": "https://www.justwatch.com/se/film/kikuyu-land",
+      "poster": "https://images.justwatch.com/poster/340064900/s592/kikuyu-land.jpg",
+      "year": 2026,
+      "runtime": 93,
+      "genres": [
+        "Dokumentär"
+      ],
+      "description": "När journalisten Bea Wangondu undersöker en kenyansk mans kamp mot den brittiska kronan och globala teföretag, avslöjar hon sin familjs dolda historia. Genom att utforska stulen kikuyu-mark, exploatering på plantagerna och koloniala trauman konfronteras Bea med ett arv som fortfarande präglar generationer.",
+      "director": [
+        "Andrew Harrison Brown"
+      ],
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3983058b-99f4-4453-9ad5-d87ab3db10c3"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Lorne",
+      "url": "https://www.justwatch.com/se/film/lorne",
+      "poster": "https://images.justwatch.com/poster/342773511/s592/lorne.jpg",
+      "year": 2026,
+      "runtime": 101,
+      "genres": [
+        "Komedi",
+        "Dokumentär"
+      ],
+      "rating": "64",
+      "ratingScale": "100",
+      "description": "För första gången får vi en närmare titt på Lorne Michaels, mannen bakom \"Saturday Night Live\" som omformade televisionen och kulturen. Den här dokumentären innehåller exklusiva filmer, skatter ur arkivet och intervjuer med programmets mest legendariska deltagare och manusförfattare.",
+      "director": [
+        "Morgan Neville"
+      ],
+      "cast": [
+        "Lorne Michaels",
+        "Steve Higgins",
+        "Colin Jost",
+        "Michael Che",
+        "Tom Schiller"
+      ],
+      "watchUrl": "https://viaplay.se/store/lorne-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/07B5-44B1-D0FD-A04B-B005-V"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Another Disaster Holiday",
+      "url": "https://www.justwatch.com/se/film/another-disaster-holiday",
+      "poster": "https://images.justwatch.com/poster/358209253/s592/another-disaster-holiday.jpg",
+      "year": 2026,
+      "runtime": 92,
+      "genres": [
+        "Komedi",
+        "Drama",
+        "Barn och familj"
+      ],
+      "description": "När exets nya kille charmar barnen smider pappan Joseph en kaotisk plan för att kunna dyka upp på deras semester, och en resa med hans gravida fru utgör den perfekt täckmanteln.",
+      "director": [
+        "Rethabile Ramaphakela"
+      ],
+      "watchUrl": "https://www.netflix.com/title/82068175"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Januari",
+      "url": "https://www.justwatch.com/se/film/january-2023",
+      "poster": "https://images.justwatch.com/poster/345944125/s592/january-2023.jpg",
+      "year": 2022,
+      "runtime": 95,
+      "genres": [
+        "Drama"
+      ],
+      "description": "Lettland, 1991. Mitt under Sovjetregimens våldsamma försök att slå ner Lettlands självständighetsrörelse försöker den unge Jazis hitta sin röst som filmskapare. Mitt under landets kamp för självständighet följer vi Jazis och hans passionerade musa Anna, när de jagar sina konstnärliga drömmar i skuggan av sovjetiskt förtryck. När protesterna på gatorna övergår i våld skakas deras idealism i grunden av revolutionens brutala verklighet.",
+      "director": [
+        "Viesturs Kairišs"
+      ],
+      "cast": [
+        "Karlis Arnolds Avots",
+        "Alise Dzene",
+        "Sandis Runge",
+        "Baiba Broka",
+        "Aleksas Kazanavičius"
+      ],
+      "watchUrl": "https://www.svtplay.se/video/eDmdN5k/januari?id=8DvZ4XD"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "District 9",
+      "url": "https://www.justwatch.com/se/film/district-9",
+      "poster": "https://images.justwatch.com/poster/95654681/s592/district-9.jpg",
+      "year": 2009,
+      "runtime": 112,
+      "genres": [
+        "Action och äventyr",
+        "Mysterium och thriller",
+        "Science-Fiction"
+      ],
+      "rating": "93",
+      "ratingScale": "100",
+      "description": "Det har gått över 20 år sedan utomjordingar anlände till jorden. Mänskligheten förberedde sig då på ett fientligt möte med överlägsen teknologi. Men ingenting skedde. Istället blev utomjordingarna kvar som flyktingar på jorden. Varelserna placerades i provisoriska hem i Sydafrikas District 9, allt medan jordens nationer debatterade deras fortsatta öde.",
+      "director": [
+        "Neill Blomkamp"
+      ],
+      "cast": [
+        "Sharlto Copley",
+        "Jason Cope",
+        "Nathalie Boltt",
+        "Sylvaine Strike",
+        "Elizabeth Mkandawie"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.tv4play.se/program/1ce3ff2306ecee8aaaf1/district-9"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "The Bricklayer",
+      "url": "https://www.justwatch.com/se/film/the-bricklayer-2023",
+      "poster": "https://images.justwatch.com/poster/310498811/s592/the-bricklayer-2023.jpg",
+      "year": 2023,
+      "runtime": 110,
+      "genres": [
+        "Action och äventyr",
+        "Mysterium och thriller"
+      ],
+      "rating": "69",
+      "ratingScale": "100",
+      "description": "CIA angrips av en okänd utpressare och ber den skicklige, rebelliske Vail att återvända till organisationen för att rentvå dess namn och finna de ansvariga för konspirationen.",
+      "director": [
+        "Renny Harlin"
+      ],
+      "cast": [
+        "Aaron Eckhart",
+        "Nina Dobrev",
+        "Clifton Collins Jr.",
+        "Tim Blake Nelson",
+        "Ilfenesh Hadera"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.12d2cd42-57aa-4f85-870a-6e2018881afa"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Odysséen",
+      "url": "https://www.justwatch.com/se/film/odysseen",
+      "poster": "https://images.justwatch.com/poster/347550126/s592/odysseen.jpg",
+      "year": 2026,
+      "runtime": 173,
+      "genres": [
+        "Action och äventyr",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": "94",
+      "ratingScale": "100",
+      "description": "I en adaption av Homeros episka epos får vi följa Odysseus, den legendariske kungen av Ithaka, på hans långa och farofyllda resa hem efter det trojanska kriget. Under sin färd ställs han inför gudars nycker, mytologiska monstrum och prövningar som tänjer både hans list och hans mänsklighet till bristningsgränsen.",
+      "director": [
+        "Christopher Nolan"
+      ],
+      "cast": [
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway",
+        "Robert Pattinson",
+        "Himesh Patel"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://viaplay.se/store/the-odyssey-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/ECB7-6B2B-4C65-5C3A-A4DC-A"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Avvai Shanmugi",
+      "url": "https://www.justwatch.com/se/film/avvai-shanmugi",
+      "poster": "https://images.justwatch.com/poster/174544746/s592/avvai-shanmugi.jpg",
+      "year": 1996,
+      "runtime": 161,
+      "genres": [
+        "Komedi",
+        "Drama"
+      ],
+      "rating": "21",
+      "ratingScale": "100",
+      "description": "A divorced husband desperately misses his daughter. In order to be with her, he takes up a job in his father-in-law's house. The only catch is that the job is that of a female governess.",
+      "director": [
+        "K. S. Ravikumar"
+      ],
+      "cast": [
+        "Kamal Haasan",
+        "Meena",
+        "Gemini Ganesan",
+        "Nagesh",
+        "Manivannan"
+      ],
+      "contentRating": "13+",
+      "watchUrl": "https://www.netflix.com/title/60025906"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Roxette - Live in Sydney 1991",
+      "url": "https://www.justwatch.com/se/film/roxette-live-in-sydney-1991",
+      "poster": "https://images.justwatch.com/poster/321393622/s592/roxette-live-in-sydney-1991.jpg",
+      "year": 2009,
+      "runtime": 72,
+      "genres": [
+        "Musik och musikal"
+      ],
+      "description": "Återupplev Roxette live från Joyride-turnén 1991 och hör de ikoniska låtarna med en strålande Marie Fredriksson tillsammans med Per Gessle och ett band i toppform. Den restaurerade filmen från spelningarna i Sydney ger en unik möjlighet att återuppleva Roxette på scen under en av bandets mest framgångsrika perioder. Regi: Henrik Burman.\n\nLåtlista:\n• Perfect Day (piano version)\n• Almost Unreal (instrumental)\n• The Look\n• Dressed for Success\n• Knockin' on Every Door\n• Hotblooded\n• (Do You Get) Excited?\n• Soul Deep\n• Things Will Never Be the Same\n• It Must Have Been Love\n• Joyride\n• Perfect Day",
+      "cast": [
+        "Marie Fredriksson",
+        "Per Gessle"
+      ],
+      "watchUrl": "https://www.svtplay.se/video/KZmQz7x/roxette-live-i-sydney-1991?id=K5dVnqW"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Dredd",
+      "url": "https://www.justwatch.com/se/film/dredd",
+      "poster": "https://images.justwatch.com/poster/103695423/s592/dredd.jpg",
+      "year": 2012,
+      "runtime": 96,
+      "genres": [
+        "Action och äventyr",
+        "Deckare",
+        "Science-Fiction"
+      ],
+      "rating": "93",
+      "ratingScale": "100",
+      "description": "Det framtida Amerika är ett öde land. Längs med östkusten, från Boston till Washington DC, sträcker sig Mega City One, en våldsam plats där de kriminella regerar på gatorna. Den enda officiella makten finns hos stadspolisen, de så kallade judges, som är en kombination av domare, jury och bödel. Den mest fruktade av dem är Dredd. Det är till honom det livsfarliga uppdraget går - att befria staden från drogen Slo-Mo, en drog som för användarna att uppleva verkligheten i ett tempo som bara är en bråkdel av det normala. For att konfrontera fienden måste Dredd ta sig in i grannskapet där han mot alla odds tvingas slåss för sin överlevnad.",
+      "director": [
+        "Pete Travis"
+      ],
+      "cast": [
+        "Karl Urban",
+        "Olivia Thirlby",
+        "Lena Headey",
+        "Wood Harris",
+        "Langley Kirkwood"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.tv4play.se/program/341b52018650053b77a6/dredd"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Chato's Land",
+      "url": "https://www.justwatch.com/se/film/chatos-land",
+      "poster": "https://images.justwatch.com/poster/238669804/s592/chatos-land.jpg",
+      "year": 1972,
+      "runtime": 110,
+      "genres": [
+        "Drama",
+        "Västern"
+      ],
+      "rating": "42",
+      "ratingScale": "100",
+      "description": "Efter att halvblodsindianen Chato dödat en sheriff i självförsvar flyr han på sin häst. Under ledning av den ärrade sydstatskaptenen Quincey Whitmore jagas han av ett stort uppbåd, fast beslutna att få se honom dingla i snaran i närmsta träd. De är tretton mot en. Men oddsen ändras när Chato leder dem in i apachernas territorium, där den obarmhärtiga omgivningen kan vara lika dödlig som en pistolkula…",
+      "director": [
+        "Michael Winner"
+      ],
+      "cast": [
+        "Charles Bronson",
+        "Jack Palance",
+        "James Whitmore",
+        "Simon Oakland",
+        "Ralph Waite"
+      ],
+      "contentRating": "Från 15 år",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.42b8add0-7e40-163f-dccb-2c6f1ec64224"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Den siste scouten",
+      "url": "https://www.justwatch.com/se/film/the-last-boy-scout",
+      "poster": "https://images.justwatch.com/poster/293931748/s592/the-last-boy-scout.jpg",
+      "year": 1991,
+      "runtime": 105,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Deckare",
+        "Mysterium och thriller"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "Joe Hallenbeck en omutbar detektiv var en av USA:s bästa CIA-agenter tills han stötte på en skum politiker som såg till att han förlorade sin pension – allt utom sin revolver. Nu arbetar han ensam och kämpar för att få uppdrag...James Alexander var en stor stjärna i amerikansk fotboll men fick sparken, anklagad för att ha spelat på egna matcher och missbrukat narkotika. När Cory, en strippa – både klient till Hallenbeck och en flickvän till Dix, mördats möts Dix och Hallenbeck och trots att de inte gillar varandra bestämmer de sig för att tillsammans försöka hitta mördaren. De märker snabbt att det finns mycket skumma motiv bakom mordet och att de själva svävar i livsfara...",
+      "director": [
+        "Tony Scott"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Damon Wayans",
+        "Chelsea Field",
+        "Danielle Harris",
+        "Noble Willingham"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://viaplay.se/store/den-siste-scouten-1991?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/3FFC-227F-A276-AFC6-52A9-F"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Barbarian",
+      "url": "https://www.justwatch.com/se/film/barbarian",
+      "poster": "https://images.justwatch.com/poster/301788386/s592/barbarian.jpg",
+      "year": 2022,
+      "runtime": 103,
+      "genres": [
+        "Skräck",
+        "Mysterium och thriller"
+      ],
+      "rating": "89",
+      "ratingScale": "100",
+      "description": "När hon anländer till Detroit för en anställningsintervju hyr en ung kvinna ett hus. Men när hon anländer sent på kvällen upptäcker hon att huset är dubbelbokat och att en främmande man redan bor där. Fast hon vet bättre, bestämmer hon sig för att tillbringa kvällen i hemmet, men upptäcker snart att det finns mer att frukta än en oväntad husgäst.",
+      "director": [
+        "Zach Cregger"
+      ],
+      "cast": [
+        "Georgina Campbell",
+        "Justin Long",
+        "Bill Skarsgård",
+        "Richard Brake",
+        "Matthew Patrick Davis"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.netflix.com/title/81622499"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Terrordådet på Bondi Beach",
+      "url": "https://www.justwatch.com/se/film/terrordadet-pa-bondi-beach",
+      "poster": "https://images.justwatch.com/poster/359356437/s592/terrordadet-pa-bondi-beach.jpg",
+      "year": 2026,
+      "runtime": 52,
+      "genres": [
+        "Deckare",
+        "Dokumentär",
+        "Historia"
+      ],
+      "description": "Attentatet är det dödligaste i Australiens historia. Den 14 december 2025 på stranden Bondi Beach i Sydney förvandlades ett firande av den judiska högtiden Chanukkah till en mardröm. 15 personer dog och 40 skadades i dådet där två beväpnade gärningsmän öppnade eld. Här berättar ögonvittnen, blåljuspersonal och Sydneybor om det som hände.",
+      "watchUrl": "https://www.svtplay.se/video/ePvLWkV/terrordadet-pa-bondi-beach?id=e6dbqP6"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "The Upside",
+      "url": "https://www.justwatch.com/se/film/the-upside",
+      "poster": "https://images.justwatch.com/poster/115745949/s592/the-upside.jpg",
+      "year": 2019,
+      "runtime": 126,
+      "genres": [
+        "Komedi",
+        "Drama"
+      ],
+      "rating": "89",
+      "ratingScale": "100",
+      "description": "Småkriminelle Dell har blivit villkorligt frigiven och behöver ett jobb. Phillip Lacasse är en rullstolsbunden mångmiljonär som behöver hjälp med i stort sett allt av en personlig assistent – ett jobb som Dell motvilligt söker. Dell väntar sig som vanligt ett rungande nej, men Philippe behöver lite förändring i vardagen och beslutar sig för att ge honom jobbet. Amerikansk remake på franska filmsuccén \"En oväntad vänskap\".",
+      "director": [
+        "Neil Burger"
+      ],
+      "cast": [
+        "Kevin Hart",
+        "Bryan Cranston",
+        "Nicole Kidman",
+        "Golshifteh Farahani",
+        "Aja Naomi King"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.tv4play.se/program/ea4e77a1876ac26b9f67/the-upside"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Mob Land",
+      "url": "https://www.justwatch.com/se/film/mob-land",
+      "poster": "https://images.justwatch.com/poster/307169654/s592/mob-land.jpg",
+      "year": 2024,
+      "runtime": 112,
+      "genres": [
+        "Action och äventyr",
+        "Deckare",
+        "Mysterium och thriller"
+      ],
+      "rating": "47",
+      "ratingScale": "100",
+      "description": "Djupt i hjärtat av Dixie, en liten stad som kämpar mot missbrukets härjningar, försöker den lokala sheriffen upprätthålla fred när den desperata familjefadern Shelby rånar en pillerfabrik tillsammans med sin vårdslösa svåger Trey. Men det till synes lätta rånet tar en våldsam vändning när maffians hämndlystna torped ger sig efter Shelbys fru och dotter.",
+      "director": [
+        "Nicholas Maggio"
+      ],
+      "cast": [
+        "John Travolta",
+        "Shiloh Fernandez",
+        "Stephen Dorff",
+        "Ashley Benson",
+        "Kevin Dillon"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.31e30835-2b8f-4087-8973-4f3ba6897750"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "The Baltimorons",
+      "url": "https://www.justwatch.com/se/film/the-baltimorons",
+      "poster": "https://images.justwatch.com/poster/333458231/s592/the-baltimorons.jpg",
+      "year": 2025,
+      "runtime": 101,
+      "genres": [
+        "Komedi",
+        "Drama",
+        "Romantik"
+      ],
+      "rating": "77",
+      "ratingScale": "100",
+      "description": "Efter att ha slagit sönder en tand på julafton ger sig Cliff, som nyligen blivit nykter, ut på ett oväntat romantiskt äventyr genom Baltimore tillsammans med Didi, tandläkaren som tar emot honom akut och som är betydligt äldre än han.",
+      "director": [
+        "Jay Duplass"
+      ],
+      "cast": [
+        "Michael Strassner",
+        "Liz Larsen",
+        "Olivia Luccardi",
+        "Jessie Cohen",
+        "Mary Catherine Garrison"
+      ],
+      "watchUrl": "https://viaplay.se/store/the-baltimorons-2025?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/2C93-52A2-B672-1EA5-6732-3"
     }
   ]
 }
