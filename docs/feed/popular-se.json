@@ -1,0 +1,2112 @@
+{
+  "generated": "2027-01-02T12:02:35+00:00",
+  "country": "SE",
+  "kind": "popular",
+  "source": "JustWatch",
+  "providers": [
+    {
+      "slug": "netflix",
+      "name": "Netflix"
+    },
+    {
+      "slug": "svt",
+      "name": "SVT Play"
+    },
+    {
+      "slug": "tv4-play",
+      "name": "TV4 Play"
+    },
+    {
+      "slug": "hbo-max",
+      "name": "HBO Max"
+    },
+    {
+      "slug": "amazon-prime-video",
+      "name": "Prime Video"
+    },
+    {
+      "slug": "viaplay",
+      "name": "Viaplay"
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Hope",
+      "url": "https://www.justwatch.com/se/film/hope-2026",
+      "poster": "https://images.justwatch.com/poster/347716279/s592/hope-2026.jpg",
+      "year": 2026,
+      "runtime": 157,
+      "genres": [
+        "Action och äventyr",
+        "Skräck",
+        "Mysterium och thriller",
+        "Science-Fiction"
+      ],
+      "rating": "77",
+      "ratingScale": "100",
+      "description": "En mystisk upptäckt görs i utkanten av den avlägsna hamnstaden Hope Harbor. Det som först verkar vara ett lokalt nödläge utvecklas snabbt till ett mörkt och skrämmande mysterium — ett som tvingar stadens invånare att konfrontera det okända.",
+      "director": [
+        "Na Hong-jin"
+      ],
+      "cast": [
+        "Hwang Jung-min",
+        "Zo In-sung",
+        "Hoyeon",
+        "Alicia Vikander",
+        "Michael Fassbender"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.netflix.com/title/83253142"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Ensam hemma",
+      "url": "https://www.justwatch.com/se/film/home-alone",
+      "poster": "https://images.justwatch.com/poster/293471653/s592/home-alone.jpg",
+      "year": 1990,
+      "runtime": 103,
+      "genres": [
+        "Komedi",
+        "Barn och familj"
+      ],
+      "rating": "96",
+      "ratingScale": "100",
+      "description": "När Kevins familj åker på semester glömmer de en liten detalj: Kevin! Den åtta år gamla Kevin McCallister har blivit mannen i huset! Kevin tar det kallt och istället för att leta efter sin föräldrar så dekorerar han huset inför julhelgen. Problemet är bara att två tjuvar försöker bryta sig in, Kevin som alltid reagerar mycket kallt, börjar nu att bygga fällor för att välkommna dem!",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "John Heard",
+        "Roberts Blossom"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.svtplay.se/video/KnDADaD/ensam-hemma?id=82daGz5"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "The Holiday",
+      "url": "https://www.justwatch.com/se/film/the-holiday",
+      "poster": "https://images.justwatch.com/poster/323374335/s592/the-holiday.jpg",
+      "year": 2006,
+      "runtime": 136,
+      "genres": [
+        "Komedi",
+        "Romantik",
+        "Producerat i Europa"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "Amanda Woods bor i södra Californien och Iris Simpkins i en charmig liten by på den engelska landsbygden. Julen närmar sig och de båda behöver en rejäl paus från sina trassliga kärleksrelationer. De får kontakt på nätet genom en förmedling och bestämmer sig helt enkelt för att byta hus med varandra. Kulturkrocken blir påtaglig och snart drabbas även båda av förälskelsen. Amanda faller pladask för Iris snygge bror Graham, medan Iris låter sig charmas av filmkompositören Miles. Men snart är julen över och vardagen väntar...",
+      "director": [
+        "Nancy Meyers"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach"
+      ],
+      "watchUrl": "https://www.tv4play.se/program/3ca006687ac6bb29ad3b/the-holiday"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Dune",
+      "url": "https://www.justwatch.com/se/film/dune-2021",
+      "poster": "https://images.justwatch.com/poster/292310287/s592/dune-2021.jpg",
+      "year": 2021,
+      "runtime": 155,
+      "genres": [
+        "Action och äventyr",
+        "Drama",
+        "Science-Fiction"
+      ],
+      "rating": "93",
+      "ratingScale": "100",
+      "description": "Paul Atreides är en briljant och talangfull ung man född med ett storslaget öde som måste resa till den farligaste planeten i universum för att säkra sin familjs och sitt folks framtid. När illasinnade krafter kastas in i en konflikt om tillgången till planetens mest värdefulla råvara - ett ämne med förmågan att låsa upp mänsklighetens fulla potential - kommer bara de som övervinner sina rädslor att överleva.",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Rebecca Ferguson",
+        "Oscar Isaac",
+        "Jason Momoa",
+        "Stellan Skarsgård"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://play.hbomax.com/show/e7dc7b3a-a494-4ef1-8107-f4308aa6bbf7?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "The Man with the Bag",
+      "url": "https://www.justwatch.com/se/film/the-man-with-the-bag",
+      "poster": "https://images.justwatch.com/poster/356486786/s592/the-man-with-the-bag.jpg",
+      "year": 2026,
+      "runtime": 114,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Deckare",
+        "Fantasy",
+        "Barn och familj"
+      ],
+      "rating": "77",
+      "ratingScale": "100",
+      "description": "När en kanalje till tomtenisse stjäl tomtens röda säck, hotas hela julen. Med årets viktigaste natt i antågande, tar tomten hjälp av en tjuv från sin lista över stygga barn. Tjuven samlar snabbt ihop ett gäng brokiga småskurkar som med hjälp av tomtenissar och renar ska genomföra deras livs mest oväntade kupp.",
+      "director": [
+        "Adam Shankman"
+      ],
+      "cast": [
+        "Alan Ritchson",
+        "Arnold Schwarzenegger",
+        "Awkwafina",
+        "Michael Cyril Creighton",
+        "Liza Koshy"
+      ],
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5d090e46-35fd-455a-97b6-a67d32d1cdea"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Odysséen",
+      "url": "https://www.justwatch.com/se/film/odysseen",
+      "poster": "https://images.justwatch.com/poster/347550126/s592/odysseen.jpg",
+      "year": 2026,
+      "runtime": 173,
+      "genres": [
+        "Action och äventyr",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": "94",
+      "ratingScale": "100",
+      "description": "I en adaption av Homeros episka epos får vi följa Odysseus, den legendariske kungen av Ithaka, på hans långa och farofyllda resa hem efter det trojanska kriget. Under sin färd ställs han inför gudars nycker, mytologiska monstrum och prövningar som tänjer både hans list och hans mänsklighet till bristningsgränsen.",
+      "director": [
+        "Christopher Nolan"
+      ],
+      "cast": [
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway",
+        "Robert Pattinson",
+        "Himesh Patel"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://viaplay.se/store/the-odyssey-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/ECB7-6B2B-4C65-5C3A-A4DC-A"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Permafrost",
+      "url": "https://www.justwatch.com/se/film/permafrost-2026",
+      "poster": "https://images.justwatch.com/poster/357748748/s592/permafrost-2026.jpg",
+      "year": 2026,
+      "runtime": 105,
+      "genres": [
+        "Action och äventyr",
+        "Komedi"
+      ],
+      "rating": "57",
+      "ratingScale": "100",
+      "description": "När ett dödligt virus hamnar i fel händer måste två omaka poliser samarbeta för att stoppa en attack mot Nobelfesten i Stockholm.",
+      "director": [
+        "Patrik Eklund"
+      ],
+      "cast": [
+        "Björn Gustafsson",
+        "Aliette Opheim",
+        "Bahador Foladi",
+        "Marie Richardson",
+        "Vera Vitali"
+      ],
+      "watchUrl": "https://www.netflix.com/title/81907559"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Die Hard",
+      "url": "https://www.justwatch.com/se/film/die-hard",
+      "poster": "https://images.justwatch.com/poster/292386545/s592/die-hard.jpg",
+      "year": 1988,
+      "runtime": 132,
+      "genres": [
+        "Action och äventyr",
+        "Mysterium och thriller"
+      ],
+      "rating": "97",
+      "ratingScale": "100",
+      "description": "Högt över Los Angeles har en grupp terrorister intagit en byggnad, tagit gisslan och förklarat krig. Men en man har lyckats undgå att bli upptäckt...en polisman som inte är i tjänst. Han är ensam...trött...och det sista hoppet för alla. New York-detektiven John McClane har just anlänt till Los Angeles för att fira jul med sin frånskilda fru. Medan McClane väntar på att hans frus kontorsfest ska sluta, tar terroristerna kontrollen över byggnaden. Medan terroristernas ledare, Hans Gruber och hans brutale bödel samlar ihop gisslan, lyckas McClane att smita undan. Med bara en tjänstepistol och sin list, startar McClane ett enmans krig mot terroristerna.",
+      "director": [
+        "John McTiernan"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Alexander Godunov",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.svtplay.se/video/Kv149rD/die-hard?id=jR5mp6W"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Tomten är far till alla barnen",
+      "url": "https://www.justwatch.com/se/film/in-bed-with-santa",
+      "poster": "https://images.justwatch.com/poster/292380552/s592/in-bed-with-santa.jpg",
+      "year": 1999,
+      "runtime": 95,
+      "genres": [
+        "Komedi",
+        "Producerat i Europa"
+      ],
+      "rating": "81",
+      "ratingScale": "100",
+      "description": "Sara bjuder in sina tre tidigare män, deras nya fruar och deras nya barn att fira julafton tillsammans med sin nye man Janne. Allt för att alla barn ska få uppleva en äkta jul tillsammans med alla sina föräldrar. Med en del sprit innanför västen råkar Janne av misstag avslöja för en av gästerna att han låtit sterilisera sig utan att berätta det för Sara, som i sin tur inget högre önskar än att få barn med Janne. Det tar inte lång tid innan alla på festen känner till Jannes lilla anatomiska ingrepp. Alla utom Sara. Vid middagen avslöjar Sara strålande den glada nyheten: hon är gravid! Janne ska äntligen bli pappa!",
+      "director": [
+        "Kjell Sundvall"
+      ],
+      "cast": [
+        "Peter Haber",
+        "Katarina Ewerlöf",
+        "Alexandra Dahlström",
+        "Dan Ekborg",
+        "Jessica Zandén"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.tv4play.se/program/a10b52e1c4cca46f8e8b/tomten-ar-far-till-alla-barnen"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Dune: Del II",
+      "url": "https://www.justwatch.com/se/film/dune-part-two",
+      "poster": "https://images.justwatch.com/poster/311612918/s592/dune-part-two.jpg",
+      "year": 2024,
+      "runtime": 167,
+      "genres": [
+        "Action och äventyr",
+        "Drama",
+        "Science-Fiction"
+      ],
+      "rating": "95",
+      "ratingScale": "100",
+      "description": "Paul Atreides förenar sig med Chani och fremenfolket samtidigt som han är ute efter hämnd på konspiratörerna som förgjorde hans familj. När han ställs inför valet mellan sitt livs kärlek och universums öde, måste han kämpa för att förhindra en fruktansvärd framtid som bara han kan se.",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://play.hbomax.com/show/f0a4f239-0b57-47e2-a39a-54fb96925e61?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Uppdrag Hail Mary",
+      "url": "https://www.justwatch.com/se/film/uppdrag-hail-mary",
+      "poster": "https://images.justwatch.com/poster/344161058/s592/uppdrag-hail-mary.jpg",
+      "year": 2026,
+      "runtime": 156,
+      "genres": [
+        "Komedi",
+        "Science-Fiction"
+      ],
+      "rating": "95",
+      "ratingScale": "100",
+      "description": "NO-läraren Ryland Grace vaknar upp ensam på ett rymdskepp, ljusår från jorden. I takt med att minnet kommer tillbaka inser han vidden av sitt uppdrag: han måste stoppa en mystisk substans som hotar att släcka solen och därmed rädda mänskligheten från undergång.",
+      "director": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Sandra Hüller",
+        "James Ortiz",
+        "Lionel Boyce",
+        "Milana Vayntrub"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.414eb1af-ee27-476c-bc46-bedd48595f59"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Dune",
+      "url": "https://www.justwatch.com/se/film/dune-2021",
+      "poster": "https://images.justwatch.com/poster/292310287/s592/dune-2021.jpg",
+      "year": 2021,
+      "runtime": 155,
+      "genres": [
+        "Action och äventyr",
+        "Drama",
+        "Science-Fiction"
+      ],
+      "rating": "93",
+      "ratingScale": "100",
+      "description": "Paul Atreides är en briljant och talangfull ung man född med ett storslaget öde som måste resa till den farligaste planeten i universum för att säkra sin familjs och sitt folks framtid. När illasinnade krafter kastas in i en konflikt om tillgången till planetens mest värdefulla råvara - ett ämne med förmågan att låsa upp mänsklighetens fulla potential - kommer bara de som övervinner sina rädslor att överleva.",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Rebecca Ferguson",
+        "Oscar Isaac",
+        "Jason Momoa",
+        "Stellan Skarsgård"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://viaplay.se/store/dune-2021?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/D15F-5FCE-B8D0-FA2B-EF6A-D"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "url": "https://www.justwatch.com/se/film/the-further-mis-adventures-of-cliff-booth",
+      "poster": "https://images.justwatch.com/poster/356577653/s592/the-further-mis-adventures-of-cliff-booth.jpg",
+      "year": 2026,
+      "runtime": 141,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Deckare",
+        "Drama",
+        "Mysterium och thriller"
+      ],
+      "rating": "86",
+      "ratingScale": "100",
+      "description": "Åtta år efter händelserna i Once Upon a Time in... Hollywood återvänder Cliff Booth till ett förändrat Los Angeles. Han arbetar nu som en fixare i skuggorna av Hollywood och finner sig intrasslad i ett farligt nät av hemligheter, brott och svek som kommer att sätta allt han vet om lojalitet och överlevnad på prov.",
+      "director": [
+        "David Fincher"
+      ],
+      "cast": [
+        "Brad Pitt",
+        "Elizabeth Debicki",
+        "Scott Caan",
+        "Yahya Abdul-Mateen II",
+        "Carla Gugino"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.netflix.com/title/82054606"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Once Upon a Time in Hollywood",
+      "url": "https://www.justwatch.com/se/film/once-upon-a-time-in-hollywood",
+      "poster": "https://images.justwatch.com/poster/293860143/s592/once-upon-a-time-in-hollywood.jpg",
+      "year": 2019,
+      "runtime": 162,
+      "genres": [
+        "Komedi",
+        "Dokumentär",
+        "Drama",
+        "Mysterium och thriller"
+      ],
+      "rating": "89",
+      "ratingScale": "100",
+      "description": "Filmen utspelar sig 1969 i Los Angeles, där allt håller på att förändras. TV-stjärnan Rick Dalton och hans stuntman Cliff Booth navigerar genom en industri som de knappt känner igen längre i denna hyllning till de sista ögonblicken i Hollywoods gyllene era.",
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Brad Pitt",
+        "Margot Robbie",
+        "Emile Hirsch",
+        "Margaret Qualley"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.svtplay.se/video/KBMYGNM/once-upon-a-time-in-hollywood?id=e6db2x9"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Blade Runner 2049",
+      "url": "https://www.justwatch.com/se/film/blade-runner-2049",
+      "poster": "https://images.justwatch.com/poster/336506849/s592/blade-runner-2049.jpg",
+      "year": 2017,
+      "runtime": 164,
+      "genres": [
+        "Action och äventyr",
+        "Drama",
+        "Mysterium och thriller",
+        "Science-Fiction"
+      ],
+      "rating": "93",
+      "ratingScale": "100",
+      "description": "Trettio år har gått sedan sist. En ny blade runner – Los Angeles-polisen K – avslöjar en sedan länge begravd hemlighet med potential att rasera det lilla som nu återstår av samhället. K:s avslöjande leder honom ut på en jakt efter Rick Deckard, en tidigare blade runner som varit försvunnen i tre decennier.",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Harrison Ford",
+        "Ana de Armas",
+        "Dave Bautista",
+        "Robin Wright"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.tv4play.se/program/7ad1e130fa970fcd4922/blade-runner-2049"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Hunger Games",
+      "url": "https://www.justwatch.com/se/film/the-hunger-games",
+      "poster": "https://images.justwatch.com/poster/335161995/s592/the-hunger-games.jpg",
+      "year": 2012,
+      "runtime": 142,
+      "genres": [
+        "Action och äventyr",
+        "Mysterium och thriller",
+        "Science-Fiction"
+      ],
+      "rating": "95",
+      "ratingScale": "100",
+      "description": "I en nära framtid, bland ruinerna efter det som en gång var Nordamerika, blir varje år 24 tonårskillar och -tjejer utvalda till att delta i Hungerspelen – en storstilad realityshow med bara en vinnare: den sista överlevande! Flertal ungdomar tränar för Hungerspelen hela sitt liv, men inte Katniss, som bara har sina skarpa instinkter att förlita sig på i den ultimata kampen mellan överlevnad och medmänsklighet. Och mellan liv och död.",
+      "director": [
+        "Gary Ross"
+      ],
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Woody Harrelson",
+        "Elizabeth Banks",
+        "Liam Hemsworth"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://play.hbomax.com/show/c63819d8-de84-4e74-bd59-29948bc673e3?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Love Actually",
+      "url": "https://www.justwatch.com/se/film/love-actually",
+      "poster": "https://images.justwatch.com/poster/90379677/s592/love-actually.jpg",
+      "year": 2003,
+      "runtime": 135,
+      "genres": [
+        "Komedi",
+        "Drama",
+        "Romantik"
+      ],
+      "rating": "88",
+      "ratingScale": "100",
+      "description": "London, nutid i november. En prolog på Heathrow Airport presenterar ett antal parallella handlingar. Vi får möta den nytillsatte premiärministern, David, som i samma stund som han stiger in på 10 Downing Street förälskar sig i sin medarbetare Natalie. Vi får också möta författaren Jamie, som reser till Frankrike med krossat hjärta; det äkta paret Karen och Harry, som märker hur de börjar glida isär och den nyblivna bruden Juliet som inte vet om hon är kär. Kärleken drabbar också elvaårige skolpojken Sam och medan den nyblivne änklingen Daniel på nytt måste lära sig vad kärlek är när han ensam ska ta hand om sin styvson. Den ensamstående karriäristen Sarah söker meningen med livet, medan den avdankade rockartisten Billy Mack planerar en okonventionell comeback. Alla drabbas de på ett eller annat sätt av kärlek, möjlig och omöjlig kärlek, flyktig och passionerad kärlek, av kärlek som är ögonblicklig eller av kärlek som mognar fram. I slutändan blir ingenting som någon tänkt sig.",
+      "director": [
+        "Richard Curtis"
+      ],
+      "cast": [
+        "Hugh Grant",
+        "Alan Rickman",
+        "Emma Thompson",
+        "Liam Neeson",
+        "Martine McCutcheon"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b2a9f6c8-b34a-f17b-991f-84ab619903d6"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Hope",
+      "url": "https://www.justwatch.com/se/film/hope-2026",
+      "poster": "https://images.justwatch.com/poster/347716279/s592/hope-2026.jpg",
+      "year": 2026,
+      "runtime": 157,
+      "genres": [
+        "Action och äventyr",
+        "Skräck",
+        "Mysterium och thriller",
+        "Science-Fiction"
+      ],
+      "rating": "77",
+      "ratingScale": "100",
+      "description": "En mystisk upptäckt görs i utkanten av den avlägsna hamnstaden Hope Harbor. Det som först verkar vara ett lokalt nödläge utvecklas snabbt till ett mörkt och skrämmande mysterium — ett som tvingar stadens invånare att konfrontera det okända.",
+      "director": [
+        "Na Hong-jin"
+      ],
+      "cast": [
+        "Hwang Jung-min",
+        "Zo In-sung",
+        "Hoyeon",
+        "Alicia Vikander",
+        "Michael Fassbender"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://viaplay.se/store/hope-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/32B1-9213-27AC-F7D5-4953-W"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "The Holiday",
+      "url": "https://www.justwatch.com/se/film/the-holiday",
+      "poster": "https://images.justwatch.com/poster/323374335/s592/the-holiday.jpg",
+      "year": 2006,
+      "runtime": 136,
+      "genres": [
+        "Komedi",
+        "Romantik",
+        "Producerat i Europa"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "Amanda Woods bor i södra Californien och Iris Simpkins i en charmig liten by på den engelska landsbygden. Julen närmar sig och de båda behöver en rejäl paus från sina trassliga kärleksrelationer. De får kontakt på nätet genom en förmedling och bestämmer sig helt enkelt för att byta hus med varandra. Kulturkrocken blir påtaglig och snart drabbas även båda av förälskelsen. Amanda faller pladask för Iris snygge bror Graham, medan Iris låter sig charmas av filmkompositören Miles. Men snart är julen över och vardagen väntar...",
+      "director": [
+        "Nancy Meyers"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach"
+      ],
+      "watchUrl": "https://www.netflix.com/title/70045854"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Ensam hemma 2 - Vilse i New York",
+      "url": "https://www.justwatch.com/se/film/home-alone-2-lost-in-new-york",
+      "poster": "https://images.justwatch.com/poster/293728468/s592/home-alone-2-lost-in-new-york.jpg",
+      "year": 1992,
+      "runtime": 120,
+      "genres": [
+        "Komedi",
+        "Deckare",
+        "Barn och familj"
+      ],
+      "rating": "94",
+      "ratingScale": "100",
+      "description": "Kevin McCallister är tillbaka! Den här gången är han i New York, och har tillräckligt med pengar och kreditkort för att förvandla den stora staden till sin egen lekplats! Men Kevin kommer inte vara ensam så länge till. De beryktade banditerna Harry och Marv håller fortfarande på att hämta sig efter sitt sista möte med Kevin. De är också på väg till New York med planer på en gigantisk julkupp. Men Kevin gör sig beredd att ta emot dem med en rad fällor som de klumpiga banditerna sent kommer att glömma!",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "Catherine O'Hara",
+        "John Heard"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.svtplay.se/video/ePvLvNR/ensam-hemma-2-vilse-i-new-york?id=jkA5zXY"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Sicario",
+      "url": "https://www.justwatch.com/se/film/sicario",
+      "poster": "https://images.justwatch.com/poster/336627715/s592/sicario.jpg",
+      "year": 2015,
+      "runtime": 122,
+      "genres": [
+        "Action och äventyr",
+        "Deckare",
+        "Drama",
+        "Mysterium och thriller"
+      ],
+      "rating": "95",
+      "ratingScale": "100",
+      "description": "I det laglösa gränsområdet mellan USA och Mexiko, anlitas en idealistisk FBI-agent av chefen för elitstyrka för att hjälpa till i ett eskalerande krig mot droger. Tillsammans med en gåtfull konsult med ett mystiskt förflutet, ger sig gruppen ut på en resa som tvingar Kate att ifrågasätta allt hon tror på för att överleva.",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Emily Blunt",
+        "Benicio del Toro",
+        "Josh Brolin",
+        "Victor Garber",
+        "Jon Bernthal"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.tv4play.se/program/8db1c9515efe8b808164/sicario"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Harry Potter och de vises sten",
+      "url": "https://www.justwatch.com/se/film/harry-potter-and-the-philosophers-stone",
+      "poster": "https://images.justwatch.com/poster/353519877/s592/harry-potter-and-the-philosophers-stone.jpg",
+      "year": 2001,
+      "runtime": 152,
+      "genres": [
+        "Action och äventyr",
+        "Fantasy",
+        "Barn och familj"
+      ],
+      "rating": "95",
+      "ratingScale": "100",
+      "description": "Berättelsen om en pojke som på sin elvaårsdag får veta att han är son till en mäktig trollkarl och häxa och själv besitter magiska krafter, vilket leder honom till en värld full av magi och spännande äventyr.",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Richard Harris",
+        "Tom Felton"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://play.hbomax.com/video/watch/b5f814d1-dbdb-42ca-af5a-6f39f2b6042e?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "The Holiday",
+      "url": "https://www.justwatch.com/se/film/the-holiday",
+      "poster": "https://images.justwatch.com/poster/323374335/s592/the-holiday.jpg",
+      "year": 2006,
+      "runtime": 136,
+      "genres": [
+        "Komedi",
+        "Romantik",
+        "Producerat i Europa"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "Amanda Woods bor i södra Californien och Iris Simpkins i en charmig liten by på den engelska landsbygden. Julen närmar sig och de båda behöver en rejäl paus från sina trassliga kärleksrelationer. De får kontakt på nätet genom en förmedling och bestämmer sig helt enkelt för att byta hus med varandra. Kulturkrocken blir påtaglig och snart drabbas även båda av förälskelsen. Amanda faller pladask för Iris snygge bror Graham, medan Iris låter sig charmas av filmkompositören Miles. Men snart är julen över och vardagen väntar...",
+      "director": [
+        "Nancy Meyers"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach"
+      ],
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98a9f772-e3d7-5f3f-a440-71a33b7a05f7"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Resident Evil",
+      "url": "https://www.justwatch.com/se/film/resident-evil-2026",
+      "poster": "https://images.justwatch.com/poster/354593951/s592/resident-evil-2026.jpg",
+      "year": 2026,
+      "runtime": 94,
+      "genres": [
+        "Action och äventyr",
+        "Skräck",
+        "Science-Fiction"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "Bryan, en medicinsk kurir, dras ovetandes in i en desperat kamp för sin överlevnad när en ödesdiger och skräckfylld natt urartar i kaos.",
+      "director": [
+        "Zach Cregger"
+      ],
+      "cast": [
+        "Austin Abrams",
+        "Zach Cherry",
+        "Kali Reis",
+        "Paul Walter Hauser",
+        "Will Merrick"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://viaplay.se/store/resident-evil-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/D3D9-8F47-DDBA-60A4-98CE-R"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Ray Gunn",
+      "url": "https://www.justwatch.com/se/film/ray-gunn",
+      "poster": "https://images.justwatch.com/poster/359021081/s592/ray-gunn.jpg",
+      "year": 2026,
+      "runtime": 120,
+      "genres": [
+        "Action och äventyr",
+        "Animerat",
+        "Komedi",
+        "Deckare",
+        "Barn och familj",
+        "Mysterium och thriller",
+        "Science-Fiction"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "I Metropia, en gigantisk stad i en alternativ framtid sedd genom 1939 års ögon, lever privatdetektiven Raymond Gunn och hans utomjordiska följeslagare Eyera på samhällets utkant. Tillsammans gräver de fram hemligheter som vissa helst skulle se förbli begravda. När Gunn tar ett skumt spionuppdrag med kopplingar till popstjärnan Venus Nova dras han snart in i ett mordmysterium olikt något fall han tidigare stött på.",
+      "director": [
+        "Brad Bird"
+      ],
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale",
+        "Alan Tudyk"
+      ],
+      "contentRating": "10+",
+      "watchUrl": "https://www.netflix.com/title/81756797"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "En bro för mycket",
+      "url": "https://www.justwatch.com/se/film/a-bridge-too-far",
+      "poster": "https://images.justwatch.com/poster/359261354/s592/a-bridge-too-far.jpg",
+      "year": 1977,
+      "runtime": 175,
+      "genres": [
+        "Drama",
+        "Historia",
+        "Krig"
+      ],
+      "rating": "84",
+      "ratingScale": "100",
+      "description": "EN BRO FÖR MYCKET är en övertygande krigsfilm som på ett storslaget sätt och med en minutiös känsla för detaljer återskapar ett av de mest katastrofala slagen under andra världskriget. I filmen får vi se noggrant rekonstruerade strider på autentiska platser och den har en av de mest imponerade rollbesättningar vi någonsin sett med bl.a. Sean Connery, Anthony Hopkins, Sir Laurence Olivier och Robert Redford. Man har med precision och detaljrikedom kunnat återskapa spänningen och dramatiken bakom en av de största militära satsningarna i historien. I november 1944 var de allierade säkra på seger efter den lyckade invasionen av Normandiet och inledde med stort självförtroende Operation Market Garden. Detta var en riskfylld plan med målet att få ett snabbt slut på kriget genom att invadera Tyskland och förstöra de fabriker som fortfarande producerade till krigsmakten.",
+      "director": [
+        "Richard Attenborough"
+      ],
+      "cast": [
+        "Dirk Bogarde",
+        "James Caan",
+        "Michael Caine",
+        "Sean Connery",
+        "Edward Fox"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.svtplay.se/video/edPyVWn/en-bro-for-mycket?id=KN3nxYR"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Nürnberg",
+      "url": "https://www.justwatch.com/se/film/nurnberg",
+      "poster": "https://images.justwatch.com/poster/339014485/s592/nurnberg.jpg",
+      "year": 2025,
+      "runtime": 148,
+      "genres": [
+        "Drama",
+        "Historia",
+        "Mysterium och thriller",
+        "Krig"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "Efter Nazitysklands fall i andra världskriget, hålls de beryktade krigsrättegångarna i Nürnberg. En amerikansk psykiater har i uppdrag att bedöma om tillfångatagna nazister är lämpliga att åtalas för sina krigsbrott, och möter på en oväntad utmaning i Hitlers närmaste man, Hermann Göring.",
+      "director": [
+        "James Vanderbilt"
+      ],
+      "cast": [
+        "Rami Malek",
+        "Russell Crowe",
+        "Michael Shannon",
+        "Leo Woodall",
+        "John Slattery"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.tv4play.se/program/533ede8020775f1e3cb3/nurnberg"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Sagan om ringen - härskarringen",
+      "url": "https://www.justwatch.com/se/film/the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "poster": "https://images.justwatch.com/poster/345992817/s592/the-lord-of-the-rings-the-fellowship-of-the-ring.jpg",
+      "year": 2001,
+      "runtime": 179,
+      "genres": [
+        "Action och äventyr",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": "97",
+      "ratingScale": "100",
+      "description": "Den unge hoben Frodo Bagger ärver en gåtfull ring efter sin farbror Bilbo och måste lämna sitt fridfulla och trygga hem i Fylke för att förhindra att den faller i händerna på sin onde skapare. Under färden samlas ett brödraskap kring Ringbäraren, med uppgift att skydda honom och föra Ringen till dess slutliga mål: Domedagsberget, den enda plats där den kan förgöras.",
+      "director": [
+        "Peter Jackson"
+      ],
+      "cast": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen",
+        "Sean Astin",
+        "Ian Holm"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://play.hbomax.com/show/fb9f961f-6302-4776-91d7-f1b7a69fb61d?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "The Weight",
+      "url": "https://www.justwatch.com/se/film/the-weight",
+      "poster": "https://images.justwatch.com/poster/348767639/s592/the-weight.jpg",
+      "year": 2026,
+      "runtime": 115,
+      "genres": [
+        "Action och äventyr",
+        "Deckare",
+        "Drama",
+        "Mysterium och thriller",
+        "Västern"
+      ],
+      "rating": "80",
+      "ratingScale": "100",
+      "description": "Den stora depressionen slår hårt mot Samuel Murphy och hans dotter Avy. Efter ett olyckligt möte hamnar Samuel i fängelse, där föreståndaren Clancy erbjuder honom en chans att återse både friheten och sin dotter –  om han lyckas genomföra det livsfarliga uppdraget att smuggla ut guld från en avlägsen gruva tillsammans med en grupp farliga fångar genom Oregons skoningslösa vildmark.",
+      "director": [
+        "Padraic McKinley"
+      ],
+      "cast": [
+        "Ethan Hawke",
+        "Russell Crowe",
+        "Julia Jones",
+        "Austin Amelio",
+        "Avi Nash"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4677b0ee-ce16-4902-baa7-11ae1bb36a91"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Ensam hemma",
+      "url": "https://www.justwatch.com/se/film/home-alone",
+      "poster": "https://images.justwatch.com/poster/293471653/s592/home-alone.jpg",
+      "year": 1990,
+      "runtime": 103,
+      "genres": [
+        "Komedi",
+        "Barn och familj"
+      ],
+      "rating": "96",
+      "ratingScale": "100",
+      "description": "När Kevins familj åker på semester glömmer de en liten detalj: Kevin! Den åtta år gamla Kevin McCallister har blivit mannen i huset! Kevin tar det kallt och istället för att leta efter sin föräldrar så dekorerar han huset inför julhelgen. Problemet är bara att två tjuvar försöker bryta sig in, Kevin som alltid reagerar mycket kallt, börjar nu att bygga fällor för att välkommna dem!",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "John Heard",
+        "Roberts Blossom"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://viaplay.se/store/ensam-hemma-1990?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/0E32-F462-4504-55F0-355B-B"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Scene",
+      "url": "https://www.justwatch.com/se/film/scene",
+      "poster": "https://images.justwatch.com/poster/347888402/s592/scene.jpg",
+      "year": 2026,
+      "runtime": 149,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Deckare",
+        "Dokumentär",
+        "Drama",
+        "Mysterium och thriller"
+      ],
+      "rating": "50",
+      "ratingScale": "100",
+      "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+      "director": [
+        "Jithu Madhavan"
+      ],
+      "cast": [
+        "Suriya",
+        "Nazriya Nazim Fahadh",
+        "Naslen Gafoor",
+        "Anandaraj",
+        "Lal"
+      ],
+      "contentRating": "16+",
+      "watchUrl": "https://www.netflix.com/title/82685003"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Red One",
+      "url": "https://www.justwatch.com/se/film/red-one",
+      "poster": "https://images.justwatch.com/poster/321818344/s592/red-one.jpg",
+      "year": 2024,
+      "runtime": 124,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Fantasy"
+      ],
+      "rating": "84",
+      "ratingScale": "100",
+      "description": "Efter att jultomten har blivit kidnappad måste Nordpolens säkerhetschef slå sig samman med världens mest ökända och strategiska prisjägare för att rädda julen.",
+      "director": [
+        "Jake Kasdan"
+      ],
+      "cast": [
+        "Dwayne Johnson",
+        "Chris Evans",
+        "Lucy Liu",
+        "J.K. Simmons",
+        "Bonnie Hunt"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.svtplay.se/video/KnDABDL/red-one?id=egW5EyW"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Grinchen",
+      "url": "https://www.justwatch.com/se/film/the-grinch",
+      "poster": "https://images.justwatch.com/poster/292551417/s592/the-grinch.jpg",
+      "year": 2018,
+      "runtime": 85,
+      "genres": [
+        "Animerat",
+        "Komedi",
+        "Drama",
+        "Fantasy",
+        "Barn och familj",
+        "Producerat i Europa"
+      ],
+      "rating": "87",
+      "ratingScale": "100",
+      "description": "Varje år runt juletid stör de hans lugna ensamhet med sina allt större, mer skinande och mer högljudda festligheter. När invånarna i Vemdalen tillkännager att de detta år ska göra julen tre gånger så stor som förut, inser Grinchen att det enda sättet för honom att få lugn och ro är att stjäla julen. Han bestämmer sig för att klä ut sig till jultomten på julafton, och går så långt att han till och med fångar en ointresserad, missanpassad ren för att dra hans släde. Under tiden, nere i Vemdalen, smider Cindy-Lou Who, en ung flicka med en översvallande julkänsla, och hennes vänner planer. De ska fånga jultomten under hans julaftonsrunda så att hon kan tacka honom för allt han gjort för hennes utarbetade, ensamstående mamma. Men när julen närmar sig hotar hennes godhjärtade plan att kollidera med Grinchens inte så godhjärtade plan. Kommer Cindy-Lou äntligen att få träffa tomten? Kommer Grinchen att lyckas tysta Vemdalens julfirande en gång för alla?",
+      "director": [
+        "Yarrow Cheney",
+        "Scott Mosier"
+      ],
+      "cast": [
+        "Benedict Cumberbatch",
+        "Cameron Seely",
+        "Rashida Jones",
+        "Kenan Thompson",
+        "Tristan O'Hare"
+      ],
+      "watchUrl": "https://www.tv4play.se/program/996c26ace98c40ef50a8/grinchen"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Polarexpressen",
+      "url": "https://www.justwatch.com/se/film/the-polar-express",
+      "poster": "https://images.justwatch.com/poster/338379821/s592/the-polar-express.jpg",
+      "year": 2004,
+      "runtime": 100,
+      "genres": [
+        "Animerat",
+        "Fantasy",
+        "Barn och familj"
+      ],
+      "rating": "86",
+      "ratingScale": "100",
+      "description": "Kliv upp, hoppa på och förbered dig på den häftigaste resan i ditt liv! Det är julafton, och du kommer snart att åka berg- och dalbana uppför och nerför berg, kana över isfält, balansera på skyhöga broar och bli serverad varm choklad av de häftigaste servitörer du någonsin sett. Du åker med Polarexpressen!",
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Leslie Zemeckis",
+        "Eddie Deezen",
+        "Nona Gaye",
+        "Peter Scolari"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://play.hbomax.com/show/f98c234d-660a-417e-9732-0d920d4b40f8?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Arkipelag",
+      "url": "https://www.justwatch.com/se/film/arkipelag",
+      "poster": "https://images.justwatch.com/poster/354578860/s592/arkipelag.jpg",
+      "year": 2026,
+      "runtime": 108,
+      "genres": [
+        "Drama",
+        "Mysterium och thriller"
+      ],
+      "description": "Tre pappor följer med sina döttrar på en skolresa till helvetet. Strandsatta med en stökig högstadieklass på en idyllisk skärgårdsö påminns de om egna tonårstrauman. Precis som ungdomarna tvingas de snart också inse hur svårt det är att dra gränsen mellan lek och farlig maktkamp och att skilja offer från förövare.",
+      "director": [
+        "Alex Schulman"
+      ],
+      "cast": [
+        "Gustaf Skarsgård",
+        "Fares Fares",
+        "Linus Wahlgren",
+        "Olof Olingdahl",
+        "Baxter Renman"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.baf51e4c-0c74-49b7-904b-74ff22f5845b"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Obsession",
+      "url": "https://www.justwatch.com/se/film/obsession-2026",
+      "poster": "https://images.justwatch.com/poster/355354926/s592/obsession-2026.jpg",
+      "year": 2026,
+      "runtime": 109,
+      "genres": [
+        "Fantasy",
+        "Skräck",
+        "Mysterium och thriller"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "När en hopplös romantiker gör en önskan i hopp om att vinna sin hemliga kärleks hjärta, upptäcker han snart att för vissa önskningar får man betala ett mörkt och fruktansvärt pris.",
+      "director": [
+        "Curry Barker"
+      ],
+      "cast": [
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson",
+        "Megan Lawless",
+        "Andy Richter"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://viaplay.se/store/obsession-2025?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/514A-A5B9-3C20-6081-3447-S"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Ett päron till farsa firar jul",
+      "url": "https://www.justwatch.com/se/film/national-lampoons-christmas-vacation",
+      "poster": "https://images.justwatch.com/poster/311636382/s592/national-lampoons-christmas-vacation.jpg",
+      "year": 1989,
+      "runtime": 97,
+      "genres": [
+        "Komedi",
+        "Producerat i Europa"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "Längtar ni efter en härlig, hemtrevlig gammaldags jul med hela familjen samlad? Det gör Clark Griswold också, men det blir inte riktigt som han hade tänkt sig... Snötäckta tak är hala och kalkon är svårt att laga. När sedan kusinerna från landet dyker upp med familj och husvagn är julefriden ett minne blott.",
+      "director": [
+        "Jeremiah S. Chechik"
+      ],
+      "cast": [
+        "Chevy Chase",
+        "Beverly D'Angelo",
+        "Juliette Lewis",
+        "Johnny Galecki",
+        "John Randolph"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://www.netflix.com/title/60031686"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Gökboet",
+      "url": "https://www.justwatch.com/se/film/one-flew-over-the-cuckoos-nest",
+      "poster": "https://images.justwatch.com/poster/292161814/s592/one-flew-over-the-cuckoos-nest.jpg",
+      "year": 1975,
+      "runtime": 135,
+      "genres": [
+        "Drama"
+      ],
+      "rating": "96",
+      "ratingScale": "100",
+      "description": "Lugn och ro på ett statligt mentalsjukhus är väl bättre än en vistelse i fängelsecell, inte sant? P. McMurphy simulerar en sinnessjukdom och flyttar in till de han kallar nötterna. Han skapar snabbt oordning i den annars så disciplinerade vardagen.",
+      "director": [
+        "Miloš Forman"
+      ],
+      "cast": [
+        "Jack Nicholson",
+        "Brad Dourif",
+        "Louise Fletcher",
+        "Danny DeVito",
+        "William Redfield"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.svtplay.se/video/KXywNwg/gokboet?id=ew77ybR"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "The Gentlemen",
+      "url": "https://www.justwatch.com/se/film/the-gentlemen",
+      "poster": "https://images.justwatch.com/poster/292693822/s592/the-gentlemen.jpg",
+      "year": 2020,
+      "runtime": 113,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Deckare"
+      ],
+      "rating": "94",
+      "ratingScale": "100",
+      "description": "Amerikanen Mickey Pearson har skapat ett mycket lönsamt marijuanaimperium i London. När ryktet sprids att Pearson vill sälja sin lukrativa verksamhet till högstbjudande, sparkar det igång intriger, mutor och utpressning.",
+      "director": [
+        "Guy Ritchie"
+      ],
+      "cast": [
+        "Matthew McConaughey",
+        "Charlie Hunnam",
+        "Michelle Dockery",
+        "Jeremy Strong",
+        "Lyne Renee"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.tv4play.se/program/449920fe6f21d7c91898/the-gentlemen"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Practical Magic: Family Legacy",
+      "url": "https://www.justwatch.com/se/film/practical-magic-family-legacy",
+      "poster": "https://images.justwatch.com/poster/354219039/s592/practical-magic-family-legacy.jpg",
+      "year": 2026,
+      "runtime": 130,
+      "genres": [
+        "Komedi",
+        "Fantasy",
+        "Romantik"
+      ],
+      "rating": "75",
+      "ratingScale": "100",
+      "description": "I en värld fylld av månbelyst magi, familjehemligheter och förtrollande äventyr tvingas systrarna Owens återigen förena sina krafter när en uråldrig förbannelse hotar att en gång för alla förgöra Owens-släkten.",
+      "director": [
+        "Susanne Bier"
+      ],
+      "cast": [
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Joey King",
+        "Maisie Williams",
+        "Dianne Wiest"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://play.hbomax.com/show/bdc68247-5a15-4fc6-bb51-8a9304dc4161?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "url": "https://www.justwatch.com/se/film/the-hunger-games-the-ballad-of-songbirds-and-snakes",
+      "poster": "https://images.justwatch.com/poster/309398519/s592/the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg",
+      "year": 2023,
+      "runtime": 157,
+      "genres": [
+        "Action och äventyr",
+        "Science-Fiction"
+      ],
+      "rating": "85",
+      "ratingScale": "100",
+      "description": "Vi får följa den unge och charmige Coriolanus Snow flera årtionden innan han blir Panems tyranniske president. Trots de svåra tiderna ser Snow en chans till förändring när han väljs till mentor för Lucy, en flicka från det fattiga distrikt 12. Lucy charmar både publiken och Snow, som snart inser att han står inför ett val mellan gott och ont. Till slut avslöjas det om han kommer att bli en sångfågel eller en orm.",
+      "director": [
+        "Francis Lawrence"
+      ],
+      "cast": [
+        "Tom Blyth",
+        "Rachel Zegler",
+        "Peter Dinklage",
+        "Jason Schwartzman",
+        "Hunter Schafer"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.374ac563-b324-47ec-ad59-2bd04985010d"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Heart of the Beast",
+      "url": "https://www.justwatch.com/se/film/heart-of-the-beast",
+      "poster": "https://images.justwatch.com/poster/354819496/s592/heart-of-the-beast.jpg",
+      "year": 2026,
+      "runtime": 102,
+      "genres": [
+        "Action och äventyr",
+        "Drama",
+        "Mysterium och thriller"
+      ],
+      "rating": "90",
+      "ratingScale": "100",
+      "description": "Efter en omskakande flygolycka blir specialförbands-officeren James Belmont och hans militära tjänstehund, Odin, strandsatta djupt inne i Alaskas vildmark. För att överleva tvingas de tillsammans in i en brutal kamp mot naturens krafter.",
+      "director": [
+        "David Ayer"
+      ],
+      "cast": [
+        "Brad Pitt",
+        "J.K. Simmons",
+        "Anna Lambe",
+        "Justin Melnick"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://viaplay.se/store/heart-of-the-beast-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/F5D1-F648-F572-95F9-5775-W"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "The Mosquito Bowl",
+      "url": "https://www.justwatch.com/se/film/the-mosquito-bowl",
+      "poster": "https://images.justwatch.com/poster/354524787/s592/the-mosquito-bowl.jpg",
+      "year": 2026,
+      "runtime": 127,
+      "genres": [
+        "Drama",
+        "Historia",
+        "Sport",
+        "Krig"
+      ],
+      "rating": "77",
+      "ratingScale": "100",
+      "description": "Efter attacken mot Pearl Harbor går fyra collegestudenter med i den amerikanska marinkåren och upptäcker både brödraskap och krigets pris.",
+      "director": [
+        "Peter Berg"
+      ],
+      "cast": [
+        "Nicholas Galitzine",
+        "Bill Skarsgård",
+        "Ray Nicholson",
+        "Tom Francis",
+        "Jack Ingram"
+      ],
+      "watchUrl": "https://www.netflix.com/title/81661161"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Jakten på den försvunna skatten",
+      "url": "https://www.justwatch.com/se/film/raiders-of-the-lost-ark",
+      "poster": "https://images.justwatch.com/poster/307019392/s592/raiders-of-the-lost-ark.jpg",
+      "year": 1981,
+      "runtime": 115,
+      "genres": [
+        "Action och äventyr"
+      ],
+      "rating": "97",
+      "ratingScale": "100",
+      "description": "Den handlingskraftige arkeologen ger sig tillsammans med sin självständiga och något svårhanterliga ex-flickvän Marion Ravenwood iväg för att finna den sägenomspunna heliga arken före nazisterna. Den halsbrytande kapplöpningen går genom Sydamerikas djungler, Kairos myllrande gator och en topphemlig ubåtsbas, och Indy tvingas utstå gift, fällor, ormar och förrädare för att nå målet. Arkens krafter släpps slutligen lösa, och Indy kämpar för att ligga steget före nazisterna.",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "cast": [
+        "Harrison Ford",
+        "Karen Allen",
+        "Paul Freeman",
+        "John Rhys-Davies",
+        "Ronald Lacey"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.svtplay.se/video/ep3Xxg1/jakten-pa-den-forsvunna-skatten?id=jmyvagn"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Last Christmas",
+      "url": "https://www.justwatch.com/se/film/last-christmas",
+      "poster": "https://images.justwatch.com/poster/293940315/s592/last-christmas.jpg",
+      "year": 2019,
+      "runtime": 103,
+      "genres": [
+        "Komedi",
+        "Drama",
+        "Fantasy",
+        "Romantik",
+        "Producerat i Europa"
+      ],
+      "rating": "84",
+      "ratingScale": "100",
+      "description": "Kate ränner runt i London och fattar en massa dåliga beslut till ljudet av bjällrorna på hennes skor - ytterligare en irriterande grej med hennes jobb som tomtens medhjälpare i en året-runt-öppen julaffär. När Tom dyker upp i Kates liv, verkar han vara för bra för att vara sann och han genomskådar många av hennes känslomässiga barriärer. Fast London under julen förvandlas till världens underbaraste stad, verkar ingenting fungera för de här två. Men ibland måste man bara låta saker hända och lyssna på sitt hjärta ... och hysa lite hopp.",
+      "director": [
+        "Paul Feig"
+      ],
+      "cast": [
+        "Emilia Clarke",
+        "Henry Golding",
+        "Michelle Yeoh",
+        "Emma Thompson",
+        "Lydia Leonard"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://www.tv4play.se/program/b8ee0c4c83cf407c7c0d/last-christmas"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Hungerspelen: Revolt - Del I",
+      "url": "https://www.justwatch.com/se/film/the-hunger-games-mockingjay-part-1",
+      "poster": "https://images.justwatch.com/poster/176249656/s592/the-hunger-games-mockingjay-part-1.jpg",
+      "year": 2014,
+      "runtime": 123,
+      "genres": [
+        "Action och äventyr",
+        "Mysterium och thriller",
+        "Science-Fiction"
+      ],
+      "rating": "94",
+      "ratingScale": "100",
+      "description": "Vi får följa vår hjältinna Katniss Everdeen när hon leder Panems tolv distrikt i ett uppror mot den korrupta huvudstaden Capitol. Kriget, som kommer att avgöra Panems öde, trappas upp och Katniss måste bestämma sig för vem hon kan lita på. Hon tvingas göra allt som krävs för att skydda sin familj och sina vänner.",
+      "director": [
+        "Francis Lawrence"
+      ],
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Liam Hemsworth",
+        "Woody Harrelson",
+        "Elizabeth Banks"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://play.hbomax.com/show/41f9514c-ff04-4ddc-9bb5-a679ce69a070?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Hunger Games",
+      "url": "https://www.justwatch.com/se/film/the-hunger-games",
+      "poster": "https://images.justwatch.com/poster/335161995/s592/the-hunger-games.jpg",
+      "year": 2012,
+      "runtime": 142,
+      "genres": [
+        "Action och äventyr",
+        "Mysterium och thriller",
+        "Science-Fiction"
+      ],
+      "rating": "95",
+      "ratingScale": "100",
+      "description": "I en nära framtid, bland ruinerna efter det som en gång var Nordamerika, blir varje år 24 tonårskillar och -tjejer utvalda till att delta i Hungerspelen – en storstilad realityshow med bara en vinnare: den sista överlevande! Flertal ungdomar tränar för Hungerspelen hela sitt liv, men inte Katniss, som bara har sina skarpa instinkter att förlita sig på i den ultimata kampen mellan överlevnad och medmänsklighet. Och mellan liv och död.",
+      "director": [
+        "Gary Ross"
+      ],
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Woody Harrelson",
+        "Elizabeth Banks",
+        "Liam Hemsworth"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8373c66d-1ec3-44d3-99b8-f1cda1142ce7"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Love Actually",
+      "url": "https://www.justwatch.com/se/film/love-actually",
+      "poster": "https://images.justwatch.com/poster/90379677/s592/love-actually.jpg",
+      "year": 2003,
+      "runtime": 135,
+      "genres": [
+        "Komedi",
+        "Drama",
+        "Romantik"
+      ],
+      "rating": "88",
+      "ratingScale": "100",
+      "description": "London, nutid i november. En prolog på Heathrow Airport presenterar ett antal parallella handlingar. Vi får möta den nytillsatte premiärministern, David, som i samma stund som han stiger in på 10 Downing Street förälskar sig i sin medarbetare Natalie. Vi får också möta författaren Jamie, som reser till Frankrike med krossat hjärta; det äkta paret Karen och Harry, som märker hur de börjar glida isär och den nyblivna bruden Juliet som inte vet om hon är kär. Kärleken drabbar också elvaårige skolpojken Sam och medan den nyblivne änklingen Daniel på nytt måste lära sig vad kärlek är när han ensam ska ta hand om sin styvson. Den ensamstående karriäristen Sarah söker meningen med livet, medan den avdankade rockartisten Billy Mack planerar en okonventionell comeback. Alla drabbas de på ett eller annat sätt av kärlek, möjlig och omöjlig kärlek, flyktig och passionerad kärlek, av kärlek som är ögonblicklig eller av kärlek som mognar fram. I slutändan blir ingenting som någon tänkt sig.",
+      "director": [
+        "Richard Curtis"
+      ],
+      "cast": [
+        "Hugh Grant",
+        "Alan Rickman",
+        "Emma Thompson",
+        "Liam Neeson",
+        "Martine McCutcheon"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://viaplay.se/film/love-actually-2003?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/0A05-C9CF-A7CC-2985-3680-4"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Elf",
+      "url": "https://www.justwatch.com/se/film/elf",
+      "poster": "https://images.justwatch.com/poster/301531135/s592/elf.jpg",
+      "year": 2003,
+      "runtime": 97,
+      "genres": [
+        "Komedi",
+        "Fantasy",
+        "Barn och familj",
+        "Romantik"
+      ],
+      "rating": "89",
+      "ratingScale": "100",
+      "description": "En julafton för länge sedan fick jultomten en överraskning när han återvände till Nordpolen... ett litet barn från ett barnhem hade krypit ner i julklappssäcken. Buddy adopterades av en godhjärtad tomtenisse som uppfostrade honom i sann nisseanda. Men när man är tre gånger så stor som alla andra och usel på paketinslagning är det inte lätt att känna att man platsar i tomtenissarnas värld. För någonstans där ute finns Buddys biologiska familj och den här julen är han fast besluten att hitta dem. Men New York är en tuff stad för en kille som tror sig vara tomtenisse – alla hårdhudade människor verkar ha glömt bort den sanna meningen med julen!",
+      "director": [
+        "Jon Favreau"
+      ],
+      "cast": [
+        "Will Ferrell",
+        "James Caan",
+        "Bob Newhart",
+        "Ed Asner",
+        "Mary Steenburgen"
+      ],
+      "watchUrl": "https://www.netflix.com/title/60031255"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Everything Everywhere All at Once",
+      "url": "https://www.justwatch.com/se/film/everything-everywhere-all-at-once",
+      "poster": "https://images.justwatch.com/poster/292220242/s592/everything-everywhere-all-at-once.jpg",
+      "year": 2022,
+      "runtime": 139,
+      "genres": [
+        "Action och äventyr",
+        "Komedi",
+        "Drama",
+        "Fantasy",
+        "Science-Fiction"
+      ],
+      "rating": "84",
+      "ratingScale": "100",
+      "description": "En utmattad kinesisk-amerikansk kvinna sveps med i ett galet äventyr där hon är den enda som kan rädda världen genom att utforska andra världar och genom de liv som hon hade kunnat leva.",
+      "director": [
+        "Daniel Scheinert",
+        "Daniel Kwan"
+      ],
+      "cast": [
+        "Michelle Yeoh",
+        "Stephanie Hsu",
+        "Ke Huy Quan",
+        "James Hong",
+        "Jamie Lee Curtis"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.svtplay.se/video/eDmdMBr/everything-everywhere-all-at-once?id=KLappWn"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Django Unchained",
+      "url": "https://www.justwatch.com/se/film/django-unchained",
+      "poster": "https://images.justwatch.com/poster/179849102/s592/django-unchained.jpg",
+      "year": 2012,
+      "runtime": 165,
+      "genres": [
+        "Komedi",
+        "Drama",
+        "Västern"
+      ],
+      "rating": "97",
+      "ratingScale": "100",
+      "description": "Django är en slav vars brutala historia med sin förre ägare tar honom ansikte mot ansikte med den tyskfödde prisjägaren Dr King Schultz i den amerikanska södern, två år före inbördeskriget. Schultz är på jakt efter de mordiska Brittle-bröderna och bara Django kan ta honom till dem. Den okonventionelle Schultz förvärvar Django med löfte om att frige honom när de fått fast Brittle-bröderna – döda eller levande.",
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "cast": [
+        "Jamie Foxx",
+        "Christoph Waltz",
+        "Leonardo DiCaprio",
+        "Kerry Washington",
+        "Samuel L. Jackson"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.tv4play.se/program/bc2c14cbb163cfe7751f/django-unchained"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "The Hunger Games: Catching Fire",
+      "url": "https://www.justwatch.com/se/film/the-hunger-games-catching-fire",
+      "poster": "https://images.justwatch.com/poster/302914225/s592/the-hunger-games-catching-fire.jpg",
+      "year": 2013,
+      "runtime": 146,
+      "genres": [
+        "Action och äventyr",
+        "Mysterium och thriller",
+        "Romantik",
+        "Science-Fiction"
+      ],
+      "rating": "95",
+      "ratingScale": "100",
+      "description": "Katniss trodde att en vinst i Hungerspelen var lika med framgång, lycka och berömmelse, men istället skulle det bara leda till fruktan. Huvudstaden är inte nöjd med henne. Hennes prestationer på arenan har gjutit mod i rebellstyrkorna – och i takt med att upproret växer sig starkare, ökar också riskerna för Katniss och de hon älskar – inklusive Gale och Peeta som slåss om hennes gunst. Varje val hon gör får ödesdigra konsekvenser. Och det är då huvudstaden blottar sin slutgiltiga fälla…",
+      "director": [
+        "Francis Lawrence"
+      ],
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Liam Hemsworth",
+        "Woody Harrelson",
+        "Elizabeth Banks"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://play.hbomax.com/show/0d5ef653-a10f-4aa3-94ba-9bd0301f87b8?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Harry Potter och de vises sten",
+      "url": "https://www.justwatch.com/se/film/harry-potter-and-the-philosophers-stone",
+      "poster": "https://images.justwatch.com/poster/353519877/s592/harry-potter-and-the-philosophers-stone.jpg",
+      "year": 2001,
+      "runtime": 152,
+      "genres": [
+        "Action och äventyr",
+        "Fantasy",
+        "Barn och familj"
+      ],
+      "rating": "95",
+      "ratingScale": "100",
+      "description": "Berättelsen om en pojke som på sin elvaårsdag får veta att han är son till en mäktig trollkarl och häxa och själv besitter magiska krafter, vilket leder honom till en värld full av magi och spännande äventyr.",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Richard Harris",
+        "Tom Felton"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.88ae477d-8574-3fc1-b27b-e2b723d68d7b"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Clayface",
+      "url": "https://www.justwatch.com/se/film/clayface",
+      "poster": "https://images.justwatch.com/poster/355726114/s592/clayface.jpg",
+      "year": 2026,
+      "runtime": 108,
+      "genres": [
+        "Skräck",
+        "Mysterium och thriller",
+        "Science-Fiction"
+      ],
+      "rating": "93",
+      "ratingScale": "100",
+      "description": "Skådespelaren Matt Hagen har tagit sig från Gothams gator till Hollywoods topp, men blir svårt vanställd av en maffiaboss. Övergiven av sitt team provar han en experimentell behandling som mirakulöst återställer honom till hans forna jag. Men behandlingen rubbar hans verklighetsuppfattning och driver in honom på en destruktiv väg av allomfattande hämnd.",
+      "director": [
+        "James Watkins"
+      ],
+      "cast": [
+        "Tom Rhys Harries",
+        "Naomi Ackie",
+        "Eddie Marsan",
+        "Max Minghella",
+        "David Dencik"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://viaplay.se/store/clayface-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/3EBF-FAB2-F0BC-7307-C439-Q"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Tomten är far till alla barnen",
+      "url": "https://www.justwatch.com/se/film/in-bed-with-santa",
+      "poster": "https://images.justwatch.com/poster/292380552/s592/in-bed-with-santa.jpg",
+      "year": 1999,
+      "runtime": 95,
+      "genres": [
+        "Komedi",
+        "Producerat i Europa"
+      ],
+      "rating": "81",
+      "ratingScale": "100",
+      "description": "Sara bjuder in sina tre tidigare män, deras nya fruar och deras nya barn att fira julafton tillsammans med sin nye man Janne. Allt för att alla barn ska få uppleva en äkta jul tillsammans med alla sina föräldrar. Med en del sprit innanför västen råkar Janne av misstag avslöja för en av gästerna att han låtit sterilisera sig utan att berätta det för Sara, som i sin tur inget högre önskar än att få barn med Janne. Det tar inte lång tid innan alla på festen känner till Jannes lilla anatomiska ingrepp. Alla utom Sara. Vid middagen avslöjar Sara strålande den glada nyheten: hon är gravid! Janne ska äntligen bli pappa!",
+      "director": [
+        "Kjell Sundvall"
+      ],
+      "cast": [
+        "Peter Haber",
+        "Katarina Ewerlöf",
+        "Alexandra Dahlström",
+        "Dan Ekborg",
+        "Jessica Zandén"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.netflix.com/title/81233375"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "The Substance",
+      "url": "https://www.justwatch.com/se/film/the-substance",
+      "poster": "https://images.justwatch.com/poster/348218809/s592/the-substance.jpg",
+      "year": 2024,
+      "runtime": 141,
+      "genres": [
+        "Drama",
+        "Skräck",
+        "Science-Fiction"
+      ],
+      "rating": "81",
+      "ratingScale": "100",
+      "description": "En åldrande kändis på nedgång bestämmer sig för att använda ett läkemedel på svarta marknaden - ett cellåterskapande ämne som tillfälligt skapar en yngre, bättre version av henne själv. Detta kommer dock inte utan chockerande bieffekter.",
+      "director": [
+        "Coralie Fargeat"
+      ],
+      "cast": [
+        "Demi Moore",
+        "Margaret Qualley",
+        "Dennis Quaid",
+        "Gore Abrams",
+        "Oscar Lesage"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.svtplay.se/video/8WvrmzQ/the-substance?id=jn4VgEw"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Sällskapsresan II - Snowroller",
+      "url": "https://www.justwatch.com/se/film/charter-trip-2-snowroller",
+      "poster": "https://images.justwatch.com/poster/319781709/s592/charter-trip-2-snowroller.jpg",
+      "year": 1985,
+      "runtime": 91,
+      "genres": [
+        "Komedi"
+      ],
+      "rating": "36",
+      "ratingScale": "100",
+      "description": "Stig-Helmer åker på ännu en semester med sin norska vän Ole. Denna gång är det en skidresa till alperna. Stig-Helmer har naturligtvis aldrig åkt utför men han anmäler sig till en skidskola. Och tillsammans lyckas de charma två kvinnor som också är på semester.",
+      "director": [
+        "Lasse Åberg"
+      ],
+      "cast": [
+        "Lasse Åberg",
+        "Jon Skolmen",
+        "Cecilia Walton",
+        "Eva Millberg",
+        "Ingrid Wallin"
+      ],
+      "watchUrl": "https://www.tv4play.se/program/c342676910a5cf81503f/sallskapsresan-2-snowroller"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "The Substance",
+      "url": "https://www.justwatch.com/se/film/the-substance",
+      "poster": "https://images.justwatch.com/poster/348218809/s592/the-substance.jpg",
+      "year": 2024,
+      "runtime": 141,
+      "genres": [
+        "Drama",
+        "Skräck",
+        "Science-Fiction"
+      ],
+      "rating": "81",
+      "ratingScale": "100",
+      "description": "En åldrande kändis på nedgång bestämmer sig för att använda ett läkemedel på svarta marknaden - ett cellåterskapande ämne som tillfälligt skapar en yngre, bättre version av henne själv. Detta kommer dock inte utan chockerande bieffekter.",
+      "director": [
+        "Coralie Fargeat"
+      ],
+      "cast": [
+        "Demi Moore",
+        "Margaret Qualley",
+        "Dennis Quaid",
+        "Gore Abrams",
+        "Oscar Lesage"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://play.hbomax.com/show/90b483f4-ffd1-4cc1-a5e7-4112f6d61c15?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Ett päron till farsa firar jul",
+      "url": "https://www.justwatch.com/se/film/national-lampoons-christmas-vacation",
+      "poster": "https://images.justwatch.com/poster/311636382/s592/national-lampoons-christmas-vacation.jpg",
+      "year": 1989,
+      "runtime": 97,
+      "genres": [
+        "Komedi",
+        "Producerat i Europa"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "Längtar ni efter en härlig, hemtrevlig gammaldags jul med hela familjen samlad? Det gör Clark Griswold också, men det blir inte riktigt som han hade tänkt sig... Snötäckta tak är hala och kalkon är svårt att laga. När sedan kusinerna från landet dyker upp med familj och husvagn är julefriden ett minne blott.",
+      "director": [
+        "Jeremiah S. Chechik"
+      ],
+      "cast": [
+        "Chevy Chase",
+        "Beverly D'Angelo",
+        "Juliette Lewis",
+        "Johnny Galecki",
+        "John Randolph"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ca9f6c5-3835-b089-7d97-674f83aab0f0"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "The Invite",
+      "url": "https://www.justwatch.com/se/film/the-invite",
+      "poster": "https://images.justwatch.com/poster/348539587/s592/the-invite.jpg",
+      "year": 2026,
+      "runtime": 107,
+      "genres": [
+        "Komedi",
+        "Drama"
+      ],
+      "rating": "86",
+      "ratingScale": "100",
+      "description": "Joe och Angelas äktenskap hänger på en skör tråd. När de bjuder sina grannar på middag tar kvällen en oväntad vändning. Har de lyckats återuppliva gnistan mellan sig – eller tänt den låga som kommer att bränna ner allt?",
+      "director": [
+        "Olivia Wilde"
+      ],
+      "cast": [
+        "Olivia Wilde",
+        "Seth Rogen",
+        "Penélope Cruz",
+        "Edward Norton"
+      ],
+      "contentRating": "7",
+      "watchUrl": "https://viaplay.se/store/the-invite-2026?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/CB85-E23B-5443-BFC8-E6B6-X"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Bad Day",
+      "url": "https://www.justwatch.com/se/film/bad-day-2026",
+      "poster": "https://images.justwatch.com/poster/349104755/s592/bad-day-2026.jpg",
+      "year": 2026,
+      "runtime": 103,
+      "genres": [
+        "Action och äventyr",
+        "Komedi"
+      ],
+      "rating": "77",
+      "ratingScale": "100",
+      "description": "Under en av de värsta och galnaste dagarna i sitt liv kämpar den ensamstående mamman Joy för att hålla ett litet löfte till sin dotter.",
+      "director": [
+        "Jake Szymanski"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Rhenzy Feliz",
+        "Danielle Brooks",
+        "Jessica Belkin",
+        "Ed O'Neill"
+      ],
+      "watchUrl": "https://www.netflix.com/title/81481306"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Biodlaren",
+      "url": "https://www.justwatch.com/se/film/biodlaren",
+      "poster": "https://images.justwatch.com/poster/359139770/s592/biodlaren.jpg",
+      "year": 2026,
+      "runtime": 104,
+      "genres": [
+        "Drama"
+      ],
+      "description": "I det lilla samhället Åmotfors i Värmland lever Olof ett stillsamt liv som biodlare efter att ha förlorat sin partner många år tidigare. Kvar finns tonårsdottern Claudia, som allt oftare söker sig bort från hemmet. Olof har svårt att närma sig henne och sorgen har länge legat begravd i tystnad – tills han plötsligt själv blir sjuk och tvingas konfrontera det som aldrig sagts.",
+      "director": [
+        "Marcus Carlsson"
+      ],
+      "cast": [
+        "Adam Lundgren",
+        "Marika Lindström",
+        "Julia Schacht",
+        "Magnus Sundberg",
+        "Linnea Cart-Lamy"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.svtplay.se/video/KrJYv6G/biodlaren?id=8mo7p5o"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Million Dollar Baby",
+      "url": "https://www.justwatch.com/se/film/million-dollar-baby",
+      "poster": "https://images.justwatch.com/poster/76812001/s592/million-dollar-baby.jpg",
+      "year": 2004,
+      "runtime": 132,
+      "genres": [
+        "Drama",
+        "Sport"
+      ],
+      "rating": "96",
+      "ratingScale": "100",
+      "description": "Frankie Dunn driver en boxningsklubb där Maggie Fitzgerald, som bestämt sig för att bli boxare, en dag dyker upp och vill ha honom som coach. Han vill inte träna henne, men hon är envis och kämpar vidre på egen hand. Efter hand ger den styvnackade Frankie efter och blir hennes coach. Hon visar sig vara en supertalang som kan gå hur långt som helst.",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Hilary Swank",
+        "Morgan Freeman",
+        "Jay Baruchel",
+        "Mike Colter"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.tv4play.se/program/de9bae0ac177ce99cc06/million-dollar-baby"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "The Secret Agent",
+      "url": "https://www.justwatch.com/se/film/the-secret-agent",
+      "poster": "https://images.justwatch.com/poster/341522570/s592/the-secret-agent.jpg",
+      "year": 2025,
+      "runtime": 161,
+      "genres": [
+        "Deckare",
+        "Drama",
+        "Mysterium och thriller"
+      ],
+      "rating": "80",
+      "ratingScale": "100",
+      "description": "Brasilien, 1977. Marcelo, en teknikexpert i 40-årsåldern, är på flykt. Han anländer till Recife under karnevalsveckan i hopp om att återförenas med sin son, men han inser snart att staden är långt ifrån den fristad som han har sökt.",
+      "director": [
+        "Kleber Mendonça Filho"
+      ],
+      "cast": [
+        "Wagner Moura",
+        "Alice Carvalho",
+        "Gabriel Leone",
+        "Isabél Zuaa",
+        "Maria Fernanda Cândido"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://play.hbomax.com/show/1e03130b-b05d-4097-b889-3a066d60e01a?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Sagan om ringen - härskarringen",
+      "url": "https://www.justwatch.com/se/film/the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "poster": "https://images.justwatch.com/poster/345992817/s592/the-lord-of-the-rings-the-fellowship-of-the-ring.jpg",
+      "year": 2001,
+      "runtime": 179,
+      "genres": [
+        "Action och äventyr",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": "97",
+      "ratingScale": "100",
+      "description": "Den unge hoben Frodo Bagger ärver en gåtfull ring efter sin farbror Bilbo och måste lämna sitt fridfulla och trygga hem i Fylke för att förhindra att den faller i händerna på sin onde skapare. Under färden samlas ett brödraskap kring Ringbäraren, med uppgift att skydda honom och föra Ringen till dess slutliga mål: Domedagsberget, den enda plats där den kan förgöras.",
+      "director": [
+        "Peter Jackson"
+      ],
+      "cast": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen",
+        "Sean Astin",
+        "Ian Holm"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d5-bc3f-73a3-e41f-a82b4ff83e67"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "Die Hard",
+      "url": "https://www.justwatch.com/se/film/die-hard",
+      "poster": "https://images.justwatch.com/poster/292386545/s592/die-hard.jpg",
+      "year": 1988,
+      "runtime": 132,
+      "genres": [
+        "Action och äventyr",
+        "Mysterium och thriller"
+      ],
+      "rating": "97",
+      "ratingScale": "100",
+      "description": "Högt över Los Angeles har en grupp terrorister intagit en byggnad, tagit gisslan och förklarat krig. Men en man har lyckats undgå att bli upptäckt...en polisman som inte är i tjänst. Han är ensam...trött...och det sista hoppet för alla. New York-detektiven John McClane har just anlänt till Los Angeles för att fira jul med sin frånskilda fru. Medan McClane väntar på att hans frus kontorsfest ska sluta, tar terroristerna kontrollen över byggnaden. Medan terroristernas ledare, Hans Gruber och hans brutale bödel samlar ihop gisslan, lyckas McClane att smita undan. Med bara en tjänstepistol och sin list, startar McClane ett enmans krig mot terroristerna.",
+      "director": [
+        "John McTiernan"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Alexander Godunov",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://viaplay.se/store/die-hard-1988?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/08B0-F8C2-5525-BF22-BA07-4"
+    },
+    {
+      "provider": "Netflix",
+      "providerSlug": "netflix",
+      "title": "Seven",
+      "url": "https://www.justwatch.com/se/film/se7en",
+      "poster": "https://images.justwatch.com/poster/307311373/s592/se7en.jpg",
+      "year": 1995,
+      "runtime": 127,
+      "genres": [
+        "Deckare",
+        "Drama",
+        "Mysterium och thriller"
+      ],
+      "rating": "98",
+      "ratingScale": "100",
+      "description": "Under en rutinutryckning hittas en man som mördats medan han intagit sin måltid. Någon har skrivit ordet \"frosseri\" bakom kylskåpet i lägenheten. När ytterligare ett brutalt mord uppdagas finner man på brottsplatsen ordet \"girighet\" skrivet med blod. Poliserna Sommerset och Mills lägger nu snabbt ihop ett och ett - och får sju! Man har att göra med en psykopatisk seriemördare som systematiskt mördar sina offer efter de sju dödssynderna! Var och när sker nästa bestialiska mord?",
+      "director": [
+        "David Fincher"
+      ],
+      "cast": [
+        "Morgan Freeman",
+        "Brad Pitt",
+        "Gwyneth Paltrow",
+        "John Cassini",
+        "Peter Crombie"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://www.netflix.com/title/950149"
+    },
+    {
+      "provider": "SVT Play",
+      "providerSlug": "svt",
+      "title": "Million Dollar Baby",
+      "url": "https://www.justwatch.com/se/film/million-dollar-baby",
+      "poster": "https://images.justwatch.com/poster/76812001/s592/million-dollar-baby.jpg",
+      "year": 2004,
+      "runtime": 132,
+      "genres": [
+        "Drama",
+        "Sport"
+      ],
+      "rating": "96",
+      "ratingScale": "100",
+      "description": "Frankie Dunn driver en boxningsklubb där Maggie Fitzgerald, som bestämt sig för att bli boxare, en dag dyker upp och vill ha honom som coach. Han vill inte träna henne, men hon är envis och kämpar vidre på egen hand. Efter hand ger den styvnackade Frankie efter och blir hennes coach. Hon visar sig vara en supertalang som kan gå hur långt som helst.",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Hilary Swank",
+        "Morgan Freeman",
+        "Jay Baruchel",
+        "Mike Colter"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.svtplay.se/video/jkorQQp/million-dollar-baby?id=jLDYx11"
+    },
+    {
+      "provider": "TV4 Play",
+      "providerSlug": "tv4-play",
+      "title": "Top Gun: Maverick",
+      "url": "https://www.justwatch.com/se/film/top-gun-maverick",
+      "poster": "https://images.justwatch.com/poster/292084579/s592/top-gun-maverick.jpg",
+      "year": 2022,
+      "runtime": 131,
+      "genres": [
+        "Action och äventyr",
+        "Drama"
+      ],
+      "rating": "95",
+      "ratingScale": "100",
+      "description": "Efter 30 år som elitpilot får Maverick i uppdrag att träna en ny generation Top Gun-elever. Bland dem finns Rooster, sonen till hans bortgångne vän Goose. Maverick tvingas nu konfrontera sitt förflutna i en kamp som kräver den ultimata uppoffringen.",
+      "director": [
+        "Joseph Kosinski"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Miles Teller",
+        "Jennifer Connelly",
+        "Bashir Salahuddin",
+        "Jon Hamm"
+      ],
+      "contentRating": "11",
+      "watchUrl": "https://www.tv4play.se/program/e6ba1a6bfd5330875dfe/top-gun-maverick"
+    },
+    {
+      "provider": "HBO Max",
+      "providerSlug": "hbo-max",
+      "title": "Eyes Wide Shut",
+      "url": "https://www.justwatch.com/se/film/eyes-wide-shut",
+      "poster": "https://images.justwatch.com/poster/359026956/s592/eyes-wide-shut.jpg",
+      "year": 1999,
+      "runtime": 160,
+      "genres": [
+        "Drama",
+        "Mysterium och thriller"
+      ],
+      "rating": "86",
+      "ratingScale": "100",
+      "description": "En ödesdiger vinternatt i New York ger sig Dr William \"Bill\" Harford ut på en utflykt som kan komma att hota hans äktenskap. En utflykt där han även riskerar att bli inblandad i en obehaglig mordhistoria. Allt detta till följd av att hans fru bekänt att hon vid ett tillfälle åtrått en annan man.",
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Nicole Kidman",
+        "Sydney Pollack",
+        "Marie Richardson",
+        "Rade Šerbedžija"
+      ],
+      "contentRating": "15",
+      "watchUrl": "https://play.hbomax.com/show/e081bcaf-7dbc-42c0-92aa-3dcb5f2323b1?utm_source=universal_search"
+    },
+    {
+      "provider": "Prime Video",
+      "providerSlug": "amazon-prime-video",
+      "title": "Elf",
+      "url": "https://www.justwatch.com/se/film/elf",
+      "poster": "https://images.justwatch.com/poster/301531135/s592/elf.jpg",
+      "year": 2003,
+      "runtime": 97,
+      "genres": [
+        "Komedi",
+        "Fantasy",
+        "Barn och familj",
+        "Romantik"
+      ],
+      "rating": "89",
+      "ratingScale": "100",
+      "description": "En julafton för länge sedan fick jultomten en överraskning när han återvände till Nordpolen... ett litet barn från ett barnhem hade krypit ner i julklappssäcken. Buddy adopterades av en godhjärtad tomtenisse som uppfostrade honom i sann nisseanda. Men när man är tre gånger så stor som alla andra och usel på paketinslagning är det inte lätt att känna att man platsar i tomtenissarnas värld. För någonstans där ute finns Buddys biologiska familj och den här julen är han fast besluten att hitta dem. Men New York är en tuff stad för en kille som tror sig vara tomtenisse – alla hårdhudade människor verkar ha glömt bort den sanna meningen med julen!",
+      "director": [
+        "Jon Favreau"
+      ],
+      "cast": [
+        "Will Ferrell",
+        "James Caan",
+        "Bob Newhart",
+        "Ed Asner",
+        "Mary Steenburgen"
+      ],
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.712a5b64-2b9b-4a4f-a965-ceae2917dfe4"
+    },
+    {
+      "provider": "Viaplay",
+      "providerSlug": "viaplay",
+      "title": "The Holiday",
+      "url": "https://www.justwatch.com/se/film/the-holiday",
+      "poster": "https://images.justwatch.com/poster/323374335/s592/the-holiday.jpg",
+      "year": 2006,
+      "runtime": 136,
+      "genres": [
+        "Komedi",
+        "Romantik",
+        "Producerat i Europa"
+      ],
+      "rating": "92",
+      "ratingScale": "100",
+      "description": "Amanda Woods bor i södra Californien och Iris Simpkins i en charmig liten by på den engelska landsbygden. Julen närmar sig och de båda behöver en rejäl paus från sina trassliga kärleksrelationer. De får kontakt på nätet genom en förmedling och bestämmer sig helt enkelt för att byta hus med varandra. Kulturkrocken blir påtaglig och snart drabbas även båda av förälskelsen. Amanda faller pladask för Iris snygge bror Graham, medan Iris låter sig charmas av filmkompositören Miles. Men snart är julen över och vardagen väntar...",
+      "director": [
+        "Nancy Meyers"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach"
+      ],
+      "watchUrl": "https://viaplay.se/film/the-holiday-2006?utm_source=partner&utm_medium=partner_catalog&partner_id=b36fe4588becb17cf596e9ef41f7530d&partner_name=just_watch&utm_eidr=10.5240/EDD2-77F8-B131-CC10-62F6-L"
+    }
+  ]
+}
